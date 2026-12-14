@@ -41,7 +41,7 @@ export const pictures = raw
         meaning,
         example,
         translation,
-        image: '/pictures/' + id + '.jpg',
+        image: '/pictures/' + id + '.webp',
       }
     })
   })

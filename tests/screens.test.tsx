@@ -34,7 +34,7 @@ it.each([
   ['/charts', 'Flashcards'],
   ['/videos', 'Video lessons'],
   ['/library', 'あ'],
-  ['/pictures?deck=kanji&card=kanji-2-0', 'kanji-2-0.jpg'],
+  ['/pictures?deck=kanji&card=kanji-2-0', 'kanji-2-0.webp'],
   ['/settings', 'Theme, playback speed and voice'],
   ['/about', 'KanjiVG'],
 ])('renders %s', (page, label) => {

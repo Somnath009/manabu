@@ -57,7 +57,7 @@ test('read a picture in both directions and try a quiz', async ({ page }) => {
   )
   await expect(page.locator('.picture-mat img')).not.toHaveAttribute(
     'src',
-    '/pictures/kanji-2-0.jpg',
+    '/pictures/kanji-2-0.webp',
   )
 })
 test('opens a new topic from the map and starts a self-selected flashcard round', async ({

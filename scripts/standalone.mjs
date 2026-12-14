@@ -30,7 +30,7 @@ for (const [file, type] of [
 const data = {}
 for (const dir of ['books', 'pictures']) {
   for (const name of readdirSync('public/' + dir).sort()) {
-    if (!/\.(jpg|pdf)$/.test(name)) continue
+    if (!/\.(webp|pdf)$/.test(name)) continue
     const path = '/' + dir + '/' + name
     data[path] = readFileSync('public' + path).toString('base64')
   }
@@ -49,7 +49,7 @@ const loader = `<script id="manabu-assets">
      for(let n=0;n<raw.length;n++)block[n]=raw.charCodeAt(n)
      parts.push(block)
    }
-   const type=path.endsWith('.pdf')?'application/pdf':'image/jpeg'
+   const type=path.endsWith('.pdf')?'application/pdf':'image/webp'
    const url=URL.createObjectURL(new Blob(parts,{type}))
    urls.set(path,url)
    delete bytes[path]

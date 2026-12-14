@@ -19,7 +19,7 @@ it('has an illustration, a source page, a word and a bilingual example for every
     expect(p.translation.length).toBeGreaterThan(4)
     expect(p.example).toContain(p.face)
     expect(p.meaning.length).toBeGreaterThan(0)
-    expect(p.image).toBe('/pictures/' + p.id + '.jpg')
+    expect(p.image).toBe('/pictures/' + p.id + '.webp')
     expect(
       new Set(
         pictures
@@ -109,7 +109,7 @@ it('opens both picture books in a stable daily order with a different card tomor
             <Pictures />
           </MemoryRouter>,
         )
-        return html.match(/\/pictures\/[\w-]+\.jpg|calendar-cue/)?.[0]
+        return html.match(/\/pictures\/[\w-]+\.webp|calendar-cue/)?.[0]
       }
       const first = opening(13, 0)
       expect(first).toBeDefined()

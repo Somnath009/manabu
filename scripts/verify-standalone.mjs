@@ -16,20 +16,20 @@ runInNewContext(loader, scope)
 let count = 0
 for (const dir of ['books', 'pictures']) {
   for (const file of readdirSync('public/' + dir).filter((f) =>
-    /\.(jpg|pdf)$/.test(f),
+    /\.(webp|pdf)$/.test(f),
   )) {
     const key = '/' + dir + '/' + file
     const content = readFileSync('public' + key)
     if (key.endsWith('.pdf'))
       assert.equal(content.subarray(0, 5).toString(), '%PDF-')
-    else assert.equal(content.readUInt16BE(), 0xffd8)
+    else assert.equal(content.toString('ascii', 8, 12), 'WEBP')
     assert(module.includes(dir === 'pictures' ? '/pictures/' : key))
     const url = scope.manabuAsset(key)
     assert.equal(scope.manabuAsset(key), url)
     const result = await fetch(url)
     assert.equal(
       result.headers.get('Content-Type'),
-      key.endsWith('.pdf') ? 'application/pdf' : 'image/jpeg',
+      key.endsWith('.pdf') ? 'application/pdf' : 'image/webp',
     )
     assert(
       Buffer.from(await result.arrayBuffer()).equals(

@@ -131,8 +131,8 @@ for (const url of [
 for (const dir of ['pictures', 'assets']) {
   const files = readdirSync('dist/' + dir)
   if (dir === 'pictures')
-    assert.equal(files.filter((f) => f.endsWith('.jpg')).length, 164)
-  for (const name of files.filter((f) => /\.(jpg|js|css)$/.test(f))) {
+    assert.equal(files.filter((f) => f.endsWith('.webp')).length, 164)
+  for (const name of files.filter((f) => /\.(webp|js|css)$/.test(f))) {
     const path = '/' + dir + '/' + name
     assert.deepEqual(await open(path), read(path))
   }
