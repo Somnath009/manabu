@@ -1,0 +1,25 @@
+あしたはあめです。かさをもってきてください。|What should you bring?|An umbrella|A notebook|A hat|雨 means rain. かさをもってきて asks you to bring an umbrella.
+りんごをふたつと、バナナをみっつください。|How many bananas?|Three|Two|Five|みっつ follows バナナ. ふたつ counts apples.
+えきのまえにいます。みせのなかじゃありません。|Where is the speaker?|In front of the station|In the shop|At school|駅の前 is in front of the station. じゃありません rules out the shop.
+おちゃはいいです。みずをください。|What does the speaker request?|Water|Tea|Coffee|お茶はいいです declines tea in this context. The request follows 水を.
+でんしゃはくじはんにでます。くじにあいましょう。|When should you meet?|Nine|Nine thirty|Ten|九時半 is departure. The invitation あいましょう comes after 九時.
+あさはパンをたべます。でも、けさはごはんをたべました。|What was eaten this morning?|Rice|Bread|A banana|でも contrasts the usual bread with ごはん this morning.
+みぎにまがってください。ひだりにぎんこうがあります。|Which way should you turn?|Right|Left|Go straight|右 is the direction to turn. 左 describes the bank’s position.
+しろいシャツはたかいです。あおいのをかいます。|Which shirt will be bought?|Blue|White|Red|青いの refers to the blue shirt. 買います indicates the decision.
+きょうはひとりです。あしたはふたりできます。|How many will come tomorrow?|Two|One|Three|あしたは switches to tomorrow. ふたり means two people.
+まいにち、ねるまえに、ほんをよみます。|What happens before bed?|Reading|Eating|Swimming|寝る前に means before sleeping. 本を読みます is reading.
+ごごさんじに、としょかんでべんきょうします。|Where will the speaker study?|Library|Park|Station|図書館で gives the place of study. 午後三時 is the time.
+このバスはがっこうへいきません。つぎのバスにのってください。|What should you do?|Take the next bus|Board this one|Walk home|いきません is negative. 次のバス is the next bus.
+コーヒーをいっぱい、おちゃをにはいおねがいします。|How many cups of tea?|Two|One|Three|二杯 counts two cups. 一杯 belongs to coffee.
+にちようびはやすみです。どようびにきてください。|When should you come?|Saturday|Sunday|Monday|日曜日 is the day off. 土曜日 comes before the request.
+おとうとはいま、へやでおんがくをきいています。|What is the brother doing?|Listening to music|Watching TV|Sleeping|音楽を聞いています describes the ongoing activity.
+かいぎはよじからごじまでです。|How long is the meeting?|One hour|Four hours|Five hours|四時から五時まで runs from four to five.
+あかいかばんはわたしのです。くろいのはあねのです。|Which belongs to the older sister?|The black bag|The red bag|Both bags|黒いの refers to the black bag. 姉の means my sister’s.
+いえからえきまで、あるいてじゅっぷんです。|How long is the walk?|Ten minutes|One minute|Thirty minutes|歩いて means on foot. じゅっぷん is ten minutes.
+つくえのうえのじしょをとってください。|What is being requested?|A dictionary|A pen|A desk|机の上 tells where to look. 辞書 is the object marked by を.
+きのうはさむかったですが、きょうはあたたかいです。|What is the weather like today?|Warm|Cold|Snowy|昨日 describes yesterday. 今日は introduces today’s warmth.
+みせはくじにあきます。いまははちじはんです。|How long until opening?|Half an hour|An hour|Nine minutes|八時半 is 8:30 and 九時 is 9:00.
+あしたはあさはやいですから、こんばん、はやくねます。|What will the speaker do tonight?|Go to bed early|Work late|Take a train|から explains why. 今晩 is tonight and 早く寝ます means sleep early.
+ここではしゃしんをとらないでください。そとではいいですよ。|Where are photos allowed?|Outside|Only inside|Nowhere|ないでください forbids photos here. 外ではいい permits them outside.
+ははは、いしゃです。ちちは、がっこうではたらいています。|Where does the father work?|A school|A bank|A shop|父は changes the topic to the father. 学校で marks the workplace.
+いま、にかいにいます。いっかいのうけつけでまってください。|Where should you wait?|First-floor reception|Second floor|Outside|二階 is the speaker’s location. 一階の受付 is the requested meeting place.

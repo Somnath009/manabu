@@ -1,0 +1,564 @@
+.study-doors,
+.books,
+.reading-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 22px 0 36px;
+}
+.study-doors a,
+.reading-list a,
+.picture-link,
+.picture-stage,
+.book-card,
+.trail-stop > div {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  box-shadow:
+    inset 0 1px var(--facet),
+    0 3px 0 var(--depth),
+    var(--shadow);
+  padding: clamp(16px, 3vw, 28px);
+}
+.study-doors a,
+.picture-link,
+.reading-list b,
+.word-line,
+.road-example,
+.picture-settings,
+.picture-controls,
+.guide-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.study-doors a,
+.picture-link {
+  padding: 16px 20px;
+  border-radius: 16px;
+  font-weight: 600;
+}
+.study-doors a svg:first-child {
+  width: 40px;
+  height: 40px;
+  background: var(--tint);
+  color: var(--green);
+  padding: 9px;
+  border-radius: 12px;
+}
+.study-doors a:nth-child(2) svg:first-child {
+  background: var(--sakura);
+  color: var(--red);
+}
+.study-doors svg:last-child,
+.picture-link svg,
+.reading-list svg {
+  margin-left: auto;
+  flex: none;
+}
+.study-doors a:hover:where([data-hover] *),
+.picture-link:hover:where([data-hover] *),
+.reading-list a:hover:where([data-hover] *) {
+  border-color: var(--green);
+  color: var(--green);
+}
+.picture-link {
+  max-width: 380px;
+  margin: 16px auto;
+  text-align: left;
+  padding: 9px 14px;
+  font-size: 15px;
+  font-weight: 400;
+}
+.picture-link img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  padding: 4px;
+  background: white;
+  border-radius: 10px;
+}
+.picture-link small {
+  color: var(--green);
+  font-size: 13px;
+}
+.guide-heading {
+  justify-content: space-between;
+}
+.app .guide-art {
+  width: 30%;
+  height: auto;
+  flex: none;
+  color: var(--green);
+}
+.mist {
+  animation: cloud-slide 8s ease-in-out infinite alternate;
+}
+.bird {
+  animation: cloud-slide 5s ease-in-out infinite alternate-reverse;
+}
+@keyframes cloud-slide {
+  to {
+    transform: translate(12px, -3px);
+  }
+}
+.trail {
+  display: grid;
+  gap: 24px;
+  position: relative;
+  margin: 22px 0 36px;
+}
+.trail:before {
+  content: '';
+  position: absolute;
+  top: 24px;
+  bottom: 24px;
+  left: 21px;
+  border-left: 2px dashed var(--line);
+}
+.trail-stop {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 18px;
+}
+.station {
+  border: 1px solid var(--line);
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  color: var(--green);
+  background: var(--tint);
+  border-radius: 50%;
+  font-weight: 700;
+  position: relative;
+}
+.trail-stop:nth-child(even) .station {
+  background: var(--sakura);
+  color: var(--red);
+}
+.road-example,
+.course-intro {
+  background: var(--tint);
+  border-radius: 15px;
+  padding: 12px 18px;
+  flex-wrap: wrap;
+}
+.road-example b {
+  font-size: clamp(21px, 3vw, 29px);
+}
+.road-example small {
+  margin-right: auto;
+}
+.course-intro {
+  margin: 6px 0 20px;
+}
+.course-intro p {
+  margin: 0 0 5px;
+  color: var(--ink);
+}
+.guide-page .row,
+.course-intro .row {
+  gap: 12px 22px;
+  flex-wrap: wrap;
+}
+.guide-page .reference {
+  white-space: normal;
+  text-align: left;
+}
+.app .guide-page h2,
+.app .picture-room h2 {
+  font-size: clamp(22px, 3vw, 28px);
+}
+.book-card {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  min-width: 0;
+}
+.book-card p {
+  margin: 0 0 auto;
+}
+.book-cover {
+  background: var(--sakura);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 145px;
+  padding: 24px 0;
+  border-radius: 16px;
+}
+.book-card:nth-child(2) .book-cover {
+  background: var(--tint);
+}
+.book-cover img {
+  width: 26%;
+  aspect-ratio: 4/5;
+  object-fit: contain;
+  background: white;
+  padding: 6px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px #231e1422;
+  transform: rotate(-10deg);
+}
+.book-cover img:nth-child(2) {
+  position: relative;
+  z-index: 1;
+  transform: translateY(-6px) scale(1.12);
+}
+.book-cover img:last-child {
+  transform: rotate(10deg);
+}
+.reading-list small {
+  margin-top: 8px;
+}
+.picture-settings {
+  flex-wrap: wrap;
+  margin: 20px 0;
+  gap: 12px;
+}
+.picture-settings .row {
+  margin-right: auto;
+}
+.picture-settings select {
+  flex: 1 1 180px;
+}
+.picture-modes {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 24px 0 14px;
+}
+.app .picture-room button[aria-pressed='true'] {
+  background-color: var(--tint);
+  border-color: var(--green);
+  color: var(--green);
+}
+.picture-stage {
+  padding: clamp(14px, 3vw, 26px);
+  background: linear-gradient(120deg, var(--paper) 65%, var(--layer));
+}
+.picture-face {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
+  gap: clamp(16px, 3vw, 36px);
+  padding: 20px 0;
+  min-height: 340px;
+}
+.picture-mat {
+  position: relative;
+  display: grid;
+  place-items: center;
+  background: #fff;
+  border: 1px solid #e0dfd8;
+  border-radius: 22px;
+  min-height: 275px;
+  padding: 20px;
+  box-shadow:
+    0 4px 0 var(--line),
+    0 10px 22px #0001;
+  color: #213c32;
+}
+.picture-mat img {
+  max-width: 100%;
+  width: 100%;
+  height: 224px;
+  object-fit: contain;
+}
+.picture-mat strong {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  background: #f9f1e4;
+  color: #96321d;
+  font-size: 40px;
+  border-radius: 16px;
+  padding: 6px 14px;
+}
+.picture-mat span {
+  font-size: clamp(26px, 4vw, 44px);
+  text-align: center;
+  line-height: 1.35;
+}
+.picture-recall,
+.picture-answer {
+  text-align: center;
+  min-width: 0;
+}
+.picture-answer,
+.picture-mat img,
+.picture-mat span {
+  animation: card-in 0.26s ease-out;
+}
+@keyframes card-in {
+  from {
+    opacity: 0.2;
+    transform: translateY(6px) rotateX(-5deg);
+  }
+}
+.word-line {
+  justify-content: center;
+  margin: 4px 0 10px;
+}
+.word-line strong {
+  font-size: clamp(24px, 3.3vw, 36px);
+  display: block;
+  line-height: 1.35;
+}
+.word-line span {
+  color: var(--green);
+}
+.picture-answer .flash-example {
+  text-align: left;
+  margin: 16px 0;
+  width: 100%;
+}
+.picture-controls {
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+  flex-wrap: wrap;
+}
+.picture-controls button:nth-child(2) {
+  margin-right: auto;
+}
+.picture-choices,
+.picture-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 20px 0;
+}
+.picture-choices button {
+  font-size: 19px;
+  white-space: normal;
+  min-height: 58px;
+  overflow-wrap: anywhere;
+}
+.verdict {
+  font-weight: 600;
+  color: var(--red);
+}
+.verdict[data-ok='true'] {
+  color: var(--green);
+}
+.picture-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(155px, 45%), 1fr));
+}
+.picture-grid button {
+  flex-direction: column;
+  padding: 12px;
+  height: auto;
+  white-space: normal;
+  font-size: 19px;
+  min-width: 0;
+}
+.picture-grid img {
+  width: 100%;
+  height: 120px;
+  background: white;
+  padding: 8px;
+  border-radius: 10px;
+  object-fit: contain;
+}
+.picture-room input {
+  width: 100%;
+}
+@media (max-width: 740px) {
+  .books,
+  .reading-list,
+  .study-doors,
+  .picture-face {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .study-doors {
+    gap: 12px;
+    margin: 15px 0 24px;
+  }
+  .study-doors a {
+    padding: 10px 15px;
+  }
+  .atlas-top .map-guide {
+    font-size: 13px;
+    gap: 4px;
+  }
+  .atlas-top .map-guide svg:first-child,
+  .guide-art {
+    display: none;
+  }
+  .trail-stop {
+    grid-template-columns: 30px minmax(0, 1fr);
+    gap: 8px;
+  }
+  .station {
+    width: 30px;
+    height: 30px;
+    font-size: 14px;
+  }
+  .trail:before {
+    left: 14px;
+  }
+  .road-example {
+    gap: 6px 10px;
+    padding: 9px 12px;
+  }
+  .road-example b {
+    flex-basis: 100%;
+  }
+  .picture-mat {
+    min-height: 160px;
+    padding: 10px;
+  }
+  .picture-mat img {
+    height: clamp(130px, 22vh, 188px);
+  }
+  .picture-mat strong {
+    font-size: 30px;
+  }
+  .picture-face {
+    gap: 20px;
+    padding: 12px 0 18px;
+  }
+  .picture-settings .row {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+  }
+  .picture-room .picture-settings button,
+  .picture-room .picture-modes button,
+  .picture-room .picture-controls button {
+    font-size: 14px;
+    padding: 9px;
+    gap: 5px;
+    min-height: 44px;
+  }
+  .picture-modes button {
+    flex: auto;
+  }
+  .picture-modes,
+  .picture-controls {
+    gap: 7px;
+  }
+  .picture-settings {
+    margin: 12px 0;
+  }
+  .picture-modes {
+    margin: 16px 0 12px;
+  }
+  .picture-stage .between small {
+    max-width: 58%;
+    font-size: 13px;
+  }
+  .picture-choices {
+    margin: 12px 0 0;
+  }
+  .picture-controls button svg {
+    width: 17px;
+  }
+  .picture-controls button:nth-child(n + 3) svg {
+    display: none;
+  }
+  .picture-choices button {
+    font-size: 17px;
+    padding: 8px;
+  }
+  .picture-answer .flash-example {
+    margin: 10px 0;
+  }
+  .picture-recall p {
+    margin: 8px 0;
+    font-size: 14px;
+  }
+  .picture-room > p {
+    font-size: 14px;
+    margin: 6px 0;
+  }
+}
+@media (max-width: 440px) {
+  .atlas-top {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .atlas-top h1 span {
+    display: none;
+  }
+  .picture-settings select {
+    flex-basis: 140px;
+  }
+  .picture-settings,
+  .picture-settings .row {
+    gap: 8px;
+  }
+  .picture-controls {
+    gap: 6px;
+  }
+  .picture-grid button {
+    font-size: 16px;
+  }
+}
+.reduced
+  :is(.mist, .bird, .picture-answer, .picture-mat img, .picture-mat span) {
+  animation: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .mist,
+  .bird,
+  .picture-answer,
+  .picture-mat img,
+  .picture-mat span {
+    animation: none;
+  }
+}
+.book-index {
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+}
+.book-index summary,
+.word-clue summary {
+  color: var(--green);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 6px 0;
+}
+.book-index a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 4px;
+  border-bottom: 1px solid var(--line);
+  font-size: 15px;
+}
+.book-index a:hover:where([data-hover] *) {
+  background: var(--tint);
+}
+.app .calendar-cue {
+  width: 110px;
+  height: 110px;
+  color: #b03e29;
+  stroke-width: 1.3;
+}
+.word-clue {
+  margin: 10px auto;
+}
+.books {
+  align-items: start;
+}
+.book-card p {
+  min-height: 3.2em;
+}
+@media (max-width: 740px) {
+  .book-card p {
+    min-height: 0;
+  }
+}
+.app .flash-example .annotated {
+  line-height: 2.1;
+}
+.app .annotated rt {
+  font-size: 0.56em;
+  color: var(--green);
+  letter-spacing: 0;
+  font-weight: 500;
+}

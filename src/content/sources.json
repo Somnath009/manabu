@@ -1,0 +1,43 @@
+{
+  "guide": {
+    "title": "KanjiVG",
+    "copyright": "© 2009–2026 Ulrich Apel",
+    "home": "https://kanjivg.tagaini.net/",
+    "release": "r20260714",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Path data extracted, drawn with custom styling, stroke numbers and timing. Adapted diagrams retain CC BY-SA 3.0."
+  },
+  "curriculum": {
+    "source": "Original teaching material",
+    "status": "draft, language review required"
+  },
+  "image": {
+    "source": "Project-provided generated artwork",
+    "file": "fuji.webp"
+  },
+  "audio": {
+    "status": "Streamed kana recordings, with Japanese speech synthesis as fallback. Playback and pronunciation need on-device verification.",
+    "recordings": {},
+    "title": "Kana Sounds",
+    "attribution": "FUN Japanese Learning recordings, compiled by Arsalan Anwari",
+    "license": "CC BY 4.0",
+    "url": "https://huggingface.co/datasets/arsalan-anwari/kana-sounds",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "User-selected playback speed. No clips redistributed in the source archive."
+  },
+  "journey": {
+    "image": "journey.webp",
+    "source": "Original map generated for Manabu with OpenAI"
+  },
+  "grades": {
+    "url": "https://kanji.gracefulsandbox.com/kanji-list.html",
+    "description": "Jōyō membership by school grade, sorted by Unicode scalar. Exam picks are original unofficial study selections."
+  },
+  "dictionary": {
+    "url": "https://kanjiapi.dev/",
+    "credit": "KANJIDIC © Electronic Dictionary Research and Development Group",
+    "licenseUrl": "https://www.edrdg.org/edrdg/licence.html"
+  },
+  "materials": "See resources.ts for topic-level video and study links."
+}

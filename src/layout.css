@@ -1,0 +1,1069 @@
+/* Keep the same usable width when navigation changes the page height. */
+html {
+  scrollbar-gutter: stable;
+}
+@supports not (scrollbar-gutter: stable) {
+  html {
+    overflow-y: scroll;
+  }
+}
+
+/* One responsive outer frame for the header and every route. */
+.app {
+  --edge: max(
+    clamp(14px, 3.6vw, 54px),
+    env(safe-area-inset-left),
+    env(safe-area-inset-right)
+  );
+  --frame: 1200px;
+  --bar: 64px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --tabs: 0px;
+  --reserved: calc(
+    var(--safe-top) + var(--bar) + var(--safe-bottom) + var(--tabs) + 1px
+  );
+  --space: calc(100dvh - var(--reserved));
+}
+.app header.rail {
+  padding: var(--safe-top) 0 0;
+}
+.app .rail .rail-inner,
+.app main.atlas,
+.app main.focused,
+.app main.content {
+  width: min(var(--frame), calc(100% - 2 * var(--edge)));
+  margin-inline: auto;
+}
+.app .rail .rail-inner {
+  height: var(--bar);
+  position: relative;
+}
+.app :is(.rail, .learning) .logo {
+  font-size: 27px;
+  gap: 6px;
+}
+.app :is(.rail, .learning) .logo img {
+  width: 39px;
+}
+.app :is(.rail, .learning) .logo span {
+  font-size: 12px;
+}
+@media (max-width: 1100px) {
+  .app :is(.rail, .learning) .logo {
+    font-size: 24px;
+  }
+  .app :is(.rail, .learning) .logo img {
+    width: 34px;
+  }
+  .app :is(.rail, .learning) .logo span {
+    display: none;
+  }
+}
+.app .rail .drawer {
+  top: calc(100% - 2px);
+  right: 0;
+  max-width: 100%;
+  max-height: calc(var(--space) - 12px);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.app main.content {
+  padding-top: clamp(16px, 3dvh, 32px);
+  padding-bottom: calc(var(--tabs) + var(--safe-bottom) + 32px);
+}
+.app main.focused {
+  padding: var(--safe-top) 0 calc(var(--safe-bottom) + 20px);
+}
+.app .learning header {
+  justify-content: space-between;
+  padding-block: 0;
+  border-bottom: 1px solid var(--line);
+  min-height: calc(var(--bar) + 1px);
+}
+.app .learning .lesson {
+  width: 100%;
+  margin: clamp(12px, 2.4dvh, 26px) auto 0;
+}
+.app .journey {
+  padding-bottom: calc(var(--tabs) + var(--safe-bottom) + 8px);
+}
+.app .journey-view {
+  overflow: auto;
+}
+.app .journey-view .destination {
+  padding-bottom: max(20px, var(--safe-bottom));
+  padding-right: max(20px, env(safe-area-inset-right));
+}
+.app .journey-view .destination > .between {
+  right: max(12px, env(safe-area-inset-right));
+}
+.app .flash[open],
+.app .theater[open] {
+  max-height: calc(100dvh - var(--safe-top) - var(--safe-bottom) - 24px);
+  max-width: min(calc(100% - 2 * var(--edge)), var(--dialog-width, 500px));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.app .theater {
+  --dialog-width: 850px;
+}
+.app
+  :is(
+    .panel,
+    .book-card,
+    .chapter-card,
+    .picture-stage,
+    .pen-board,
+    .pen-card,
+    .scene-banner,
+    .course-banner
+  ) {
+  scroll-margin-block: 14px;
+}
+@media (min-width: 761px) {
+  .app .rail .rail-inner {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 10px;
+  }
+  .rail-inner > .logo {
+    justify-self: start;
+  }
+  .rail-inner > .utilities {
+    justify-self: end;
+  }
+  .app .rail .journey-links {
+    gap: clamp(15px, 1.65vw, 26px);
+  }
+  .app .rail .journey-links a {
+    font-size: 14px;
+    gap: 6px;
+    white-space: nowrap;
+  }
+  .app .atlas-top {
+    margin-block: clamp(14px, 2.7dvh, 28px) clamp(14px, 2.2dvh, 24px);
+  }
+  .app .atlas-top h1 {
+    font-size: clamp(33px, 4.8dvh, 46px);
+  }
+  .app .spread .passport {
+    padding: clamp(18px, 3dvh, 35px);
+  }
+  .app .spread .passport h2 {
+    font-size: min(14.6cqi, clamp(36px, 5.2dvh, 56px));
+  }
+  .app .spread .passport p {
+    font-size: clamp(15px, 1.7dvh, 17px);
+    line-height: 1.5;
+  }
+}
+@media (min-width: 761px) and (max-width: 1100px) {
+  .app .rail .journey-links a svg {
+    display: none;
+  }
+}
+@media (min-width: 901px) {
+  .app .spread .world {
+    aspect-ratio: auto;
+    min-height: clamp(392px, min(43vw, 65dvh), 646px);
+  }
+}
+@media (min-width: 761px) and (max-height: 790px) {
+  .app .spread .passport {
+    padding: 18px 22px;
+  }
+  .app .spread .passport p {
+    margin: 10px 0 12px;
+  }
+  .app .spread .passport .eyebrow {
+    margin-bottom: 10px;
+  }
+  .app .spread .passport .primary {
+    margin: 14px 0;
+    padding-block: 11px;
+  }
+  .app .spread .sample {
+    margin-bottom: 12px;
+  }
+  .app .spread .glyph-key .soft {
+    min-height: 60px;
+    padding-block: 6px;
+  }
+  .app .spread .glyph-key b {
+    font-size: 25px;
+  }
+  .app .learning .panel,
+  .app .content .panel.focus,
+  .app .picture-stage {
+    padding: 16px 20px;
+  }
+  .app .learning .next-buttons {
+    margin-top: 14px;
+    padding-top: 14px;
+  }
+  .app .lesson progress {
+    margin: 9px 0 13px;
+  }
+  .app .lesson .focus-tools {
+    margin-bottom: 12px;
+  }
+  .app .picture-face {
+    min-height: 0;
+    padding: 12px 0;
+  }
+  .app .picture-mat {
+    min-height: 210px;
+    padding: 12px;
+  }
+  .app .picture-mat img {
+    height: clamp(164px, 29dvh, 222px);
+  }
+  .app .picture-settings,
+  .app .picture-modes {
+    margin-block: 12px;
+  }
+  .app .picture-room h1 {
+    margin: 0;
+  }
+  .app .picture-room > p {
+    margin: 8px 0;
+  }
+}
+/* Single-activity pages can center vertically. Longer screens grow and scroll naturally. */
+.app
+  main.content:has(.writing-room, .lesson-round, .scene-round, .picture-room) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: safe center;
+  min-height: calc(100dvh - var(--bar) - var(--safe-top) - 1px);
+  padding-block: 16px calc(16px + var(--safe-bottom) + var(--tabs));
+}
+.app .content .writing-room {
+  --desk-chrome: calc(var(--reserved) + 408px);
+}
+.app .content .writing-room .desk-heading {
+  margin-bottom: 16px;
+}
+.app .content .writing-room .desk-credit {
+  margin-top: 12px;
+}
+.app .content .pen-select select.pen-system {
+  display: none;
+}
+@media (min-width: 761px) and (max-width: 960px),
+  (min-width: 761px) and (max-height: 870px) {
+  .writing-desk {
+    gap: 12px 16px;
+    grid-template-columns: minmax(304px, 39fr) minmax(0, 61fr);
+  }
+  .writing-desk > * {
+    padding: 15px;
+  }
+  .pen-select,
+  .pen-reference,
+  .pen-playback {
+    gap: 11px;
+  }
+  .pen-stamp {
+    width: 64px;
+    font-size: 43px;
+  }
+  .pen-sample {
+    gap: 12px;
+  }
+  .pen-caption {
+    min-height: 40px;
+  }
+  .pen-actions {
+    margin-top: 13px;
+  }
+  .pen-tip {
+    margin-top: 11px;
+  }
+  .app .pen-actions button span {
+    display: none;
+  }
+  .app .content .writing-room {
+    --desk-chrome: calc(var(--reserved) + 375px);
+  }
+  .app .pen-voice .sounds:not(.glyph-key) button {
+    padding-inline: 9px;
+  }
+  .app .pen-voice .pace > svg:first-child {
+    display: none;
+  }
+}
+@media (min-width: 761px) and (max-height: 755px) {
+  .app .content .writing-room {
+    --desk-chrome: calc(var(--reserved) + 322px);
+  }
+  .app main.content:has(.writing-room) {
+    padding-block: 10px calc(10px + var(--safe-bottom));
+  }
+  .app .content .writing-room .desk-heading {
+    margin-bottom: 10px;
+  }
+  .app .content .writing-room .desk-heading h1 {
+    font-size: 28px;
+  }
+  .app .desk-heading .eyebrow {
+    display: none;
+  }
+  .app .desk-heading button {
+    padding-block: 7px;
+    min-height: 38px;
+  }
+  .app .content .writing-room .desk-credit {
+    margin-top: 8px;
+  }
+  .writing-desk {
+    row-gap: 10px;
+  }
+  .writing-desk > * {
+    padding: 12px 15px;
+    border-radius: 17px;
+  }
+  .pen-select,
+  .pen-playback,
+  .pen-reference {
+    gap: 9px;
+  }
+  .pen-caption {
+    min-height: 36px;
+  }
+  .pen-actions {
+    margin-top: 11px;
+  }
+  .pen-tip {
+    margin-top: 9px;
+  }
+  .stroke-strip svg {
+    height: 32px;
+  }
+  .app .pen-playback .pen-demo button {
+    min-height: 36px;
+    padding-block: 6px;
+  }
+}
+@media (max-width: 760px) {
+  .app {
+    --bar: 56px;
+    --tabs: 60px;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .app .rail .journey-links {
+    height: calc(var(--tabs) + var(--safe-bottom));
+    padding: 0 var(--edge) var(--safe-bottom);
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0;
+  }
+  .app .rail .journey-links a {
+    font-size: 12px;
+    line-height: 1.25;
+    gap: 3px;
+  }
+  .app .rail .journey-links a svg {
+    width: 19px;
+    height: 19px;
+  }
+  .app .journey footer {
+    padding-block: 8px 14px;
+  }
+  .app .content h1,
+  .app .content .school-title h1 {
+    font-size: clamp(24px, 6vw, 29px);
+    margin-bottom: 12px;
+  }
+  .app .content .school-title h1,
+  .app .content .between > h1 {
+    margin: 0;
+  }
+  .app .content h3 {
+    font-size: 19px;
+  }
+  .app .content p {
+    margin-block: 10px;
+  }
+  .app main.content {
+    padding-top: 16px;
+    padding-bottom: calc(var(--tabs) + var(--safe-bottom) + 20px);
+  }
+  .app .content .panel,
+  .app .learning .panel,
+  .app .book-card,
+  .app .reading-list a,
+  .app .trail-stop > div {
+    padding: 14px;
+    border-radius: 15px;
+  }
+  .app .content .panel.situation {
+    padding: 0;
+  }
+  .app .content :is(input[type='search'], input[type='text']) {
+    font-size: 16px;
+  }
+  .app .content .voice-options .pace select {
+    width: 100%;
+  }
+  .app .content .setup .between {
+    padding-block: 10px;
+  }
+  .app .content .panel.focus {
+    margin-top: 12px;
+  }
+  .app .content .eyebrow {
+    font-size: 11px;
+    margin-bottom: 8px;
+  }
+  .app .learning .study:has(.word-ear) > .glyph {
+    min-height: 94px;
+    font-size: 76px;
+  }
+  .app .learning .study:has(.word-ear) {
+    gap: 7px;
+  }
+  .app .learning .study:has(.word-ear) h2 {
+    font-size: 26px;
+  }
+  .app .learning .next-buttons {
+    padding-top: 12px;
+    gap: 9px;
+  }
+  .app .learning .lesson .focus-tools {
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .app .learning .lesson .free-route {
+    padding-block: 14px;
+  }
+  .app .lesson-round .glyph,
+  .app .content .focus .glyph {
+    font-size: clamp(68px, 11dvh, 96px);
+  }
+  .app .school-title {
+    margin-bottom: 14px;
+  }
+  .app .subject-picker,
+  .app .grade-picker {
+    margin-bottom: 14px;
+  }
+  .app .course-banner,
+  .app .scene-banner {
+    border-radius: 17px;
+  }
+  .app .course-banner > div,
+  .app .scene-banner > div {
+    padding: 15px;
+  }
+  .app .course-banner h2,
+  .app .scene-banner h2 {
+    font-size: 24px;
+  }
+  .app .course-banner p,
+  .app .scene-banner p {
+    font-size: 14px;
+    margin-block: 8px 14px;
+  }
+  @media (max-width: 570px) {
+    .app .course-banner > img,
+    .app .scene-banner > img {
+      max-height: 132px;
+    }
+  }
+  .app .chapter-card {
+    padding: 14px;
+    gap: 12px;
+  }
+  .app .course-tools {
+    margin-block: 16px 12px;
+  }
+  .app .training {
+    padding-top: 18px;
+  }
+  .app .practice-room .activity-grid button {
+    padding: 12px;
+    font-size: 15px;
+  }
+  .app .lesson-grid,
+  .app .activity-grid {
+    gap: 12px;
+  }
+  .app .atlas-top h1 {
+    font-size: clamp(23px, 5.9vw, 30px);
+  }
+  .app .atlas-top {
+    margin-block: 14px 12px;
+  }
+  .app .spread .passport {
+    padding: 15px;
+    row-gap: 9px;
+  }
+  .app .spread .passport h2 {
+    font-size: min(14.6cqi, 32px);
+  }
+  .app .spread .passport .primary {
+    margin-block: 3px;
+    padding-block: 10px;
+  }
+  .app .spread .sample {
+    margin-bottom: 10px;
+  }
+  .app .spread .preview-controls {
+    margin-bottom: 9px;
+  }
+  .app .spread .passport .preview-word {
+    padding-bottom: 9px;
+  }
+  .app .spread .glyph-key .soft {
+    min-height: 50px;
+    padding-block: 5px;
+  }
+  .app .spread .glyph-key b {
+    font-size: 22px;
+  }
+  .app .spread .passport .textlink {
+    min-height: 34px;
+  }
+  .app .picture-settings,
+  .app .picture-modes {
+    margin: 10px 0;
+    gap: 8px;
+  }
+  .app .picture-stage {
+    padding: 12px;
+    border-radius: 16px;
+  }
+  .app .picture-face {
+    min-height: 0;
+    gap: 12px;
+    padding-block: 10px 14px;
+  }
+  .app .picture-mat {
+    min-height: 120px;
+    padding: 8px;
+    border-radius: 13px;
+  }
+  .app .picture-mat img {
+    height: clamp(108px, calc(var(--space) - 482px), 184px);
+  }
+  .app .picture-room .picture-modes button {
+    font-size: 13px;
+    padding: 8px 4px;
+    min-width: 0;
+  }
+  .app .picture-room .picture-controls button {
+    padding: 8px;
+    min-width: 41px;
+  }
+  .app .picture-room .picture-recall p {
+    margin: 5px 0 8px;
+    font-size: 13px;
+  }
+  .app .picture-room .picture-answer .flash-example {
+    margin-block: 8px;
+    padding: 9px;
+  }
+  .app .picture-room .picture-answer h3 {
+    font-size: 17px;
+  }
+  .app .picture-room .picture-recall .primary {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+  .app .picture-room .picture-recall .row {
+    gap: 7px;
+  }
+  .app .picture-room .picture-settings select {
+    flex-basis: 120px;
+  }
+}
+@media (max-width: 760px) {
+  .app main.content:has(.writing-room) {
+    align-content: start;
+    padding-top: 10px;
+  }
+  .app .content .writing-room .desk-heading {
+    margin-bottom: 8px;
+  }
+  .app .content .writing-room .desk-heading h1 {
+    font-size: 24px;
+    margin: 0;
+  }
+  .app .desk-heading .eyebrow,
+  .desk-heading button span,
+  .pen-actions button span,
+  .app .pen-select .pen-switch,
+  .app .pen-voice .play-label,
+  .app .pen-voice .pace > svg:first-child {
+    display: none;
+  }
+  .desk-heading button {
+    padding: 8px;
+    min-height: 40px;
+    min-width: 42px;
+  }
+  .writing-desk {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'select' 'board' 'play' 'sample';
+    grid-template-rows: auto;
+    gap: 12px;
+  }
+  .writing-desk > * {
+    padding: 12px;
+    border-radius: 17px;
+  }
+  .writing-desk .pen-select {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 10px;
+    padding: 10px 12px;
+  }
+  .app .content .pen-select select.pen-system {
+    display: block;
+    padding: 7px 21px 7px 6px;
+    text-align-last: center;
+    background-position: right 5px center;
+    width: 100%;
+    min-height: 42px;
+    font-size: 15px;
+  }
+  .glyph-picker {
+    grid-column: 1/-1;
+    grid-row: 2;
+    gap: 9px;
+  }
+  .app .pen-voice .sounds:not(.glyph-key) {
+    gap: 6px;
+    justify-content: end;
+  }
+  .app .pen-voice .sounds:not(.glyph-key) button {
+    padding-inline: 7px;
+    min-width: 42px;
+    gap: 3px;
+  }
+  .app .pen-voice .pace {
+    padding-inline: 6px;
+    gap: 3px;
+  }
+  .app .pen-voice .sounds .soft {
+    gap: 0;
+  }
+  .writing-desk .pen-board {
+    --pad: min(100%, clamp(218px, calc(var(--space) - 416px), 350px));
+  }
+  .pen-caption {
+    min-height: 37px;
+  }
+  .pen-tip {
+    margin-top: 10px;
+  }
+  .pen-actions {
+    margin-top: 12px;
+  }
+  .pen-playback,
+  .pen-reference {
+    gap: 10px;
+  }
+  .pen-stamp {
+    width: 64px;
+    font-size: 44px;
+  }
+  .pen-sample {
+    gap: 12px;
+  }
+  .app .pen-card p {
+    margin: 0;
+  }
+  .guide-options input {
+    width: min(32vw, 138px);
+  }
+  .stroke-strip svg {
+    height: 35px;
+  }
+  .app .studio .pen-switch button.bare {
+    min-height: 40px;
+  }
+}
+@media (max-width: 380px) {
+  .app .studio .pen-switch button.bare,
+  .app .studio .pen-actions button {
+    font-size: 13px;
+    padding-inline: 5px;
+  }
+  .pen-caption small {
+    font-size: 12px;
+  }
+  .pen-actions {
+    gap: 7px;
+  }
+  .app .pen-playback .pen-demo button {
+    padding-inline: 8px;
+  }
+  .app .pen-playback strong {
+    font-size: 14px;
+  }
+  .app .pen-voice .sounds:not(.glyph-key) button {
+    padding-inline: 5px;
+  }
+  .app .pen-voice .sounds:not(.glyph-key) {
+    gap: 4px;
+  }
+  .writing-desk .pen-select {
+    gap: 9px 6px;
+    padding-inline: 9px;
+  }
+  .app .content .pen-select select.pen-system {
+    font-size: 14px;
+  }
+  .app .picture-room .picture-modes button {
+    font-size: 12px;
+  }
+  .app .atlas-top .map-guide {
+    font-size: 12px;
+  }
+}
+@media (max-width: 760px) and (max-height: 740px) {
+  .app main.content:has(.writing-room) {
+    padding-top: 6px;
+  }
+  .app .content .writing-room .desk-heading {
+    margin-bottom: 5px;
+  }
+  .app .writing-desk {
+    gap: 8px;
+  }
+  .app .writing-desk > * {
+    padding-block: 8px;
+  }
+  .app .writing-desk .pen-select {
+    row-gap: 7px;
+  }
+  .app .writing-desk .pen-actions {
+    margin-top: 8px;
+  }
+  .app .writing-desk .pen-caption {
+    min-height: 32px;
+  }
+  .app .writing-desk .pen-tip {
+    font-size: 12px;
+    margin-top: 7px;
+  }
+  .app .writing-desk .pen-board {
+    --pad: min(100%, clamp(210px, calc(var(--space) - 361px), 308px));
+  }
+}
+@media (max-height: 550px) and (orientation: landscape) {
+  .app {
+    --bar: 50px;
+  }
+  .app .rail .drawer {
+    max-height: calc(var(--space) - 8px);
+  }
+  .app .writing-desk .pen-board {
+    --pad: min(100%, clamp(196px, 57dvh, 278px));
+  }
+  .app .journey-view .destination {
+    padding-block: max(var(--safe-top), 12px) max(var(--safe-bottom), 12px);
+  }
+}
+.install-panel h2,
+.offline-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.app .install-panel h2 {
+  font-size: clamp(18px, 2vw, 23px);
+}
+.install-panel svg {
+  flex: none;
+}
+.install-panel h2 svg,
+.offline-row svg {
+  color: var(--green);
+}
+.offline-row {
+  padding: 13px 15px;
+  background: var(--tint);
+  border-radius: 13px;
+  margin: 14px 0;
+  align-items: start;
+}
+.offline-row svg {
+  margin-top: 3px;
+}
+.install-panel > small {
+  margin-top: 12px;
+}
+.install-panel > button {
+  font-size: 14px;
+}
+.app .install-panel + .setup {
+  margin-top: 16px;
+}
+
+.app .chart-room:is(.cinema, :fullscreen) {
+  padding: max(10px, var(--safe-top)) var(--edge)
+    calc(20px + var(--safe-bottom));
+  overscroll-behavior: contain;
+}
+.app .journey-view .journey-layout {
+  padding-inline: env(safe-area-inset-left) env(safe-area-inset-right);
+}
+@media (min-width: 761px) and (max-width: 900px) {
+  .app .spread .passport h2 {
+    font-size: min(5vw, 39px);
+  }
+}
+@media (min-width: 621px) and (max-width: 760px) {
+  .app .spread .passport h2 {
+    font-size: min(5vw, 34px);
+  }
+}
+
+@media (min-width: 761px) and (max-height: 650px) {
+  .app .writing-desk .pen-reference {
+    gap: 6px;
+  }
+  .app .writing-desk .pen-reference p {
+    font-size: 13px;
+  }
+  .app .writing-desk .pen-stamp {
+    width: 55px;
+    font-size: 36px;
+  }
+  .app .writing-desk .pen-sample b {
+    font-size: 20px;
+  }
+  .app .writing-desk > * {
+    padding-block: 9px;
+  }
+  .app .writing-desk .pen-playback {
+    gap: 7px;
+  }
+  .app .writing-desk .stroke-strip .bare {
+    flex-direction: row;
+    min-height: 38px;
+    padding-block: 3px;
+  }
+  .app .writing-desk .stroke-strip svg {
+    height: 27px;
+    width: 27px;
+  }
+}
+@media (display-mode: standalone) {
+  .app .rail,
+  .app .journey-links {
+    user-select: none;
+    -webkit-user-select: none;
+  }
+}
+
+.app .sense-note {
+  margin: 12px auto;
+  padding: 12px 15px;
+  max-width: 50ch;
+  text-align: left;
+  font-size: 0.94rem;
+  color: var(--ink);
+  line-height: 1.65;
+  background: var(--tint);
+  border-inline-start: 3px solid var(--green);
+  border-radius: 4px 14px 14px 4px;
+}
+.app .sample .quiet-character {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  flex: 1;
+  min-width: 0;
+  min-height: 56px;
+  padding-block: 5px;
+  border-radius: 14px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+}
+.app .quiet-character b {
+  font: 500 clamp(21px, 2.2vw, 34px)/1.2 var(--serif);
+}
+.app .quiet-character:hover {
+  border-color: var(--green);
+}
+
+/* Let the illustration take the space left by the actual stop information. */
+@media (max-width: 690px) and (orientation: portrait),
+  (orientation: landscape) and (max-height: 500px) {
+  .app .journey-view .journey-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(210px, 1fr) auto;
+    height: 100%;
+  }
+  .app .journey-view .journey-stage {
+    height: 100%;
+    min-height: 0;
+    max-height: none;
+    aspect-ratio: auto;
+  }
+  .app .journey-view .journey-stage .world {
+    inset: 0;
+    transform: none;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    aspect-ratio: auto;
+  }
+  .app .journey-view .world img {
+    object-fit: cover;
+    object-position: center;
+  }
+  .app .journey-view .destination {
+    display: flex;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: clamp(12px, 2.3dvh, 22px);
+    padding: clamp(14px, 2.6dvh, 24px) 6vw max(16px, var(--safe-bottom));
+    border-top: 1px solid var(--line);
+  }
+  .app .journey-view .spot-controls {
+    gap: clamp(7px, 1.4dvh, 14px);
+  }
+  .app .journey-view .marker {
+    min-height: 38px;
+    font-size: clamp(11px, 3vw, 13px);
+  }
+  .app .journey-view .spot-info p {
+    margin-top: 8px;
+  }
+}
+@media (max-height: 650px) and (max-width: 690px),
+  (orientation: landscape) and (max-height: 500px) {
+  .app .journey-view .spot-symbol {
+    display: none;
+  }
+  .app .journey-view .spot-info h2 {
+    font-size: 24px;
+    margin-top: 3px;
+  }
+  .app .journey-view .spot-info p {
+    font-size: 14px;
+    line-height: 1.4;
+    margin-top: 5px;
+  }
+}
+@media (orientation: landscape) and (max-height: 500px) {
+  .app .journey-view .journey-layout {
+    grid-template-columns: minmax(0, 1fr) clamp(225px, 36vw, 335px);
+    grid-template-rows: minmax(100%, auto);
+  }
+  .app .journey-view .destination {
+    padding: max(10px, var(--safe-top)) 14px max(10px, var(--safe-bottom));
+    justify-content: center;
+    gap: 10px;
+  }
+  .app .journey-view .marker {
+    font-size: 11px;
+    padding: 3px 6px;
+    gap: 3px;
+  }
+  .app .journey-view .marker span {
+    width: 20px;
+    height: 20px;
+    font-size: 11px;
+  }
+  .app .journey-view .destination > .between {
+    position: absolute;
+    top: max(8px, var(--safe-top));
+    right: max(8px, env(safe-area-inset-right));
+  }
+  .app .journey-view .destination > .between .eyebrow {
+    display: none;
+  }
+  .app .journey-view .spot-info small {
+    display: block;
+    padding-right: 40px;
+  }
+}
+.app .practice-paths {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 16px auto;
+  flex-wrap: wrap;
+}
+.app .practice-paths a {
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  background: var(--paper);
+  box-shadow: 0 2px 0 var(--line);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  min-height: 44px;
+}
+.app .practice-paths svg {
+  color: var(--green);
+  width: 18px;
+}
+.app .practice-paths a:hover {
+  background: var(--tint);
+  border-color: var(--green);
+}
+.app .chapter-jump,
+.app .related-topic {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 14px;
+  flex-wrap: wrap;
+  margin: 12px auto 20px;
+  color: var(--muted);
+}
+.app .chapter-jump select,
+.app .related-topic select {
+  max-width: 100%;
+  min-width: 0;
+}
+.app .chapter-card,
+.app .group {
+  scroll-margin-top: 100px;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 180px;
+}
+.app .written-form {
+  font-size: 1.3rem;
+  color: var(--green);
+  margin: 6px auto;
+}
+.app .chapter-heading span {
+  min-width: 2.3em;
+}
+@media (max-width: 600px) {
+  .app .practice-paths {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .app .practice-paths a {
+    padding: 8px 2px;
+    flex-direction: column;
+    gap: 4px;
+    font-size: clamp(11px, 3.05vw, 14px);
+    letter-spacing: -0.02em;
+  }
+  .app .chapter-jump {
+    font-size: 13px;
+    gap: 6px;
+  }
+  .app .chapter-jump select {
+    width: 60%;
+    font-size: 14px;
+  }
+}

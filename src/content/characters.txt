@@ -1,0 +1,138 @@
+#Counting to five
+一1 one 一つ ひとつ one_item
+二2 two 二人 ふたり two_people
+三3 three 三月 さんがつ March
+四5 four 四時 よじ four_o’clock
+五4 five 五日 いつか fifth_day
+#Counting to ten
+六4 six 六月 ろくがつ June
+七2 seven 七時 しちじ seven_o’clock
+八2 eight 八日 ようか eighth_day
+九2 nine 九月 くがつ September
+十2 ten 十日 とおか tenth_day
+#Reading prices
+百6 hundred 百円 ひゃくえん one_hundred_yen
+千3 thousand 千円 せんえん one_thousand_yen
+万3 ten_thousand 一万 いちまん ten_thousand
+円4 yen 五円 ごえん five_yen
+半5 half 七時半 しちじはん half_past_seven
+#Calendar signs
+日4 day 日曜日 にちようび Sunday
+月4 moon 月曜日 げつようび Monday
+金8 gold 金曜日 きんようび Friday
+土3 soil 土曜日 どようび Saturday
+年6 year 来年 らいねん next_year
+#Reading the clock
+時10 time 時間 じかん time
+分4 minute 五分 ごふん five_minutes
+今4 now 今朝 けさ this_morning
+午4 noon 午前 ごぜん morning
+週11 week 来週 らいしゅう next_week
+#Order and frequency
+毎6 every 毎日 まいにち every_day
+前9 front 名前 なまえ name
+後9 after 午後 ごご afternoon
+先6 ahead 先月 せんげつ last_month
+何7 what 何時 なんじ what_time
+#Finding a seat
+上3 above 上 うえ above
+下3 below 下 した below
+中4 inside 中 なか inside
+左5 left 左手 ひだりて left_hand
+右5 right 右手 みぎて right_hand
+#Reading exits
+北5 north 北口 きたぐち north_exit
+南9 south 南口 みなみぐち south_exit
+東8 east 東口 ひがしぐち east_exit
+西6 west 西口 にしぐち west_exit
+外5 outside 外国 がいこく foreign_country
+#Describing size
+大3 big 大きい おおきい big
+小3 small 小さい ちいさい small
+長8 long 長い ながい long
+高10 high 高い たかい high_or_expensive
+安6 inexpensive 安い やすい inexpensive
+#Comparing choices
+新13 new 新しい あたらしい new
+古5 old 古い ふるい old
+多6 many 多い おおい many
+少4 few 少し すこし a_little
+早6 early 早い はやい early
+#Colours in context
+白5 white 白い しろい white
+赤7 red 赤い あかい red
+青8 blue 青い あおい blue
+黒11 black 黒い くろい black
+色6 colour 色 いろ colour
+#People and identity
+人2 person 日本人 にほんじん Japanese_person
+男7 man 男の子 おとこのこ boy
+女3 woman 女の子 おんなのこ girl
+子3 child 子ども こども child
+私7 I 私 わたし I
+#Family and friends
+父4 father 父 ちち my_father
+母5 mother 母 はは my_mother
+友4 friend 友達 ともだち friend
+名6 name 名前 なまえ name
+国8 country 国 くに country
+#The school gate
+生5 life 学生 がくせい student
+学8 study 大学 だいがく university
+校10 school 学校 がっこう school
+本5 book 本屋 ほんや bookshop
+語14 language 日本語 にほんご Japanese_language
+#Around the office
+会6 meet 会う あう to_meet
+社7 company 会社 かいしゃ company
+員10 member 社員 しゃいん employee
+店8 shop 店 みせ shop
+休6 rest 休み やすみ day_off
+#Trips and movement
+行6 go 行く いく to_go
+来7 come 来る くる to_come
+帰10 return 帰る かえる to_return_home
+入2 enter 入り口 いりぐち entrance
+出5 exit 出口 でぐち exit
+#Communication
+見7 see 見る みる to_see
+聞14 listen 聞く きく to_listen
+読14 read 読む よむ to_read
+書10 write 書く かく to_write
+話13 speak 話す はなす to_speak
+#A day out
+買12 buy 買う かう to_buy
+食9 eat 食べる たべる to_eat
+飲12 drink 飲む のむ to_drink
+立5 stand 立つ たつ to_stand
+待9 wait 待つ まつ to_wait
+#On the move
+車7 vehicle 車 くるま car
+電13 electricity 電車 でんしゃ electric_train
+駅14 station 駅前 えきまえ station_area
+道12 road 道 みち road
+門8 gate 門 もん gate
+#Weather report
+天4 heavens 天気 てんき weather
+気6 spirit 元気 げんき well
+雨8 rain 雨 あめ rain
+空8 sky 青空 あおぞら blue_sky
+花7 flower 花屋 はなや florist
+#Living creatures
+魚11 fish 魚 さかな fish
+犬4 dog 犬 いぬ dog
+牛4 cow 牛乳 ぎゅうにゅう milk
+馬10 horse 馬 うま horse
+鳥11 bird 鳥 とり bird
+#Using your senses
+手4 hand 手紙 てがみ letter
+足7 foot 足 あし foot
+口3 mouth 入口 いりぐち entrance
+耳6 ear 耳 みみ ear
+目5 eye 目 め eye
+#Daily routines in kanji
+力2 strength 力 ちから strength
+朝12 morning 朝 あさ morning
+昼9 noon 昼ご飯 ひるごはん lunch
+夜8 night 今夜 こんや tonight
+言7 say 言う いう to_say

@@ -1,0 +1,228 @@
+#Greetings
+こんにちは hello こんにちは、げんきですか。 Hello, how are you?
+おはよう good_morning おはよう、ゆきさん。 Good morning, Yuki.
+こんばんは good_evening こんばんは、たなかさん。 Good evening, Tanaka.
+ありがとう thank_you ありがとう、たすかったよ。 Thanks, that helped.
+すみません excuse_me すみません、えきはどこですか。 Excuse me, where is the station?
+#Meeting someone
+はじめまして nice_to_meet_you はじめまして、ケンです。 Nice to meet you. I’m Ken.
+わたし I わたしはがくせいです。 I’m a student.
+なまえ name おなまえは？ Your name?
+にほん Japan にほんからきました。 I came from Japan.
+ともだち friend ともだちにあいます。 I’ll meet a friend.
+#Numbers 1–5
+いち one いちたすいちはにです。 One plus one is two.
+に two にたすいちはさんです。 Two plus one is three.
+さん three さんたすにはごです。 Three plus two is five.
+よん four にたすにはよんです。 Two plus two is four.
+ご five ごたすごはじゅうです。 Five plus five is ten.
+#Numbers 6–10
+ろく six さんたすさんはろくです。 Three plus three is six.
+なな seven ごたすにはななです。 Five plus two is seven.
+はち eight よんたすよんははちです。 Four plus four is eight.
+きゅう nine はちたすいちはきゅうです。 Eight plus one is nine.
+じゅう ten ろくたすよんはじゅうです。 Six plus four is ten.
+#Colours
+あか red あかがすきです。 I like red.
+あお blue そらのいろはあおです。 The colour of the sky is blue.
+しろ white しろをえらびます。 I’ll choose white.
+くろ black くろもあります。 We have black too.
+みどり green みどりのかばんです。 It’s a green bag.
+#My family
+かぞく family かぞくとすんでいます。 I live with my family.
+ちち my_father ちちはせんせいです。 My father is a teacher.
+はは my_mother はははうちにいます。 My mother is at home.
+あに my_older_brother あにはがくせいです。 My older brother is a student.
+いもうと younger_sister いもうとがいます。 I have a younger sister.
+#At the café
+みず water みずをください。 Water, please.
+おちゃ tea おちゃをのみます。 I drink tea.
+コーヒー coffee コーヒーをおねがいします。 Coffee, please.
+ミルク milk ミルクをいれます。 I’ll add milk.
+ケーキ cake ケーキをたべます。 I eat cake.
+#Food
+ごはん cooked_rice ごはんをたべます。 I eat rice.
+パン bread パンをかいます。 I buy bread.
+さかな fish さかながすきです。 I like fish.
+やさい vegetables やさいをきります。 I cut vegetables.
+りんご apple りんごをひとつください。 One apple, please.
+#Animals
+いぬ dog いぬがいます。 There’s a dog.
+ねこ cat ねこがねています。 The cat is sleeping.
+とり bird とりがとびます。 A bird flies.
+うま horse うまにのります。 I ride a horse.
+うさぎ rabbit うさぎがかわいいです。 The rabbit is cute.
+#Nature
+やま mountain やまにのぼります。 I climb a mountain.
+かわ river かわでおよぎます。 I swim in the river.
+うみ sea うみがみえます。 I can see the sea.
+はな flower はながさきます。 Flowers bloom.
+さくら cherry_blossom さくらがきれいです。 The cherry blossoms are beautiful.
+#Time
+きょう today きょうはやすみです。 Today is a day off.
+あした tomorrow あしたいきます。 I’ll go tomorrow.
+きのう yesterday きのうはあめでした。 It rained yesterday.
+あさ morning あさ、はしります。 I run in the morning.
+よる night よる、ほんをよみます。 At night I read a book.
+#Directions
+みぎ right みぎにまがります。 I turn right.
+ひだり left ひだりにまがります。 I turn left.
+うえ above つくえのうえにあります。 It’s on the desk.
+した below いすのしたにいます。 It’s under the chair.
+まえ front えきのまえであいます。 We’ll meet in front of the station.
+#Transportation
+えき station えきまであるきます。 I walk to the station.
+でんしゃ train でんしゃにのります。 I take the train.
+バス bus バスにのります。 I take the bus.
+くるま car くるまがあります。 I have a car.
+じてんしゃ bicycle じてんしゃでいきます。 I go by bike.
+#School
+がっこう school がっこうにいきます。 I go to school.
+がくせい student わたしはがくせいです。 I’m a student.
+せんせい teacher せんせいにききます。 I ask the teacher.
+ほん book ほんをよみます。 I read a book.
+えんぴつ pencil えんぴつでかきます。 I write with a pencil.
+#Work
+しごと work しごとがおわりました。 Work is over.
+かいしゃ company かいしゃではたらきます。 I work at a company.
+でんわ telephone でんわをかけます。 I make a phone call.
+メール email メールをおくります。 I send an email.
+かいぎ meeting かいぎがあります。 There’s a meeting.
+#Shopping
+みせ shop みせにはいります。 I enter the shop.
+おかね money おかねをはらいます。 I pay money.
+いくら how_much これはいくらですか。 How much is this?
+かばん bag かばんをかいます。 I buy a bag.
+えん yen ひゃくえんです。 It’s 100 yen.
+#Feelings
+うれしい happy とてもうれしいです。 I’m very happy.
+かなしい sad すこしかなしいです。 I’m a little sad.
+たのしい fun べんきょうはたのしいです。 Studying is fun.
+ねむい sleepy もうねむいです。 I’m already sleepy.
+すき fond_of ねこがすきです。 I like cats.
+#Everyday verbs
+たべる to_eat パンをたべる。 I eat bread.
+のむ to_drink みずをのむ。 I drink water.
+いく to_go えきにいく。 I go to the station.
+みる to_watch テレビをみる。 I watch TV.
+よむ to_read ほんをよむ。 I read a book.
+#Describing things
+おおきい big おおきいいえです。 It’s a big house.
+ちいさい small ちいさいねこです。 It’s a small cat.
+あたらしい new あたらしいほんです。 It’s a new book.
+おいしい delicious ケーキがおいしいです。 The cake is delicious.
+たかい expensive このかばんはたかいです。 This bag is expensive.
+#Useful expressions
+おねがいします please これをおねがいします。 This one, please.
+だいじょうぶ okay だいじょうぶですか。 Are you okay?
+がんばって do_your_best あした、がんばってね。 Good luck tomorrow!
+またね see_you じゃあ、またね。 Well, see you later.
+いただきます said_before_eating では、いただきます。 Well then, let’s eat.
+#Family at home
+あね older_sister 姉は学生です。 My older sister is a student.
+おとうと younger_brother 弟は十歳です。 My younger brother is ten.
+むすこ son 息子と公園に行きます。 I go to the park with my son.
+むすめ daughter 娘は音楽が好きです。 My daughter likes music.
+りょうしん parents 両親は元気です。 My parents are well.
+#Head and face
+あたま head 頭が痛いです。 My head hurts.
+かお face 顔を洗います。 I wash my face.
+め eye 目を開けます。 I open my eyes.
+みみ ear 耳が大きいです。 The ears are big.
+くち mouth 口を開けてください。 Please open your mouth.
+#Body parts
+て hand 手を洗います。 I wash my hands.
+あし foot 足が痛いです。 My foot hurts.
+ゆび finger 指を曲げます。 I bend my finger.
+かた shoulder 肩が痛いです。 My shoulder hurts.
+おなか stomach おなかがすきました。 I’m hungry.
+#Days of the week
+げつようび Monday 月曜日は休みです。 I’m off on Monday.
+かようび Tuesday 火曜日に来ます。 I’ll come on Tuesday.
+すいようび Wednesday 水曜日に泳ぎます。 I swim on Wednesdays.
+もくようび Thursday 木曜日は忙しいです。 I’m busy on Thursday.
+きんようび Friday 金曜日に会いましょう。 Let’s meet on Friday.
+#Weekend plans
+どようび Saturday 土曜日に働きます。 I work on Saturdays.
+にちようび Sunday 日曜日は家にいます。 I’m home on Sundays.
+しゅうまつ weekend 週末は何をしますか。 What are you doing this weekend?
+こんしゅう this_week 今週は忙しいです。 I’m busy this week.
+らいしゅう next_week 来週また来ます。 I’ll come again next week.
+#At the station
+きっぷ ticket 切符を買います。 I buy a ticket.
+ホーム platform ホームで待ちます。 I’ll wait on the platform.
+れっしゃ train 列車が来ます。 A train is coming.
+いりぐち entrance 入口はどこですか。 Where is the entrance?
+でぐち exit 出口はあちらです。 The exit is over there.
+#At the market
+くだもの fruit 果物を買います。 I buy fruit.
+きのこ mushroom きのこを入れます。 I’ll add mushrooms.
+とうふ tofu 豆腐が好きです。 I like tofu.
+たまご egg 卵を一つください。 One egg, please.
+こめ uncooked_rice 米を洗います。 I wash the rice.
+#Relatives
+そふ my_grandfather 祖父は元気です。 My grandfather is well.
+そぼ my_grandmother 祖母に電話します。 I’ll call my grandmother.
+おじ my_parent’s_younger_brother 叔父は大阪に住んでいます。 My uncle lives in Osaka.
+おば my_parent’s_younger_sister 叔母に会います。 I’ll see my aunt.
+きょうだい siblings 兄弟はいますか。 Do you have siblings?
+#Family relationships
+ふうふ married_couple 二人は夫婦です。 They are married.
+こども child 子どもと遊びます。 I play with my child.
+おっと my_husband 夫は教師です。 My husband is a teacher.
+つま my_wife 妻は料理が好きです。 My wife likes cooking.
+まご grandchild 孫と遊びます。 I play with my grandchild.
+#On the road
+トラック truck 赤いトラックです。 It’s a red truck.
+バイク motorcycle バイクに乗ります。 I ride a motorcycle.
+タクシー taxi タクシーを呼びます。 I’ll call a taxi.
+ちかてつ subway 地下鉄は便利です。 The subway is convenient.
+じょうききかんしゃ steam_locomotive 蒸気機関車の写真です。 It’s a photo of a steam locomotive.
+#Travelling further
+しんかんせん bullet_train 新幹線で京都に行きます。 I’m taking the bullet train to Kyoto.
+ひこうき airplane 飛行機が見えます。 I can see a plane.
+ふね ship 船で島に行きます。 I’m going to the island by boat.
+くうこう airport 空港は遠いです。 The airport is far away.
+みなと port 港へ行きます。 I go to the port.
+#Vegetables
+きゅうり cucumber きゅうりを切ります。 I’ll slice the cucumber.
+トマト tomato トマトを二つください。 Two tomatoes, please.
+なす aubergine なすを焼きます。 I’ll grill the aubergine.
+まめ beans 豆をゆでます。 I’ll boil the beans.
+キャベツ cabbage キャベツを洗います。 I’ll wash the cabbage.
+#Leafy greens and potatoes
+はくさい Chinese_cabbage 鍋に白菜を入れます。 I’ll put Chinese cabbage in the hot pot.
+ほうれんそう spinach ほうれん草を食べます。 I eat spinach.
+ねぎ spring_onion ねぎを細かく切ります。 I’ll finely chop the spring onion.
+レタス lettuce レタスは新鮮です。 The lettuce is fresh.
+じゃがいも potato じゃがいもはありますか。 Do you have potatoes?
+#In the kitchen
+だいこん daikon_radish 大根は白いです。 Daikon is white.
+たまねぎ onion 玉ねぎを炒めます。 I’ll fry the onion.
+にんじん carrot にんじんを一本買います。 I’ll buy one carrot.
+にんにく garlic にんにくを入れます。 I’ll add garlic.
+しょうが ginger しょうがを切ります。 I’ll slice the ginger.
+#Fruit basket
+いちご strawberry いちごが好きです。 I like strawberries.
+もも peach この桃は甘いです。 This peach is sweet.
+すいか watermelon 夏にすいかを食べます。 I eat watermelon in summer.
+ぶどう grapes ぶどうを洗います。 I wash the grapes.
+なし Japanese_pear 梨を半分に切ります。 I cut a pear in half.
+#At the fruit shop
+みかん mandarin_orange みかんを一つください。 One mandarin, please.
+バナナ banana 朝はバナナを食べます。 I have a banana in the morning.
+マンゴー mango マンゴーのジュースです。 It’s mango juice.
+メロン melon このメロンはいくらですか。 How much is this melon?
+レモン lemon レモンは酸っぱいです。 Lemons are sour.
+#Tea and juice
+ジュース juice ジュースを飲みますか。 Would you like some juice?
+りょくちゃ green_tea 緑茶が好きです。 I like green tea.
+こうちゃ black_tea 紅茶にミルクを入れます。 I add milk to black tea.
+アイスコーヒー iced_coffee アイスコーヒーを一つお願いします。 One iced coffee, please.
+のみもの drink 飲み物は何にしますか。 What would you like to drink?
+#On the drinks menu
+ビール beer これはビールですか。 Is this beer?
+ワイン wine ワインは赤と白があります。 There is red and white wine.
+おさけ alcohol お酒は飲みません。 I don’t drink alcohol.
+サイダー soda サイダーをください。 A soda, please.
+むぎちゃ barley_tea 麦茶を飲みます。 I drink barley tea.

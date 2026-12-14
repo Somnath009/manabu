@@ -1,0 +1,399 @@
+.desk-heading,
+.pen-demo,
+.pen-sample,
+.pen-caption,
+.guide-options,
+.pen-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.desk-heading {
+  margin-bottom: 20px;
+}
+.app .desk-heading :is(h1, .eyebrow) {
+  margin: 0;
+}
+.app .desk-heading .eyebrow {
+  margin-bottom: 6px;
+}
+.desk-heading button svg,
+.pen-actions svg {
+  width: 18px;
+}
+.desk-credit {
+  margin-top: 18px;
+  text-align: center;
+}
+.desk-credit,
+.desk-credit .textlink {
+  font-size: 13px;
+}
+.writing-desk {
+  display: grid;
+  grid-template-columns: minmax(332px, 39fr) minmax(0, 61fr);
+  grid-template-areas: 'select board' 'sample board' 'play board';
+  grid-template-rows: auto 1fr auto;
+  gap: 16px 22px;
+  align-items: stretch;
+}
+.writing-desk > * {
+  background:
+    linear-gradient(135deg, var(--spark), transparent 40%), var(--paper);
+  border-radius: 22px;
+  border: 1px solid var(--line);
+  box-shadow:
+    inset 0 1px var(--facet),
+    var(--shadow);
+  padding: clamp(16px, 2vw, 23px);
+  min-width: 0;
+}
+.pen-select {
+  grid-area: select;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.pen-voice {
+  text-align: center;
+  min-width: 0;
+}
+.pen-voice .sounds {
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.pen-switch {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border: 1px solid var(--line);
+  background: var(--layer);
+  border-radius: 15px;
+  padding: 4px;
+  gap: 3px;
+}
+.app .studio .pen-switch button.bare {
+  color: var(--muted);
+  padding: 7px 2px;
+  min-width: 0;
+  min-height: 38px;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid transparent;
+  transition:
+    background-color 0.18s,
+    color 0.18s;
+  transform: none;
+  border-radius: 11px;
+}
+.app .studio .pen-switch button.bare:hover:where([data-hover] *) {
+  color: var(--ink);
+  background: var(--key);
+}
+.app .studio .pen-switch button.bare[aria-pressed='true'] {
+  background: var(--tint);
+  color: var(--green);
+  border-color: color-mix(in srgb, var(--green) 46%, transparent);
+  box-shadow:
+    inset 0 1px var(--facet),
+    0 2px 3px var(--shade);
+}
+.glyph-picker {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  gap: 10px;
+}
+.glyph-picker button {
+  padding: 0;
+}
+.app .glyph-picker select {
+  width: 100%;
+  font-size: 17px;
+}
+.pen-reference {
+  grid-area: sample;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+  background:
+    linear-gradient(
+      120deg,
+      color-mix(in srgb, var(--sakura) 40%, transparent),
+      transparent 78%
+    ),
+    var(--paper);
+}
+.pen-sample {
+  gap: 16px;
+}
+.pen-sample div {
+  flex: 1;
+  min-width: 0;
+}
+.pen-sample b {
+  font-size: 23px;
+  line-height: 1.45;
+  font-weight: 600;
+}
+.pen-sample small:first-child {
+  color: var(--red);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 650;
+  font-size: 11px;
+}
+.pen-stamp {
+  display: grid;
+  place-items: center;
+  width: 82px;
+  aspect-ratio: 1;
+  font:
+    54px/1 'Hiragino Mincho ProN',
+    'Yu Mincho',
+    serif;
+  background: var(--sakura);
+  color: var(--red);
+  border: 1px solid color-mix(in srgb, var(--red) 34%, transparent);
+  border-radius: 19px;
+  transform: rotate(-4deg);
+  outline: 1px solid color-mix(in srgb, var(--red) 24%, transparent);
+  outline-offset: -6px;
+}
+.pen-reference p {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin: 0;
+  font-size: 14px;
+}
+.pen-reference p svg {
+  color: var(--red);
+  width: 17px;
+}
+.pen-playback {
+  grid-area: play;
+  display: grid;
+  gap: 15px;
+}
+.pen-demo strong {
+  margin-right: auto;
+  font-size: 16px;
+}
+.app .studio .pen-demo button {
+  min-width: 42px;
+  padding: 8px 11px;
+  min-height: 41px;
+}
+.pen-demo button svg {
+  width: 17px;
+}
+.stroke-strip {
+  display: flex;
+  gap: 8px;
+}
+.app .stroke-strip .bare {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  font-size: 12px;
+  gap: 3px;
+  padding: 6px 1px 4px;
+  background: var(--layer);
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.app
+  .stroke-strip
+  .bare:is(
+    [aria-current='step'],
+    :hover:where([data-hover] *),
+    :focus-visible
+  ) {
+  background: var(--sakura);
+  border-color: color-mix(in srgb, var(--red) 60%, transparent);
+  color: var(--red);
+  transform: none;
+}
+.stroke-strip svg {
+  width: min(100%, 42px);
+  height: 42px;
+  color: var(--ink);
+}
+.guide-options {
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.app .guide-options .bare {
+  padding: 4px 8px;
+  color: var(--muted);
+  min-height: 38px;
+  font-size: 14px;
+  gap: 6px;
+}
+.app .guide-options .bare[aria-pressed='true'] {
+  color: var(--green);
+  background: var(--tint);
+}
+.guide-options svg {
+  width: 17px;
+}
+.studio .guide-options label {
+  gap: 10px;
+  color: var(--muted);
+}
+.guide-options input {
+  cursor: pointer;
+  width: clamp(80px, 10vw, 132px);
+  height: 32px;
+}
+.writing-desk .pen-board {
+  grid-area: board;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background:
+    radial-gradient(
+      ellipse at 50% 50%,
+      color-mix(in srgb, var(--tint) 58%, transparent),
+      transparent 76%
+    ),
+    var(--paper);
+  --pad: min(100%, clamp(260px, calc(100dvh - var(--desk-chrome)), 444px));
+}
+.pen-board > :is(.pen-caption, .pen-switch, .pen-actions, .pen-tip) {
+  width: var(--pad);
+  margin-inline: auto;
+}
+.pen-caption {
+  min-height: 46px;
+  gap: 5px;
+}
+.pen-caption small {
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.pen-caption small:first-child {
+  color: var(--green);
+  font-weight: 600;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.pen-caption svg {
+  width: 16px;
+}
+.pen-caption button.bare {
+  font-size: 14px;
+  min-height: 36px;
+  padding: 4px 8px;
+}
+.pen-board .paper {
+  width: var(--pad);
+  background: var(--key);
+  margin: 0 auto;
+  border-radius: 17px;
+  overflow: hidden;
+  box-shadow:
+    inset 0 2px 8px var(--shade),
+    0 2px var(--facet);
+  border-color: color-mix(in srgb, var(--green) 22%, var(--line));
+}
+.dark .pen-board .paper {
+  background: #080a09;
+}
+.pen-board .paper.gridlines {
+  background-image:
+    linear-gradient(
+      to right,
+      color-mix(in srgb, var(--ink) 6%, transparent) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      color-mix(in srgb, var(--ink) 6%, transparent) 1px,
+      transparent 1px
+    );
+  background-size: 12.5% 12.5%;
+  background-position: -0.5px -0.5px;
+}
+.pen-board .paper > svg {
+  color: var(--green);
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.pen-board canvas {
+  color: var(--ink);
+  touch-action: none;
+}
+.pen-actions {
+  margin-top: 17px;
+}
+.app .studio .pen-actions button {
+  min-width: 44px;
+  padding: 10px 12px;
+  gap: 7px;
+  font-size: 14px;
+}
+.app .studio .pen-actions .primary {
+  flex: 1;
+}
+.pen-tip {
+  text-align: center;
+  margin: 14px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.pen-tip.feedback {
+  color: var(--green);
+  font-weight: 600;
+}
+.inline-pen {
+  --pad: min(100%, 340px);
+  max-width: 100%;
+  margin: 12px auto;
+  text-align: center;
+  container-type: inline-size;
+}
+.inline-pen .pen-demo,
+.inline-pen .guide-options {
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 12px;
+  gap: 10px;
+}
+.inline-pen .pen-caption small:last-child {
+  text-align: right;
+}
+@container (max-width:316px) {
+  .app .studio .pen-switch button.bare,
+  .app .studio .pen-actions button {
+    font-size: 12px;
+    padding-inline: 3px;
+  }
+  .pen-actions {
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .pen-caption small {
+    font-size: 11px;
+  }
+}
+@media print {
+  .writing-room :is(.desk-heading, .desk-credit, .pen-card, .pen-board) {
+    display: none;
+  }
+  .writing-desk {
+    display: block;
+  }
+  .writing-desk .sheet {
+    box-shadow: none;
+    border: 0;
+    padding: 0;
+  }
+}

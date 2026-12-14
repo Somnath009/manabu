@@ -1,0 +1,50 @@
+わたし＿がくせいです。|は|を に で|は sets the topic for a noun statement. There is no action with an object here.|first-sentences
+みず＿のみます。|を|に で へ|Water is the direct object of 飲みます, so use を.|first-sentences
+がっこう＿べんきょうします。|で|を へ から|で marks the place of study. へ would mark movement towards a destination.|destinations-and-actions
+バス＿えきへいきます。|で|を へ の|The bus is the means of transport, marked by で. へ already identifies the destination.|tools-and-transport
+これはあね＿かばんです。|の|を も に|の links the owner あね to her bag.|names-and-belonging
+つくえのうえにほんが＿。|あります|います します きます|A book is an object, so use あります to say it is there.|living-things-and-objects
+いすのしたにいぬが＿。|います|あります します のみます|An animal is a living presence. Use います for its location.|living-things-and-objects
+まいあさしちじ＿おきます。|に|を へ の|七時 is a specific time. Put に between the time and action.|times-and-dates
+きのう、えいがを＿。|みました|みます みません みましょう|Yesterday calls for past tense. みました is the only past form here.|polite-verb-tense
+このへやはあまり＿。|ひろくないです|ひろいでした ひろいじゃないです ひろくです|あまり needs a negative here. Replace the final い with くない.|changing-i-adjectives
+＿まちはしずかです。|この|これ ここ どれ|A noun follows directly, so choose この. これ would stand alone.|this-and-that
+＿はわたしのほんです。|これ|この どの あの|Before は you need an independent word. この must be followed by a noun.|this-and-that
+へや＿だれがいますか。|に|を へ の|に marks the place where someone is. へ would indicate direction.|position-with-に
+えんぴつ＿なまえをかきます。|で|を へ の|The pencil is a tool. The name is already marked with を.|tools-and-transport
+あした、ともだち＿いっしょにいきます。|と|を の が|と before いっしょに identifies the companion.|together-and-lists
+ここからえき＿あるきます。|まで|から を の|ここから gives the start. まで completes the route with the endpoint.|from-and-until
+これは＿ほんですか。|だれの|だれ どこ どれ|だれの asks whose. The の links the owner to ほん.|names-and-belonging
+きのうはにちようび＿。|でした|ます しました あります|にちようび is a noun. Its polite affirmative past ends in でした.|polite-noun-endings
+にほんご＿わかりますか。|が|を に へ|In this basic pattern, が marks the language understood.|likes-and-skills
+このパンは＿おいしいです。|やすくて|やすいで やすいと やすくに|An い adjective connects to a second description by replacing い with くて.|changes-and-descriptions
+ここでしゃしんを＿もいいですか。|とって|とる とり とった|Permission uses the て form plus もいいですか. とる changes to とって.|permission-and-rules
+ゆっくり＿ください。|はなして|はなす はなした はなさ|A polite request needs the て form. A verb ending in す changes to して.|more-te-forms
+いま、しんぶんを＿います。|よんで|よむ よみ よんだ|Before います use the て form. む becomes んで in よむ.|right-now-and-ongoing-states
+このホテルは＿です。|しずか|しずかな しずかに しずかい|静か is a な adjective. Drop な directly before です.|changing-na-adjectives
+＿へやにすみたいです。|きれいな|きれい きれいくて きれいの|きれい needs な before the noun へや even though it ends in い.|describing-nouns
+あしたいっしょにごはんを＿ませんか。|たべ|たべる たべた たべて|Use the stem before ませんか to invite someone to eat.|inviting-a-friend
+にほんへ＿たいです。|いき|いく いって いった|Replace ます in いきます with たいです to express a wish.|what-you-want
+きっぷをに＿ください。|まい|にん ひき さつ|Tickets are flat, so count them with 枚. 人 counts people.|counting-things
+きょうはきのう＿さむいです。|より|まで へ の|より marks yesterday as the reference point for colder weather.|comparisons
+ねる＿、はをみがきます。|まえに|あとで てから でした|まえに takes a dictionary verb. あとで would require ねた.|before-and-after
+ごはんを＿あとで、さんぽします。|たべた|たべる たべて たべ|Use the plain past before あとで because eating happens first.|before-and-after
+あした、ほんを＿にいきます。|かい|かう かって かった|The purpose of going is buying. Use the stem of かいます before に.|going-for-a-purpose
+わたしはおよぐ＿ができます。|こと|もの ところ ほう|こと turns the action into an activity that the speaker can do.|ability
+しゅう＿さんかい、はしります。|に|へ が の|The frequency pattern is period plus に plus number of times.|duration-and-frequency
+きょうは＿なりました。|あたたかく|あたたかい あたたかいに あたたかで|Before なる change an い adjective to its く form.|changes-and-descriptions
+ドアを＿ください。|しめて|しめる しめた しめよう|しめる is a group 2 verb. Replace る with て for a request.|making-the-te-form
+ここでたばこをすっては＿。|いけません|いません しません みません|てはいけません expresses prohibition.|permission-and-rules
+そのほんを＿ください。|かして|かす かした かせ|貸す ends in す and its request form is 貸してください.|more-te-forms
+まだあさごはんを＿いません。|たべて|たべる たべた たべない|まだ and ていません mean that breakfast has not been eaten yet.|everyday-obligations
+しずか＿きれいなまちです。|で|に な の|Join 静か to the next adjective with で. な belongs directly before a noun.|changes-and-descriptions
+いま＿ですか。ごごさんじです。|なんじ|なんにん なんまい なんさい|The answer gives a time, so ask 何時. The other forms ask for counts or age.|times-and-dates
+きょうは＿ですか。きんようびです。|なんようび|なんじ だれ いくつ|金曜日 is a weekday, so ask 何曜日.|times-and-dates
+このかばんは＿ですか。せんえんです。|いくら|だれ いつ なんまい|A price in yen answers いくら. いつ would ask for a time.|questions-and-replies
+りんご＿みかんをかいました。|と|で に が|と joins the two purchased nouns before を marks the pair.|together-and-lists
+どこ＿きましたか。インドからです。|から|まで を の|The answer gives a starting point, so ask どこから.|from-and-until
+きのう＿ほんをよみました。|かった|かいます かって かい|A plain past form can describe the book bought yesterday.|describing-a-thing-with-a-sentence
+わたしはにくを＿。|たべない|たべるない たべりない たべくない|たべる drops る before the negative ない.|plain-negatives
+あめです＿、さんぽしません。|から|まで を へ|から after a statement gives the reason for skipping the walk.|giving-reasons
+このみせは＿ありません。|べんりじゃ|べんりな べんりく べんりい|便利 is a な adjective. The negative uses じゃありません.|changing-na-adjectives
+わたしもおちゃ＿ください。|を|が の へ|を marks the requested item before ください.|polite-requests-and-time

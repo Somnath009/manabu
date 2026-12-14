@@ -1,0 +1,180 @@
+#A new class|がくせい インド|first-sentences
+わたしはリナです。|I’m Rina.
+インドからきました。|I came from India.
+いま、にほんごのがくせいです。|I’m a student of Japanese now.
+Where is Rina from?|India|Japan|China|から marks the starting point. インドから means from India.
+What is Rina studying?|Japanese|English|Music|にほんご names the language and がくせい means student.
+#Under the desk|ねこ つくえ|position-with-に
+くろいねこがいます。|There’s a black cat.
+なまえはクロです。|Its name is Kuro.
+クロはいま、つくえのしたでねています。|Kuro is sleeping under the desk now.
+Where is Kuro?|Under the desk|On the desk|Behind the door|した means below. で marks where the sleeping happens.
+What is Kuro doing?|Sleeping|Eating|Running|ねています describes sleep in progress.
+#A small order|パン みず|counting-things
+パンをふたつかいました。|I bought two bread rolls.
+みずもかいました。|I bought water too.
+ひとつはともだちのパンです。|One roll is for my friend.
+How many rolls did I buy?|Two|One|Three|ふたつ is the count purchased. ひとつ refers to the friend’s share.
+What else did I buy?|Water|Tea|Milk|みず is water and も adds it to the order.
+#Early start|まいあさ しちじ|times-and-dates
+まいあさ、ろくじにおきます。|I get up at six every morning.
+あさごはんをたべます。|I eat breakfast.
+しちじにいえをでます。|I leave home at seven.
+When do I leave?|Seven|Six|Eight|しちじ goes with でます, leaving.
+What happens first?|I get up|I eat breakfast|I leave home|おきます is the first action, at ろくじ.
+#My sister’s bike|あね じてんしゃ|names-and-belonging
+あかいじてんしゃはあねのです。|The red bike belongs to my older sister.
+あおいじてんしゃはわたしのです。|The blue one is mine.
+きょうはあねのじてんしゃでいきます。|Today I’ll go on my sister’s bike.
+Which bike will I use today?|Red|Blue|White|あねの refers back to the sister’s red bike.
+Who owns the blue bike?|The narrator|The sister|A friend|わたしの means mine. The repeated noun is left out.
+#A quiet Sunday|にちようび ほん|polite-verb-tense
+きのうはにちようびでした。|Yesterday was Sunday.
+あめでしたから、こうえんにいきませんでした。|It rained, so I didn’t go to the park.
+うちでほんをよみました。|I read a book at home.
+Why did I stay home?|Rain|Homework|A visitor|あめでしたから gives the reason.
+Where did I read?|At home|At school|At the park|うちで gives the place of the action.
+#A message from Ken|えき みぎ|position-with-に
+えきにつきました。|I arrived at the station.
+みぎにパンやがあります。|There’s a bakery on the right.
+パンやのまえでまっています。|I’m waiting in front of the bakery.
+Where should you look for Ken?|In front of the bakery|Inside the bakery|Behind the station|まえ means in front of a place.
+Which side is the bakery on?|Right|Left|Both|みぎ means right. ひだり would mean left.
+#The lunch invitation|きょう あした|inviting-a-friend
+きょうはちょっといそがしいです。|I’m a bit busy today.
+あしたはひまです。|I’m free tomorrow.
+いっしょにひるごはんをたべませんか。|Would you like to have lunch together?
+When is the speaker free?|Tomorrow|Today|Yesterday|あしたはひまです contrasts tomorrow with today.
+Which meal is suggested?|Lunch|Dinner|Breakfast|ひるごはん is lunch. ませんか makes an invitation.
+#Two cups|こうちゃ コーヒー|also-and-only
+ちちはコーヒーをのみます。|My father drinks coffee.
+ははは、こうちゃがすきです。|My mother likes black tea.
+わたしもこうちゃをのみます。|I drink black tea too.
+Who drinks coffee?|Father|Mother|The narrator|ちち is my father. は after it is the topic particle.
+What does the narrator drink?|Black tea|Green tea|Coffee|こうちゃ means black tea. も links the speaker to the mother’s choice.
+#A birthday surprise|たんじょうび はな|giving-reasons
+きょうはははのたんじょうびです。|Today is my mother’s birthday.
+ははは、はながすきです。|She likes flowers.
+だから、ピンクのはなをかいました。|So I bought pink flowers.
+Whose birthday is it?|Mother’s|Father’s|The narrator’s|ははの tells us whose birthday it is.
+Why buy flowers?|She likes them|They were cheap|The shop was closed|すき means likes. だから connects that preference to the gift.
+#On the train|でんしゃ がっこう|tools-and-transport
+[毎日:まいにち]、[電車:でんしゃ]で[学校:がっこう]に[行:い]きます。|I go to school by train every day.
+[電車:でんしゃ]で[本:ほん]を[読:よ]みます。|I read on the train.
+でも、[今日:きょう]は[本:ほん]を[忘:わす]れました。|But today I forgot my book.
+How do I get to school?|By train|On foot|By bus|電車で identifies the transport in the first sentence.
+What is different today?|I forgot my book|I walked|I missed school|でも signals a change. 忘れました means forgot.
+#The library door|としょかん ごご|from-and-until
+[図書館:としょかん]は[朝:あさ][九時:くじ]からです。|The library opens at nine in the morning.
+[午後:ごご][五時:ごじ]に[閉:し]まります。|It closes at five in the afternoon.
+[月曜日:げつようび]はお[休:やす]みです。|It’s closed on Mondays.
+When does it close?|5 pm|9 am|5 am|午後 is afternoon. 閉まります means closes.
+Which day is it closed?|Monday|Sunday|Friday|月曜日 is Monday. お休み marks a day off.
+#The umbrella mix-up|かさ なまえ|this-and-that
+これは[私:わたし]の[傘:かさ]ではありません。|This isn’t my umbrella.
+[私:わたし]の[傘:かさ]は[黒:くろ]いです。|Mine is black.
+あ、あの[黒:くろ]い[傘:かさ]に[私:わたし]の[名前:なまえ]があります。|Oh, that black umbrella over there has my name on it.
+Which umbrella is mine?|The black one over there|This one here|A white one|あの points to something away from the speaker and listener.
+How can I confirm it?|Check the name|Ask the price|Look at the time|名前 means name and あります tells us it is there.
+#A different lunch|にく やさい|contrasting-ideas
+[私:わたし]は[肉:にく]も[魚:さかな]も[食:た]べません。|I eat neither meat nor fish.
+このスープには[魚:さかな]のだしが[入:はい]っています。|This soup contains fish stock.
+だから、[野菜:やさい]のサラダだけにします。|So I’ll have just the vegetable salad.
+What will I order?|Just salad|Soup and salad|Only soup|だけ restricts the choice to salad.
+Why skip the soup?|It contains fish stock|It costs too much|It is cold|魚のだし is fish stock, even when no pieces of fish are visible.
+#A borrowed book|ほん かえす|before-and-after
+[先週:せんしゅう]、[友達:ともだち]に[本:ほん]を[借:か]りました。|Last week I borrowed a book from a friend.
+[昨日:きのう]、[全部:ぜんぶ][読:よ]みました。|Yesterday I finished reading it.
+[明日:あした]、[授業:じゅぎょう]のあとで[返:かえ]します。|Tomorrow I’ll return it after class.
+When will I give it back?|Tomorrow after class|Yesterday|Last week|明日 is tomorrow and あとで means after.
+Who lent me the book?|A friend|A teacher|A bookseller|友達に借りました identifies the friend as the lender.
+#The last bus|バス あるく|giving-reasons
+[最後:さいご]のバスは[十時:じゅうじ]に[出:で]ます。|The last bus leaves at ten.
+[今:いま]は[十時:じゅうじ][五分:ごふん]です。|It is five past ten.
+もうバスがありませんから、[歩:ある]いて[帰:かえ]ります。|There are no more buses, so I’ll walk home.
+How late am I?|Five minutes|Ten minutes|An hour|The bus left at 10:00. The clock now reads 10:05.
+How will I go home?|On foot|By bus|By taxi|歩いて means walking. から explains the decision.
+#A new room|へや えき|contrasting-ideas
+[新:あたら]しい[部屋:へや]は[小:ちい]さいです。|My new room is small.
+でも、[窓:まど]が[二:ふた]つあって、[明:あか]るいです。|But it has two windows and is bright.
+[駅:えき]にも[近:ちか]いです。|It’s also near the station.
+What makes the room bright?|Two windows|The station|Its size|窓が二つ means there are two windows.
+Which statement is true?|The station is nearby|The room is big|There are no windows|駅に近い describes the distance to the station.
+#The lost wallet|さいふ こうばん|position-with-に
+[駅:えき]で[財布:さいふ]をなくしました。|I lost my wallet at the station.
+[交番:こうばん]に[行:い]きました。|I went to the police box.
+[私:わたし]の[財布:さいふ]はもうそこにありました。|My wallet was already there.
+Where was the wallet found by the narrator?|At the police box|At home|On a bus|そこ points back to the police box.
+What was lost?|Wallet|Phone|Key|財布 is a wallet. なくしました means lost.
+#The cake|あね つくる|describing-a-thing-with-a-sentence
+これは[姉:あね]が[作:つく]ったケーキです。|This is a cake my sister made.
+[砂糖:さとう]は[少:すこ]しだけです。|There’s only a little sugar.
+[父:ちち]は[二:ふた]つ[食:た]べました。|My father ate two pieces.
+Who made the cake?|Older sister|Father|Mother|姉が作った describes the cake.
+How much sugar was used?|A little|A lot|None|少し is a small amount. だけ emphasises the limit.
+#A photo by the river|しゃしん かわ|permission-and-rules
+[川:かわ]のそばに[花:はな]がたくさんあります。|There are lots of flowers by the river.
+ここで[写真:しゃしん]を[撮:と]ってもいいです。|You can take photos here.
+でも、[花:はな]を[取:と]ってはいけません。|But you mustn’t pick the flowers.
+What is allowed?|Taking pictures|Picking flowers|Taking flowers home|撮ってもいい gives permission to photograph.
+What is forbidden?|Picking flowers|Looking at flowers|Using a camera|取ってはいけません forbids taking the flowers. Both verbs sound like とる.
+#A changed meeting|かいぎ じかん|from-and-until
+[明日:あした]の[会議:かいぎ]は[九時:くじ]からでした。|Tomorrow’s meeting was scheduled for nine.
+でも、[時間:じかん]が[変:か]わりました。|But the time changed.
+[十時半:じゅうじはん]に[二階:にかい]の[会議室:かいぎしつ]に[来:き]てください。|Please come to the meeting room on the second floor at 10:30.
+When should you arrive?|10:30|9:00|10:00|変わりました cancels the original time. 半 adds thirty minutes.
+Which floor?|Second|First|Tenth|二階 indicates the second floor. 十 refers to time here.
+#A letter home|てがみ はは|actions-in-sequence
+[日曜日:にちようび]に[母:はは]に[手紙:てがみ]を[書:か]きました。|On Sunday I wrote my mother a letter.
+[写真:しゃしん]も[二枚:にまい][入:い]れました。|I put in two photos too.
+[月曜日:げつようび]の[朝:あさ]、[学校:がっこう]に[行:い]く[前:まえ]に[送:おく]りました。|I sent it on Monday morning before school.
+When was it sent?|Monday morning|Sunday morning|Monday evening|The writing and sending happened on different days. 送りました means sent.
+What else went in?|Two photos|Two stamps|Two letters|写真も means photos too. 枚 counts flat objects.
+#The cheaper route|でんしゃ バス|comparisons
+[駅:えき]までバスで[二十分:にじゅっぷん]、[電車:でんしゃ]で[十分:じゅっぷん]です。|It’s twenty minutes by bus and ten by train to the station.
+バスのほうが[百円:ひゃくえん][安:やす]いです。|The bus is a hundred yen cheaper.
+[今日:きょう]は[時間:じかん]がありますから、バスにします。|I have time today, so I’ll take the bus.
+Which option is faster?|Train|Bus|They take the same time|十分 is ten minutes here, half of 二十分.
+Why take the bus?|It costs less and there’s time|The train is slower|There are no trains|安い means cheap and 時間があります means there is time.
+#At the shop|みせ くつ|changing-i-adjectives
+[昨日:きのう]、[店:みせ]で[白:しろ]い[靴:くつ]を[見:み]ました。|Yesterday I saw white shoes in a shop.
+きれいでしたが、[少:すこ]し[小:ちい]さかったです。|They looked good, but were a little small.
+[今日:きょう]は[別:べつ]の[店:みせ]で[黒:くろ]い[靴:くつ]を[買:か]いました。|Today I bought black shoes at another shop.
+What did I buy?|Black shoes|White shoes|White socks|買いました marks the purchase. 見ました only says I saw the white shoes.
+What was wrong with the first pair?|Too small|Too big|Too expensive|小さかった is the past form of 小さい.
+#A study plan|まいにち かんじ|duration-and-frequency
+[毎日:まいにち]、[朝:あさ]と[夜:よる]に[日本語:にほんご]を[勉強:べんきょう]します。|I study Japanese every morning and evening.
+[朝:あさ]は[十五分:じゅうごふん]、[漢字:かんじ]を[書:か]きます。|In the morning I write kanji for fifteen minutes.
+[夜:よる]は[三十分:さんじゅっぷん]、[話:はなし]を[聞:き]きます。|In the evening I listen to stories for thirty minutes.
+How much study time per day?|45 minutes|30 minutes|15 minutes|Add 十五分 and 三十分. Both happen every day.
+What happens at night?|Listening|Writing kanji|Reading a newspaper|夜は changes the topic to the evening. 聞きます means listen.
+#The station message|きたぐち みなみぐち|destinations-and-actions
+[北口:きたぐち]のカフェで[会:あ]いましょう。|Let’s meet at the north exit café.
+[南口:みなみぐち]にもカフェがありますが、そちらではありません。|There’s a café at the south exit too, but that’s not the one.
+[先:さき]に[着:つ]いたら、[中:なか]で[待:ま]ってください。|If you arrive first, please wait inside.
+Which exit should you use?|North|South|East|北口 is north. The second sentence rules out the south exit.
+Where should the first person wait?|Inside|Outside|On the platform|中で gives the location for 待ってください.
+#A day at the pool|プール およぐ|ability
+[弟:おとうと]はまだ[泳:およ]ぐことができません。|My younger brother can’t swim yet.
+[土曜日:どようび]にいっしょにプールに[行:い]きました。|On Saturday we went to the pool together.
+[弟:おとうと]は[水:みず]の[中:なか]を[歩:ある]きました。|He walked in the water.
+What did the brother do?|Walked in water|Swam a race|Stayed home|歩きました means walked, even in water.
+What can’t he do yet?|Swim|Walk|Go to the pool|まだ with できません expresses an ability he hasn’t acquired yet.
+#Room key|かぎ うけつけ|everyday-obligations
+[朝:あさ]ご[飯:はん]は[七時:しちじ]から[九時:くじ]までです。|Breakfast is from seven until nine.
+[十時:じゅうじ]までに[部屋:へや]を[出:で]てください。|Please leave the room by ten.
+[鍵:かぎ]は[受付:うけつけ]に[返:かえ]してください。|Return the key to reception.
+When must you leave the room?|By ten|By seven|By nine|までに sets a deadline. Nine is the end of breakfast.
+Where should you return the key?|Reception|Dining room|Inside the room|受付に indicates the destination for the key.
+#A birthday dinner|りょうり ちち|going-for-a-purpose
+[父:ちち]の[誕生日:たんじょうび]にカレーを[作:つく]ります。|I’ll make curry for my father’s birthday.
+[家:いえ]にじゃがいもはありますが、にんじんがありません。|We have potatoes at home but no carrots.
+[今:いま]からにんじんを[買:か]いに[行:い]きます。|I’m going to buy carrots now.
+What is missing?|Carrots|Potatoes|Curry powder|ありません follows にんじん. The potatoes are already at home.
+Why go out?|To buy carrots|To eat at a café|To meet a friend|買いに行きます describes the purpose of the trip.
+#Rain on festival day|まつり てんき|giving-reasons
+[今日:きょう]は[雨:あめ]ですから、[公園:こうえん]のお[祭:まつ]りはありません。|Today’s park festival is off because of rain.
+[明日:あした]は[晴:は]れます。|Tomorrow will be sunny.
+お[祭:まつ]りは[明日:あした]の[午後:ごご][三時:さんじ]からです。|The festival will start tomorrow at three in the afternoon.
+When will the festival start?|Tomorrow at 3 pm|Today at 3 pm|Tomorrow at 3 am|明日 gives the new day and 午後 means pm.
+Why did the plan change?|Rain|A late train|An exam|雨ですから states the reason for cancelling today’s event.

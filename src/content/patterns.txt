@@ -1,0 +1,190 @@
+#Names and belonging
+の connects two nouns. Start with the owner or category, then name the thing.
+わたしの|ほん My_book せんせいのほん The_teacher’s_book の follows the owner.
+にほんごの|じしょ A_Japanese_dictionary えいごのじしょ An_English_dictionary The first noun can tell us the language.
+これは|わたしの|です This_is_mine それはあねのです That_is_my_sister’s Leave out the object after の when the listener knows it.
+#This and that
+Use こ near yourself, そ near the listener and あ away from both people.
+これ|は|かさです This_is_an_umbrella それはかさです That_is_an_umbrella これ can stand alone as a noun.
+その|かさ|です That_umbrella あのかさです That_umbrella_over_there その must have a noun after it.
+どれ|が|すきですか Which_do_you_like? どのいろがすきですか Which_colour_do_you_like? Use どれ alone or どの before a noun.
+#Questions and replies
+Put the question word where the missing information goes. Keep the verb at the end.
+だれ|が|きますか Who_is_coming? あにがきます My_older_brother_is_coming が follows the person being identified.
+なに|を|かいますか What_will_you_buy? パンをかいます I’ll_buy_bread を marks what is bought.
+いつ|いきます|か When_will_you_go? あしたいきます I’ll_go_tomorrow いつ usually takes no time particle.
+#Also and only
+Use も to add someone to a statement. Use だけ to limit a choice.
+わたし|も|がくせいです I_am_a_student_too あねもがくせいです My_sister_is_a_student_too も replaces the topic marker は here.
+おちゃ|も|のみます I_drink_tea_too みずものみます I_drink_water_too も takes the place of を in this example.
+ひとつ|だけ|ください Just_one_please みずだけください Just_water_please Put だけ immediately after the limited amount or item.
+#Polite noun endings
+Keep the noun fixed. Change the ending for time and whether the statement is true.
+きょうは|やすみ|じゃありません Today_is_not_a_day_off あしたはやすみではありません Tomorrow_is_not_a_day_off ではありません is a more formal negative.
+きのうは|やすみ|でした Yesterday_was_a_day_off きのうはあめでした It_was_rainy_yesterday Change です to でした for past nouns.
+きのうは|やすみ|じゃありませんでした Yesterday_was_not_a_day_off きのうはあめじゃありませんでした It_wasn’t_rainy_yesterday Add でした after the negative to move it into the past.
+#Living things and objects
+Use います for people and animals. Use あります for objects, plants and events.
+いぬ|が|います There_is_a_dog ねこがいます There_is_a_cat が introduces what exists.
+つくえ|が|あります There_is_a_desk きがあります There_is_a_tree A tree takes あります even though it grows.
+だれも|いま|せん Nobody_is_here なにもありません There_is_nothing A question word with も and a negative means none.
+#Position with に
+Name the place with に. Use の to relate an object to a position.
+いすの|したに|ねこが|います A_cat_is_under_the_chair ベッドのしたにねこがいます A_cat_is_under_the_bed の connects the reference point with した.
+ほんは|つくえの|うえに|あります The_book_is_on_the_desk ほんはかばんのなかにあります The_book_is_in_the_bag は starts with the known object.
+えきは|どこに|ありますか Where_is_the_station? せんせいはどこにいますか Where_is_the_teacher? どこ takes the place of the location.
+#Destinations and actions
+に marks a destination or location of existence. で marks where an action happens.
+がっこう|に|いきます I_go_to_school えきにいきます I_go_to_the_station The verb describes movement toward a goal.
+がっこう|で|べんきょうします I_study_at_school うちでべんきょうします I_study_at_home Studying is an activity at a place.
+にほん|へ|きました I_came_to_Japan うちへかえります I_go_home The direction particle へ is pronounced え.
+#Tools and transport
+Use で after the vehicle, language or tool you use.
+バス|で|いきます I_go_by_bus でんしゃでいきます I_go_by_train Use に instead when boarding a vehicle with のります.
+はし|で|たべます I_eat_with_chopsticks スプーンでたべます I_eat_with_a_spoon はし means chopsticks in this eating context.
+にほんご|で|はなします I_speak_in_Japanese えいごではなします I_speak_in_English で identifies the language used.
+#Together and lists
+と joins items in a complete list. It can also mark a companion.
+パン|と|みず Bread_and_water ほんとペン A_book_and_a_pen と sits between the two nouns.
+ともだち|と|いきます I_go_with_a_friend あねといきます I_go_with_my_sister と follows the person accompanying you.
+ほん|や|ペン|など Books_and_pens_among_other_things りんごやみかんなど Apples_and_mandarins_among_other_things や gives examples. など leaves room for more.
+#Times and dates
+Use に with a specific clock time or date. Relative time words usually stand alone.
+しちじ|に|おきます I_get_up_at_seven はちじにおきます I_get_up_at_eight しちじ means seven o’clock.
+あした|やすみます I_will_rest_tomorrow きょうやすみます I_will_rest_today Leave に off きょう and あした.
+にちようび|に|あいます We_meet_on_Sunday どようびにあいます We_meet_on_Saturday に is common with days of the week.
+#From and until
+から marks a starting point. まで marks the endpoint.
+くじ|から|です It_starts_at_nine じゅうじからです It_starts_at_ten A time and から can come directly before です.
+ごじ|まで|はたらきます I_work_until_five よじまではたらきます I_work_until_four まで tells how long the action continues.
+いえから|えきまで|あるきます I_walk_from_home_to_the_station えきからみせまであるきます I_walk_from_the_station_to_the_shop Use both markers to describe a route.
+#Polite verb tense
+Keep the stem and choose a polite ending. ます can refer to a habit or a future action.
+まいにち|よみ|ます I_read_every_day あしたよみます I_will_read_tomorrow The time expression tells you which meaning applies.
+きのう|よみ|ました I_read_it_yesterday けさよみました I_read_it_this_morning ました marks a completed action.
+きのうは|よみ|ませんでした I_did_not_read_yesterday けさはよみませんでした I_did_not_read_this_morning ませんでした is the polite negative past.
+#Dictionary forms
+Learn a verb in its dictionary form and pair it with its polite form.
+パンを|たべる Eat_bread パンをたべます I_eat_bread For this group 2 verb replace る with ます.
+ほんを|よむ Read_a_book ほんをよみます I_read_a_book In group 1 move the final sound to its i-row counterpart before ます.
+べんきょう|する Study べんきょうします I_study The irregular verbs する and くる become します and きます.
+#Plain negatives
+Use a plain negative in casual speech. Notice the sound before ない.
+にくは|たべない I_don’t_eat_meat さかなはたべない I_don’t_eat_fish Drop る from たべる and add ない.
+ほんは|よまない I_don’t_read_books みずはのまない I_don’t_drink_water Group 1 uses the a-row before ない. Final う changes to わ.
+きょうは|こない He_isn’t_coming_today きょうはべんきょうしない I_won’t_study_today くる becomes こない and する becomes しない.
+#Making the te form
+The て form links actions and builds requests. Group 1 changes depend on the final sound.
+たべて|ください Please_eat みてください Please_look For group 2 replace る with て. する becomes して and くる becomes きて.
+まって|ください Please_wait かってください Please_buy_it Group 1 endings う, つ and る become って. 行く is exceptional and becomes 行って.
+よんで|ください Please_read のんでください Please_drink Endings む, ぶ and ぬ become んで.
+#More te forms
+Listen for the contrast between いて, いで and して.
+かいて|ください Please_write きいてください Please_listen Most verbs ending in く take いて.
+およいで|ください Please_swim いそいでください Please_hurry Verbs ending in ぐ take いで.
+はなして|ください Please_speak けしてください Please_turn_it_off Verbs ending in す take して.
+#Actions in sequence
+Connect actions with て. The last verb carries the tense of the whole sequence.
+おきて|あさごはんを|たべます I_get_up_and_eat_breakfast おきてみずをのみます I_get_up_and_drink_water The first action happens before the second.
+ほんを|よんで|ねました I_read_a_book_and_went_to_bed シャワーをあびてねました I_took_a_shower_and_went_to_bed The final ました makes both actions past.
+たべてから|いきます I’ll_go_after_eating べんきょうしてからねます I_go_to_bed_after_studying てから makes the order explicit.
+#Right now and ongoing states
+て + います can describe something happening now or a continuing situation.
+いま|ほんを|よんでいます I_am_reading_a_book_now いまごはんをたべています I_am_eating_now An action is in progress.
+とうきょうに|すんでいます I_live_in_Tokyo おおさかにすんでいます I_live_in_Osaka Living somewhere is an ongoing state.
+めがねを|かけています I_am_wearing_glasses コートをきています I_am_wearing_a_coat The result of putting something on continues.
+#Permission and rules
+Ask with てもいいですか. Listen for いけません when something is forbidden.
+ここに|すわっても|いいですか May_I_sit_here? はいってもいいですか May_I_come_in? Attach もいいですか to the て form.
+ここで|たべては|いけません Eating_here_is_forbidden ここでおよいではいけません Swimming_here_is_forbidden てはいけません expresses a rule.
+しゃしんを|とらないで|ください Please_don’t_take_photos はしらないでください Please_don’t_run Use the plain negative plus でください for a negative request.
+#Describing nouns
+An い adjective goes directly before the noun. A な adjective needs な there.
+あかい|かばん A_red_bag あかいくつ Red_shoes Keep the final い.
+しずかな|へや A_quiet_room しずかなまち A_quiet_town Insert な before the noun.
+きれいな|はな A_beautiful_flower はながきれいです The_flower_is_beautiful きれい is a な adjective even though it ends in い.
+#Changing i adjectives
+Replace the final い to change tense or make a negative.
+たかく|ないです It_is_not_expensive やすくないです It_is_not_cheap Replace い with くない.
+たかかった|です It_was_expensive おいしかったです It_was_delicious Replace い with かった.
+たかく|なかったです It_wasn’t_expensive よくなかったです It_wasn’t_good いい changes to よい before conjugating. Use よくない and よかった.
+#Changing na adjectives
+Use noun-style endings for な adjectives at the end of a sentence.
+ひま|じゃありません I_am_not_free げんきじゃありません I_am_not_well Leave out な before the ending.
+しずか|でした It_was_quiet べんりでした It_was_convenient Use でした for the past.
+きれい|じゃありませんでした It_wasn’t_clean ひまじゃありませんでした I_wasn’t_free Change the ending while keeping the adjective stem.
+#Likes and skills
+が marks the thing you like, understand or are skilled at.
+おんがく|が|すきです I_like_music スポーツがすきです I_like_sport すき behaves like a な adjective.
+うた|が|じょうずです She_sings_well えがじょうずです She_draws_well じょうず praises someone’s skill.
+にほんご|が|わかります I_understand_Japanese えいごがわかります I_understand_English Use が for what you understand here.
+#What you want
+Use ほしい for things and a verb stem with たい for actions.
+かばん|が|ほしいです I_want_a_bag くつがほしいです I_want_shoes が introduces the desired item.
+にほんへ|いきたいです I_want_to_go_to_Japan みずをのみたいです I_want_to_drink_water Remove ます and add たいです.
+きょうは|でかけたく|ないです I_don’t_want_to_go_out_today たべたくないです I_don’t_want_to_eat たい changes like an い adjective.
+#Inviting a friend
+Use a polite negative question to invite. Use ましょう to suggest an action together.
+いっしょに|たべませんか Would_you_like_to_eat_together? えいがをみませんか Would_you_like_to_watch_a_film? ませんか gives the listener room to decline.
+いき|ましょう Let’s_go やすみましょう Let’s_take_a_break Change ます to ましょう.
+もち|ましょうか Shall_I_carry_it? てつだいましょうか Shall_I_help? ましょうか can offer help.
+#Counting things
+The counter depends on what you count. Put the amount before the verb.
+りんごを|みっつ|ください Three_apples_please パンをふたつください Two_rolls_please Use the general つ series for many everyday things.
+きっぷを|にまい|ください Two_tickets_please かみをいちまいください One_sheet_of_paper_please 枚 counts flat things.
+ペンを|さんぼん|かいました I_bought_three_pens ペンをいっぽんかいました I_bought_one_pen 本 counts long things. Listen for ぽん and ぼん.
+#Duration and frequency
+A duration tells how long an action lasts. A frequency tells how often.
+いちじかん|べんきょうします I_study_for_an_hour にじかんねました I_slept_for_two_hours A duration usually goes straight before the verb without に.
+しゅうに|にかい|およぎます I_swim_twice_a_week つきにいっかいいきます I_go_once_a_month に sets the period and 回 counts occurrences.
+あまり|みま|せん I_don’t_watch_often ぜんぜんみません I_don’t_watch_at_all Use あまり or ぜんぜん with a negative here.
+#Comparisons
+より sets a reference point. のほう highlights the preferred choice.
+バスより|でんしゃが|はやいです The_train_is_faster_than_the_bus きのうよりあついです It’s_hotter_than_yesterday Put the reference before より.
+おちゃのほうが|すきです I_prefer_tea コーヒーのほうがすきです I_prefer_coffee のほう points to one of two choices.
+どちらが|やすいですか Which_is_cheaper? どちらがおいしいですか Which_tastes_better? Use どちら to compare two.
+#The best in a group
+Use で to set the group and いちばん for the highest degree.
+くだもので|なにが|いちばん|すきですか Which_fruit_do_you_like_best? スポーツでなにがいちばんすきですか Which_sport_do_you_like_best? で marks the range of choices.
+りんごが|いちばん|すきです I_like_apples_best なつがいちばんすきです I_like_summer_best が identifies your choice.
+クラスで|いちばん|せがたかいです He_is_tallest_in_class クラスでいちばんはやいです He_is_fastest_in_class せがたかい refers to a person’s height.
+#Giving reasons
+State the reason before から. Ask for the reason with どうして.
+あめですから|いきません I_won’t_go_because_it’s_raining さむいですからいきません I_won’t_go_because_it’s_cold The result follows the reason.
+どうして|やすみましたか Why_were_you_absent? どうしてきませんでしたか Why_didn’t_you_come? どうして asks why.
+びょうき|だったからです Because_I_was_ill いそがしかったからです Because_I_was_busy Use a plain past form before からです in this answer.
+#Contrasting ideas
+Use が or でも to introduce a contrast. は can also contrast two topics.
+たかいですが|おいしいです It’s_expensive_but_tasty ちいさいですがべんりです It’s_small_but_convenient が joins two clauses here.
+でも|いきたいです But_I_want_to_go でもかいません But_I_won’t_buy_it でも starts a new sentence.
+おちゃは|のみますが|おさけは|のみません I_drink_tea_but_not_alcohol さかなはたべますがにくはたべません I_eat_fish_but_not_meat Repeated は contrasts two choices.
+#Going for a purpose
+Put the activity before に and a movement verb after it.
+ほんを|かいに|いきます I_go_to_buy_a_book くつをかいにいきます I_go_to_buy_shoes Remove ます from かいます and add に.
+あそびに|きました I_came_to_visit ごはんをたべにきました I_came_to_eat きました means the movement was toward here.
+かいものに|いきます I_go_shopping さんぽにいきます I_go_for_a_walk Activity nouns can come directly before に.
+#Before and after
+Use the dictionary form before まえに. Use a past form before あとで.
+ねる|まえに|よみます I_read_before_sleeping たべるまえにあらいます I_wash_before_eating Use ねる even when the final verb refers to the past.
+たべた|あとで|あるきます I_walk_after_eating よんだあとでねます I_sleep_after_reading The plain past follows the て form pattern with た or だ.
+しごとの|あとで|あいます We_meet_after_work しごとのまえにあいます We_meet_before_work A noun takes の before either time expression.
+#Ability
+Use a dictionary form with ことができます to describe what someone can do.
+およぐことが|できます I_can_swim はしることができます I_can_run こと turns the action into a noun-like phrase.
+かんじを|よむことが|できます I_can_read_kanji にほんごをはなすことができます I_can_speak_Japanese Keep the object and を inside the phrase.
+まだ|かくことが|できません I_can’t_write_it_yet まだおよぐことができません I_can’t_swim_yet まだ with a negative means not yet.
+#Changes and descriptions
+Connect descriptions and describe how things change.
+やすくて|おいしいです It’s_cheap_and_delicious ひろくてあかるいです It’s_spacious_and_bright Change final い to くて to join descriptions.
+しずかで|きれいです It’s_quiet_and_clean べんりでやすいです It’s_convenient_and_cheap Use で to join a な adjective to the next description.
+さむく|なりました It_got_cold げんきになりました I_got_better Use く before なる for い adjectives and に for な adjectives.
+#Describing a thing with a sentence
+A plain verb phrase can go before a noun to describe it. Read to the noun before translating.
+きのう|かった|ほん The_book_I_bought_yesterday きのうかったかばん The_bag_I_bought_yesterday The verb かった describes the following noun.
+あした|あう|ひと The_person_I_will_meet_tomorrow あしたいくみせ The_shop_I_will_go_to_tomorrow Use the plain nonpast for a future event.
+ははが|つくった|カレー Curry_my_mother_made あねがつくったケーキ Cake_my_sister_made が marks the subject inside the description.
+#Everyday obligations
+Read the entire ending before deciding if the speaker has to do something.
+いかなくては|いけません I_have_to_go べんきょうしなくてはいけません I_have_to_study Replace the final い of ない with くてはいけません.
+こなくても|いいです You_don’t_have_to_come かわなくてもいいです You_don’t_have_to_buy_it なくてもいい gives permission to skip an action.
+もう|しましたか Have_you_done_it_already? まだしていません I_haven’t_done_it_yet Reply with まだ and a negative ongoing form for something unfinished.

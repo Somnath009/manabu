@@ -1,0 +1,193 @@
+#vocabulary|14|My family
+祖父|そふ|my grandfather|祖父は元気です。|My grandfather is well.
+祖母|そぼ|my grandmother|祖母に電話します。|I’ll call my grandmother.
+母|はは|my mother|母と買い物に行きます。|I go shopping with my mother.
+父|ちち|my father|父は料理が好きです。|My father likes cooking.
+#vocabulary|15|My family
+叔父|おじ|my parent's younger brother|叔父は大阪に住んでいます。|My uncle lives in Osaka.
+叔母|おば|my parent's younger sister|叔母に会います。|I’ll see my aunt.
+兄弟|きょうだい|siblings|兄弟はいますか。|Do you have siblings?
+夫婦|ふうふ|married couple|二人は夫婦です。|They are married.
+子ども|こども|child|子どもと遊びます。|I play with my child.
+#vocabulary|28|Getting around
+車|くるま|car|車で行きます。|I’ll go by car.
+バス|バス|bus|バスを待っています。|I’m waiting for the bus.
+#vocabulary|29|Getting around
+トラック|トラック|truck|赤いトラックです。|It’s a red truck.
+バイク|バイク|motorcycle|バイクに乗ります。|I ride a motorcycle.
+#vocabulary|30|Getting around
+自転車|じてんしゃ|bicycle|自転車で学校に行きます。|I cycle to school.
+タクシー|タクシー|taxi|タクシーを呼びます。|I’ll call a taxi.
+#vocabulary|31|Getting around
+電車|でんしゃ|electric train|電車が来ました。|The train has arrived.
+新幹線|しんかんせん|bullet train|新幹線で京都に行きます。|I’m taking the bullet train to Kyoto.
+#vocabulary|32|Getting around
+蒸気機関車|じょうききかんしゃ|steam locomotive|蒸気機関車の写真です。|It’s a photo of a steam locomotive.
+地下鉄|ちかてつ|subway|地下鉄は便利です。|The subway is convenient.
+#vocabulary|33|Getting around
+飛行機|ひこうき|airplane|飛行機が見えます。|I can see a plane.
+船|ふね|ship|船で島に行きます。|I’m going to the island by boat.
+#vocabulary|34|Vegetables
+きゅうり|きゅうり|cucumber|きゅうりを切ります。|I’ll slice the cucumber.
+トマト|トマト|tomato|トマトを二つください。|Two tomatoes, please.
+なす|なす|aubergine|なすを焼きます。|I’ll grill the aubergine.
+豆|まめ|beans|豆をゆでます。|I’ll boil the beans.
+#vocabulary|35|Vegetables
+キャベツ|キャベツ|cabbage|キャベツを洗います。|I’ll wash the cabbage.
+白菜|はくさい|Chinese cabbage|鍋に白菜を入れます。|I’ll put Chinese cabbage in the hot pot.
+ほうれん草|ほうれんそう|spinach|ほうれん草を食べます。|I eat spinach.
+ねぎ|ねぎ|spring onion|ねぎを細かく切ります。|I’ll finely chop the spring onion.
+レタス|レタス|lettuce|レタスは新鮮です。|The lettuce is fresh.
+じゃがいも|じゃがいも|potato|じゃがいもはありますか。|Do you have potatoes?
+#vocabulary|36|Vegetables
+大根|だいこん|daikon radish|大根は白いです。|Daikon is white.
+玉ねぎ|たまねぎ|onion|玉ねぎを炒めます。|I’ll fry the onion.
+にんじん|にんじん|carrot|にんじんを一本買います。|I’ll buy one carrot.
+#vocabulary|37|Fruit
+いちご|いちご|strawberry|いちごが好きです。|I like strawberries.
+桃|もも|peach|この桃は甘いです。|This peach is sweet.
+すいか|すいか|watermelon|夏にすいかを食べます。|I eat watermelon in summer.
+ぶどう|ぶどう|grapes|ぶどうを洗います。|I wash the grapes.
+梨|なし|Japanese pear|梨を半分に切ります。|I cut a pear in half.
+みかん|みかん|mandarin orange|みかんを一つください。|One mandarin, please.
+#vocabulary|38|Fruit
+りんご|りんご|apple|りんごが三つあります。|There are three apples.
+バナナ|バナナ|banana|朝はバナナを食べます。|I have a banana in the morning.
+マンゴー|マンゴー|mango|マンゴーのジュースです。|It’s mango juice.
+メロン|メロン|melon|このメロンはいくらですか。|How much is this melon?
+#vocabulary|49|Drinks
+水|みず|water|水をください。|Water, please.
+ジュース|ジュース|juice|ジュースを飲みますか。|Would you like some juice?
+#vocabulary|50|Drinks
+お茶|おちゃ|tea|お茶を入れます。|I’ll make tea.
+緑茶|りょくちゃ|green tea|緑茶が好きです。|I like green tea.
+#vocabulary|51|Drinks
+紅茶|こうちゃ|black tea|紅茶にミルクを入れます。|I add milk to black tea.
+コーヒー|コーヒー|coffee|朝、コーヒーを飲みます。|I drink coffee in the morning.
+#vocabulary|52|Drinks
+アイスコーヒー|アイスコーヒー|iced coffee|アイスコーヒーを一つお願いします。|One iced coffee, please.
+お酒|おさけ|alcohol|お酒は飲みません。|I don’t drink alcohol.
+#vocabulary|53|Drinks
+ビール|ビール|beer|これはビールですか。|Is this beer?
+ワイン|ワイン|wine|ワインは赤と白があります。|There is red and white wine.
+#kanji|2|Nature
+山|やま|mountain|山が見えます。|I can see a mountain.
+川|かわ|river|川で泳ぎます。|I swim in the river.
+田|たんぼ|rice field|田んぼに水があります。|There is water in the rice field.|田んぼ
+日|ひ|sun|日が昇ります。|The sun rises.
+月|つき|moon|月がきれいです。|The moon is beautiful.
+火|ひ|fire|火を消します。|I put out the fire.
+水|みず|water|水を飲みます。|I drink water.
+木|き|tree|木の下で休みます。|I rest under a tree.
+金|きん|gold|金の指輪です。|It’s a gold ring.
+土|つち|soil|土に種をまきます。|I sow seeds in the soil.
+#kanji|3|Counting
+一|いち|one|一から数えます。|I count from one.
+二|に|two|二と三で五です。|Two and three make five.
+三|さん|three|三まで数えてください。|Please count to three.
+四|よん|four|四は偶数です。|Four is an even number.
+五|ご|five|五から始めます。|I’ll start at five.
+六|ろく|six|六は五より大きいです。|Six is greater than five.
+七|なな|seven|七が好きです。|I like seven.
+八|はち|eight|八を書きます。|I write the number eight.
+九|きゅう|nine|九の次は十です。|Ten comes after nine.
+十|じゅう|ten|十まで数えます。|I count to ten.
+#kanji|4|Amounts & position
+百|ひゃく|hundred|百円です。|It’s a hundred yen.
+千|せん|thousand|千円あります。|I have a thousand yen.
+万|いちまん|ten thousand|一万円です。|It’s ten thousand yen.|一万
+年|とし|year|新しい年です。|It’s a new year.
+円|えん|yen|五円です。|It’s five yen.
+下|した|below|机の下です。|It’s under the desk.
+上|うえ|above|机の上です。|It’s on the desk.
+半|はんぶん|half|半分ください。|Half, please.|半分
+中|なか|inside|箱の中です。|It’s inside the box.
+分|じゅっぷん|ten minutes|あと十分です。|Ten minutes left.|十分
+#kanji|5|People & body
+人|ひと|person|あの人は先生です。|That person is a teacher.
+子|こ|child|あの子は元気です。|That child is full of energy.
+女|おんなのひと|woman|女の人がいます。|There’s a woman.|女の人
+男|おとこのひと|man|男の人が来ます。|A man is coming.|男の人
+目|め|eye|目を閉じます。|I close my eyes.
+口|くち|mouth|口を開けます。|I open my mouth.
+耳|みみ|ear|耳が痛いです。|My ear hurts.
+手|て|hand|手を洗います。|I wash my hands.
+足|あし|foot|足が冷たいです。|My feet are cold.
+力|ちから|strength|力があります。|I’m strong.
+#kanji|6|Home & school
+生|がくせい|student|学生です。|I’m a student.|学生
+父|ちち|my father|父は会社員です。|My father works for a company.
+母|はは|my mother|母は先生です。|My mother is a teacher.
+先|せんせい|teacher|先生に聞きます。|I ask the teacher.|先生
+学|まなぶ|to learn|日本語を学ぶのが好きです。|I like learning Japanese.|学ぶ
+本|ほん|book|本を読みます。|I read a book.
+何|なに|what|何を食べますか。|What will you eat?
+友|ともだち|friend|友達に会います。|I’ll meet a friend.|友達
+校|がっこう|school|学校は近いです。|The school is nearby.|学校
+毎|まいにち|every day|毎日歩きます。|I walk every day.|毎日
+#kanji|7|Directions
+前|まえ|in front|駅の前です。|It’s in front of the station.
+後|うしろ|behind|後ろを見てください。|Please look behind you.|後ろ
+外|そと|outside|外で遊びます。|I play outside.
+左|ひだり|left|左に曲がります。|I turn left.
+右|みぎ|right|右に曲がります。|I turn right.
+東|ひがし|east|東から日が昇ります。|The sun rises in the east.
+西|にし|west|西に山があります。|There are mountains to the west.
+南|みなみ|south|南へ行きます。|I go south.
+北|きた|north|北は寒いです。|It’s cold in the north.
+名|なまえ|name|名前を書きます。|I write my name.|名前
+#kanji|8|Around town
+牛|うし|cow|牛がいます。|There’s a cow.
+馬|うま|horse|馬に乗ります。|I ride a horse.
+魚|さかな|fish|魚が泳いでいます。|A fish is swimming.
+貝|かい|shellfish|海で貝を探します。|I look for shellfish at the seaside.
+雨|あめ|rain|雨が降っています。|It’s raining.
+天|てんき|weather|いい天気ですね。|It’s nice weather, isn’t it?|天気
+気|げんき|well and energetic|元気ですか。|How are you?|元気
+車|くるま|car|車があります。|There’s a car.
+門|もん|gate|門を開けます。|I open the gate.
+午|しょうご|noon|正午に会いましょう。|Let’s meet at noon.|正午
+#kanji|9|Describing things
+大|おおきい|big|大きい犬です。|It’s a big dog.|大きい
+小|ちいさい|small|小さい猫です。|It’s a small cat.|小さい
+高|たかい|tall|高いビルです。|It’s a tall building.|高い
+安|やすい|inexpensive|この店は安いです。|This shop is inexpensive.|安い
+新|あたらしい|new|新しい電話です。|It’s a new phone.|新しい
+古|ふるい|old|古い本です。|It’s an old book.|古い
+長|ながい|long|長い道です。|It’s a long road.|長い
+多|おおい|many|人が多いです。|There are many people.|多い
+少|すくない|few|車が少ないです。|There are few cars.|少ない
+早|はやい|early|朝が早いです。|My mornings start early.|早い
+#kanji|10|Everyday actions
+行|いく|to go|学校に行きます。|I go to school.|行く
+来|くる|to come|友達が来ます。|A friend is coming.|来る
+食|たべる|to eat|パンを食べます。|I eat bread.|食べる
+見|みる|to look|山を見ます。|I look at the mountain.|見る
+入|はいる|to enter|部屋に入ります。|I enter the room.|入る
+出|でる|to leave|家を出ます。|I leave home.|出る
+立|たつ|to stand|ここに立ちます。|I stand here.|立つ
+書|かく|to write|手紙を書きます。|I write a letter.|書く
+言|いう|to say|ありがとうと言います。|I say thank you.|言う
+飲|のむ|to drink|お茶を飲みます。|I drink tea.|飲む
+#kanji|11|Meeting & communicating
+会|あう|to meet|駅で会います。|We’ll meet at the station.|会う
+買|かう|to buy|花を買います。|I buy flowers.|買う
+売|うる|to sell|本を売ります。|I sell books.|売る
+話|はなす|to speak|日本語で話します。|I speak in Japanese.|話す
+聞|きく|to listen|音楽を聞きます。|I listen to music.|聞く
+読|よむ|to read|新聞を読みます。|I read the newspaper.|読む
+書|かきます|write (polite)|名前を書きます。|I write my name.|書きます
+送|おくる|to send|メールを送ります。|I send an email.|送る
+帰|かえる|to return home|家に帰ります。|I go home.|帰る
+待|まつ|to wait|バスを待ちます。|I wait for the bus.|待つ
+#kanji|12|Life in Japan
+今|きょう|today|今日は休みです。|Today is a day off.|今日
+会|さいかい|reunion|友達と再会しました。|I met my friend again.|再会
+社|しゃいん|company employee|社員は十人です。|There are ten employees.|社員
+店|みせ|shop|この店が好きです。|I like this shop.
+駅|えき|station|駅はどこですか。|Where is the station?
+花|はな|flower|花が咲きました。|The flowers have bloomed.
+国|くに|country|私の国はインドです。|My country is India.
+白|しろい|white|白いシャツです。|It’s a white shirt.|白い
+空|そら|sky|空が青いです。|The sky is blue.
+電|でんき|electricity|電気を使います。|I use electricity.|電気

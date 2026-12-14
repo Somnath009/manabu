@@ -1,0 +1,412 @@
+.app .hiragana-lab {
+  margin-top: clamp(22px, 3vw, 36px);
+  scroll-margin-top: 20px;
+  --well: var(--layer);
+  --sky: color-mix(in srgb, var(--blue) 15%, var(--paper));
+}
+.app .hiragana-lab .lab-head,
+.app .hiragana-lab .lab-speed,
+.app .hiragana-lab .topic,
+.app .hiragana-lab .lab-actions,
+.app .hiragana-lab .translation,
+.app .hiragana-lab .syllables,
+.app .hiragana-lab .phrase {
+  display: flex;
+  align-items: center;
+}
+.app .hiragana-lab .phrase,
+.app .hiragana-lab .syllables {
+  justify-content: center;
+}
+.app .hiragana-lab button {
+  touch-action: manipulation;
+  font-size: 14px;
+  line-height: 1.3;
+  gap: 8px;
+}
+.app .hiragana-lab svg {
+  width: 18px;
+  height: 18px;
+}
+.app .hiragana-lab h2,
+.app .hiragana-lab h3,
+.app .hiragana-lab .exercise p {
+  margin: 0;
+}
+.app .hiragana-lab h2 {
+  font-size: clamp(23px, 2.3vw, 30px);
+  letter-spacing: -0.045em;
+  font-weight: 660;
+}
+.app .hiragana-lab h3 {
+  font-size: clamp(19px, 1.8vw, 22px);
+  letter-spacing: -0.034em;
+  font-weight: 635;
+  line-height: 1.24;
+}
+.app .hiragana-lab .lab-head {
+  justify-content: space-between;
+  margin-bottom: 18px;
+  gap: 12px;
+}
+.app .hiragana-lab .lab-speed {
+  gap: 12px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.app .hiragana-lab .exercise {
+  display: grid;
+  grid-template-rows: auto auto auto 1fr auto;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 17px;
+  min-width: 0;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  border-radius: 20px;
+  box-shadow:
+    inset 0 1px var(--facet),
+    0 3px var(--depth),
+    var(--shadow);
+  padding: clamp(17px, 2vw, 24px);
+  --accent: var(--green);
+  --wash: var(--tint);
+  container-type: inline-size;
+}
+.app .hiragana-lab .beat,
+.app .hiragana-lab [data-script='Katakana'] {
+  --accent: var(--red);
+  --wash: var(--sakura);
+}
+.app .hiragana-lab [data-script='Kanji'] {
+  --accent: var(--blue);
+  --wash: var(--sky);
+}
+.app .hiragana-lab .topic {
+  gap: 12px;
+  min-height: 42px;
+}
+.app .hiragana-lab .topic i {
+  width: 40px;
+  height: 40px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  color: var(--accent);
+  background: var(--wash);
+  border-radius: 12px;
+}
+.app .hiragana-lab .topic svg {
+  width: 22px;
+  height: 22px;
+}
+.app .hiragana-lab .stage {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border-radius: 16px;
+  min-height: 150px;
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--wash) 53%, var(--well)),
+    var(--well) 78%
+  );
+  border: 1px solid color-mix(in srgb, var(--line) 80%, var(--accent));
+}
+.app .hiragana-lab .reading:before,
+.app .hiragana-lab .reading:after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  bottom: -80px;
+  left: -81px;
+  width: 186px;
+  height: 186px;
+  border-radius: 50%;
+  background: repeating-radial-gradient(
+    circle,
+    transparent 0 7px,
+    var(--accent) 7px 8px
+  );
+  opacity: 0.09;
+}
+.app .hiragana-lab .reading:after {
+  top: -102px;
+  left: auto;
+  right: -85px;
+}
+.app .hiragana-lab .phrase {
+  font:
+    550 min(5.95cqi, 31px)/1.5 'Hiragino Sans',
+    'Yu Gothic',
+    sans-serif;
+  white-space: nowrap;
+  letter-spacing: -0.03em;
+}
+.app .hiragana-lab .phrase button {
+  background: none;
+  box-shadow: none;
+  border: 0;
+  display: block;
+  font: inherit;
+  letter-spacing: inherit;
+  padding: 0.09em 0.12em;
+  min-width: min(10cqi, 44px);
+  transform: none;
+  border-radius: 5px;
+  min-height: 44px;
+}
+.app .hiragana-lab .phrase button[data-lit='true'] {
+  color: var(--accent);
+  background: var(--wash);
+  box-shadow: inset 0 -2px color-mix(in srgb, var(--accent) 58%, transparent);
+}
+.app .hiragana-lab .phrase button:hover:where([data-hover] *),
+.app .hiragana-lab .phrase button:active,
+.app .hiragana-lab .phrase button[data-sounding='true'] {
+  background: var(--wash);
+  color: var(--accent);
+  box-shadow: inset 0 -3px var(--accent);
+  transform: none;
+}
+.app .hiragana-lab .roman-line {
+  font-size: 14px;
+  line-height: 1.3;
+  color: var(--muted);
+}
+.app .hiragana-lab .reading {
+  gap: 7px;
+  padding: 10px 0;
+}
+.app .hiragana-lab .lab-choices button:hover:where([data-hover] *),
+.app .hiragana-lab .syllables button:hover:where([data-hover] *) {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.app .hiragana-lab .lab-choices button,
+.app .hiragana-lab .syllables button,
+.app .hiragana-lab .lab-actions button {
+  transition:
+    background-color 0.16s,
+    border-color 0.16s,
+    box-shadow 0.16s,
+    color 0.16s;
+}
+.app .hiragana-lab .lab-choices button,
+.app .hiragana-lab .lab-actions button {
+  transform: none;
+}
+.app .hiragana-lab .phrase button:focus-visible {
+  outline-offset: 0;
+}
+.app .hiragana-lab .translation {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.4;
+  gap: 6px;
+  justify-content: center;
+  text-align: center;
+  min-height: 21px;
+}
+.app .hiragana-lab .translation svg {
+  color: var(--green);
+}
+.app .hiragana-lab .lab-choices {
+  gap: 7px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.app .hiragana-lab .lab-choices button {
+  min-width: 0;
+  border-radius: 11px;
+  min-height: 44px;
+  padding: 8px 2px;
+  gap: 7px;
+}
+.app .hiragana-lab .lab-choices button[aria-pressed='true'] {
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 62%, var(--line));
+  background: var(--wash);
+  box-shadow: inset 0 1px var(--facet);
+}
+.app .hiragana-lab .lab-choices em {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.app .hiragana-lab .beat .lab-choices button {
+  font-size: 16px;
+  font-weight: 550;
+}
+.app .hiragana-lab .exercise p {
+  display: flex;
+  align-items: start;
+  gap: 9px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--muted);
+  min-height: 3.2em;
+}
+.app .hiragana-lab .exercise p svg {
+  margin-top: 2px;
+  color: var(--accent);
+}
+.app .hiragana-lab .percussion:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: repeating-linear-gradient(
+    to right,
+    transparent 0 6px,
+    var(--accent) 6px 8px
+  );
+  mask-image: linear-gradient(transparent 20%, #000 48%, transparent 67%);
+  opacity: 0.13;
+}
+.app .hiragana-lab .syllables {
+  gap: clamp(6px, 2.3cqi, 12px);
+  min-height: 72px;
+}
+.app .hiragana-lab .syllables button {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 2px;
+  background: var(--key);
+  position: relative;
+  width: clamp(38px, 15.8cqi, 72px);
+  height: 72px;
+  box-shadow:
+    inset 0 1px var(--facet),
+    0 4px var(--key-edge);
+  border-color: color-mix(in srgb, var(--red) 18%, var(--line));
+  padding: 3px 0 7px;
+}
+.app .hiragana-lab .syllables b {
+  font:
+    580 clamp(20px, 6.4cqi, 29px)/1.2 'Hiragino Sans',
+    'Yu Gothic',
+    sans-serif;
+}
+.app .hiragana-lab .syllables small {
+  font-size: 13px;
+  color: var(--muted);
+}
+.app .hiragana-lab .syllables em {
+  width: 15px;
+  height: 3px;
+  border-radius: 4px;
+  background: var(--line);
+  position: absolute;
+  bottom: 6px;
+}
+.app .hiragana-lab .syllables [data-done='true'] em {
+  background: var(--red);
+}
+.app .hiragana-lab .syllables [data-lit='true'] {
+  background: var(--sakura);
+  color: var(--red);
+  border-color: var(--red);
+  transform: translateY(2px);
+  box-shadow: 0 0 20px color-mix(in srgb, var(--red) 15%, transparent);
+}
+.app .hiragana-lab .lab-actions {
+  margin-top: 1px;
+  gap: 10px;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+.app .hiragana-lab .lab-actions button {
+  flex: 1;
+  min-height: 44px;
+  padding: 8px 4px;
+}
+.app .hiragana-lab .lab-actions .listen {
+  color: var(--green);
+  background: var(--tint);
+  border-color: color-mix(in srgb, var(--green) 25%, var(--line));
+}
+.app .hiragana-lab .lab-actions .listen:hover:where([data-hover] *) {
+  border-color: var(--green);
+}
+@container (max-width:390px) {
+  .app .hiragana-lab .exercise .lab-choices button {
+    font-size: 13px;
+    gap: 5px;
+  }
+  .app .hiragana-lab .read .lab-choices em {
+    width: 6px;
+    height: 6px;
+  }
+  .app .hiragana-lab .exercise .lab-actions button {
+    font-size: 13px;
+    gap: 5px;
+  }
+  .app .hiragana-lab .exercise .lab-actions {
+    gap: 7px;
+  }
+  .app .hiragana-lab .exercise .translation {
+    font-size: 13px;
+  }
+  .app .hiragana-lab .exercise .stage {
+    min-height: 137px;
+  }
+}
+@container (max-width:300px) {
+  .app .hiragana-lab .exercise .lab-choices button,
+  .app .hiragana-lab .exercise .lab-actions button {
+    font-size: 12px;
+  }
+  .app .hiragana-lab .exercise .lab-choices em {
+    display: none;
+  }
+  .app .hiragana-lab .exercise .lab-choices {
+    gap: 4px;
+  }
+  .app .hiragana-lab .exercise .topic {
+    gap: 9px;
+  }
+  .app .hiragana-lab .exercise h3 {
+    font-size: 17px;
+  }
+  .app .hiragana-lab .exercise .topic i {
+    width: 34px;
+    height: 34px;
+  }
+  .app .hiragana-lab .exercise .lab-actions svg {
+    width: 15px;
+  }
+}
+@media (max-width: 760px) {
+  .app .hiragana-lab .lab-head {
+    margin-bottom: 13px;
+  }
+  .app .hiragana-lab .lab-speed > span {
+    display: none;
+  }
+  .app .hiragana-lab .exercise {
+    padding: 15px;
+    gap: 14px;
+  }
+  .app .hiragana-lab .lab-actions {
+    padding-top: 14px;
+  }
+  .app .hiragana-lab .exercise p {
+    min-height: 0;
+  }
+}
+
+.app.reduced .hiragana-lab .syllables [data-lit='true'] {
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .app .hiragana-lab .syllables [data-lit='true'] {
+    transform: none;
+  }
+}

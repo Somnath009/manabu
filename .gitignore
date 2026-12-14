@@ -1,0 +1,12 @@
+node_modules
+dist
+preview
+test-results
+playwright-report
+.DS_Store
+*.local
+releases
+generated_images/
+.vercel/
+.env
+.env.*

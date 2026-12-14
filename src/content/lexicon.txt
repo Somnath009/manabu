@@ -1,0 +1,732 @@
+#Finding someone
+だれ||who|だれですか？|Who is it?
+どなた||who (polite)|どなたですか？|Who is it (polite)?
+あのひと|あの人|that person|あのひとはだれですか？|Who is that person?
+あのかた|あの方|that person (polite)|あのかたはせんせいです。|That person is a teacher
+あなた||you|あなたのほんですか？|Is it your book?
+#People around me
+ひと|人|person|ひとがおおいです。|There are many people
+おとこ|男|man|おとこのひと。|a man
+おんな|女|woman|おんなのひと。|a woman
+おとこのこ|男の子|boy|おとこのこがいます。|There is a boy
+おんなのこ|女の子|girl|おんなのこがふたり。|two girls
+#Introductions
+くに|国|country|おくにはどちらですか？|Where are you from?
+がいこく|外国|foreign country|がいこくにいきます。|I’m going abroad
+がいこくじん|外国人|foreigner|がいこくじんのともだち。|a foreign friend
+にほんじん|日本人|Japanese person|にほんじんです。|I’m Japanese
+インド||India|インドからきました。|I came from India
+#Languages
+にほんご|日本語|Japanese|にほんごをならいます。|I’m learning Japanese
+えいご|英語|English|えいごをはなします。|I speak English
+ちゅうごくご|中国語|Chinese|ちゅうごくごのほん。|a Chinese-language book
+ことば|言葉|word|あたらしいことば。|a new word
+いみ|意味|meaning|いみがわかります。|I understand the meaning
+#People at work
+かいしゃいん|会社員|company employee|ちちはかいしゃいんです。|My father works for a company
+しゃいん|社員|employee|このかいしゃのしゃいん。|an employee of this company
+いしゃ|医者|doctor|いしゃにききます。|I’ll ask a doctor
+ぎんこういん|銀行員|bank employee|あねはぎんこういんです。|My sister works at a bank
+てんいん|店員|shop assistant|てんいんをよびます。|I’ll call a shop assistant
+#People at school
+せいと|生徒|pupil|クラスのせいと。|a pupil in the class
+だいがくせい|大学生|university student|だいがくせいです。|I’m a university student
+りゅうがくせい|留学生|international student|インドからのりゅうがくせい。|an international student from India
+せんぱい|先輩|senior classmate|がっこうのせんぱい。|a senior at school
+こうはい|後輩|junior classmate|わたしのこうはい。|my junior
+#Talking about family
+おとうさん|お父さん|father|おとうさんはおげんきですか？|How is your father?
+おかあさん|お母さん|mother|おかあさんといっしょに。|with mum
+おにいさん|お兄さん|older brother|おにいさんはいますか？|Do you have an older brother?
+おねえさん|お姉さん|older sister|おねえさんのなまえ。|your older sister’s name
+あかちゃん|赤ちゃん|baby|あかちゃんがねています。|The baby is sleeping
+#Visiting family
+おじいさん||grandfather|おじいさんのとけい。|grandfather’s watch
+おばあさん||grandmother|おばあさんにあいます。|I’ll see grandma
+ごしゅじん|ご主人|someone’s husband|ごしゅじんはおげんきですか？|How is your husband?
+おくさん|奥さん|someone’s wife|おくさんときました。|He came with his wife
+おとな|大人|adult|おとなふたり。|two adults
+#My things
+これ||this|これはなんですか？|What is this?
+それ||that|それをください。|That one please
+あれ||that over there|あれはやまです。|That over there is a mountain
+どれ||which one|どれがすきですか？|Which do you like?
+なに|何|what|なにをのみますか？|What will you drink?
+#Choosing a bag
+この||this|このかばん。|this bag
+その||that|そのかばん。|that bag
+あの||that over there|あのかばん。|that bag over there
+どの||which|どのかばん？|which bag?
+どんな||what kind of|どんなかばん？|what kind of bag?
+#Pointing out a place
+ここ||here|ここにいます。|I’m here
+そこ||there|そこにあります。|It’s there
+あそこ||over there|あそこです。|It’s over there
+どこ||where|えきはどこですか？|Where is the station?
+どちら||which way|どちらですか？|Which way is it?
+#Showing the way
+こちら||this way|こちらへどうぞ。|This way please
+そちら||that way|そちらにいきます。|I’ll go your way
+あちら||over that way|あちらです。|It’s over that way
+まっすぐ||straight ahead|まっすぐいきます。|Go straight
+むこう|向こう|the other side|かわのむこう。|across the river
+#Where things are
+なか|中|inside|はこのなか。|inside the box
+そと|外|outside|いえのそと。|outside the house
+うしろ|後ろ|behind|いすのうしろ。|behind the chair
+となり|隣|next door|えきのとなり。|next to the station
+ちかく|近く|nearby|がっこうのちかく。|near school
+#Locating the shop
+よこ|横|beside|みせのよこ。|beside the shop
+そば|側|near|かわのそば。|near the river
+あいだ|間|between|えきとみせのあいだ。|between the station and the shop
+ひがし|東|east|まちのひがし。|east of town
+にし|西|west|えきのにし。|west of the station
+#Around town
+きた|北|north|にほんのきた。|northern Japan
+みなみ|南|south|まちのみなみ。|south of town
+まち|町|town|しずかなまち。|a quiet town
+むら|村|village|ちいさなむら。|a small village
+みち|道|road|ひろいみち。|a wide road
+#A walk in town
+こうえん|公園|park|こうえんであそびます。|We play in the park
+としょかん|図書館|library|としょかんでよみます。|I read at the library
+ぎんこう|銀行|bank|ぎんこうにいきます。|I’m going to the bank
+ゆうびんきょく|郵便局|post office|ゆうびんきょくはどこですか？|Where is the post office?
+びょういん|病院|hospital|びょういんのまえ。|in front of the hospital
+#Shopping streets
+スーパー||supermarket|スーパーでかいます。|I buy it at the supermarket
+デパート||department store|デパートのちかく。|near the department store
+コンビニ||convenience store|コンビニにはいります。|I enter the convenience store
+ほんや|本屋|bookshop|ほんやでさがします。|I’ll look in a bookshop
+はなや|花屋|flower shop|はなやのとなり。|next to the florist
+#A place to eat
+レストラン||restaurant|レストランでたべます。|We eat at a restaurant
+しょくどう|食堂|dining hall|がっこうのしょくどう。|school cafeteria
+きっさてん|喫茶店|coffee shop|きっさてんであいます。|We’ll meet at a coffee shop
+カフェ||café|えきのカフェ。|station café
+パンや|パン屋|bakery|パンやのまえ。|in front of the bakery
+#In the neighbourhood
+こうばん|交番|police box|こうばんでききます。|I’ll ask at the police box
+やっきょく|薬局|pharmacy|やっきょくはあそこです。|The pharmacy is over there
+えきまえ|駅前|station area|えきまえであいます。|We meet in front of the station
+ホテル||hotel|ホテルのへや。|hotel room
+りょかん|旅館|Japanese inn|りょかんにとまります。|We stay at a Japanese inn
+#Crossing the street
+かど|角|corner|かどをまがります。|Turn the corner
+しんごう|信号|traffic light|あかいしんごう。|red traffic light
+こうさてん|交差点|intersection|こうさてんでまちます。|I’ll wait at the intersection
+はし|橋|bridge|はしをわたります。|I cross the bridge
+おうだんほどう|横断歩道|pedestrian crossing|おうだんほどうをわたります。|I use the crosswalk
+#On the platform
+のりば|乗り場|boarding point|バスののりば。|bus boarding area
+かいさつ|改札|ticket gate|かいさつのそと。|outside the ticket gate
+きたぐち|北口|north exit|きたぐちでまちます。|I’ll wait at the north exit
+みなみぐち|南口|south exit|みなみぐちはどこですか？|Where is the south exit?
+バスてい|バス停|bus stop|つぎのバスてい。|the next bus stop
+#Getting tickets
+かたみち|片道|one way|かたみちでおねがいします。|One way please
+おうふく|往復|round trip|おうふくのきっぷ。|round-trip ticket
+きゅうこう|急行|express train|きゅうこうにのります。|I take the express
+ふつう|普通|local train|ふつうでんしゃ。|local train
+とっきゅう|特急|limited express|とっきゅうのきっぷ。|limited express ticket
+#Travelling light
+りょこう|旅行|travel|にほんりょこう。|trip to Japan
+にもつ|荷物|luggage|おもいにもつ。|heavy luggage
+ちず|地図|map|ちずをみます。|I look at a map
+パスポート||passport|パスポートをみせます。|I show my passport
+さいふ|財布|wallet|さいふをわすれました。|I forgot my wallet
+#Checking in
+よやく|予約|reservation|よやくがあります。|I have a reservation
+へや|部屋|room|ひろいへや。|spacious room
+かぎ|鍵|key|へやのかぎ。|room key
+フロント||front desk|フロントでききます。|I’ll ask at reception
+ロビー||lobby|ロビーであいます。|We meet in the lobby
+#At home
+いえ|家|house|あたらしいいえ。|new house
+うち||home|うちにかえります。|I go home
+アパート||apartment building|アパートにすんでいます。|I live in an apartment
+マンション||condominium|えきのまえのマンション。|condo building by the station
+にわ|庭|garden|にわにきがあります。|There is a tree in the garden
+#Inside the house
+げんかん|玄関|entryway|げんかんでくつをぬぎます。|I take my shoes off at the entrance
+だいどころ|台所|kitchen|だいどころにいます。|I’m in the kitchen
+おふろ|お風呂|bath|おふろにはいります。|I take a bath
+トイレ||toilet|トイレはどこですか？|Where is the toilet?
+おてあらい|お手洗い|restroom|おてあらいはこちらです。|The restroom is this way
+#A room upstairs
+かいだん|階段|stairs|かいだんをのぼります。|I go up the stairs
+エレベーター||lift|エレベーターにのります。|I take the lift
+エスカレーター||escalator|エスカレーターでいきます。|I take the escalator
+ろうか|廊下|hallway|ながいろうか。|a long corridor
+いっかい|一階|first floor|いっかいにあります。|It’s on the first floor
+#Furniture
+つくえ|机|desk|つくえのうえ。|on the desk
+いす|椅子|chair|いすにすわります。|I sit on a chair
+テーブル||table|テーブルのした。|under the table
+ベッド||bed|ベッドでねます。|I sleep in bed
+ほんだな|本棚|bookshelf|ほんだなのほん。|books on the shelf
+#Home details
+まど|窓|window|まどをあけます。|I open the window
+ドア||door|ドアをしめます。|I close the door
+かべ|壁|wall|しろいかべ。|white wall
+ゆか|床|floor|ゆかにおきます。|I put it on the floor
+カーテン||curtains|カーテンをあけます。|I open the curtains
+#Appliances
+れいぞうこ|冷蔵庫|fridge|れいぞうこのなか。|inside the fridge
+せんたくき|洗濯機|washing machine|せんたくきをつかいます。|I use the washing machine
+エアコン||air conditioner|エアコンをつけます。|I turn on the air conditioner
+テレビ||television|テレビをけします。|I turn off the TV
+ラジオ||radio|ラジオをききます。|I listen to the radio
+#Everyday objects
+とけい|時計|clock|とけいをみます。|I check the clock
+でんき|電気|electricity|でんきをつけます。|I turn on the light
+かがみ|鏡|mirror|かがみをみます。|I look in the mirror
+はこ|箱|box|はこをあけます。|I open the box
+ごみばこ|ごみ箱|rubbish bin|ごみばこにいれます。|I put it in the bin
+#Getting ready
+はぶらし|歯ブラシ|toothbrush|あたらしいはぶらし。|new toothbrush
+せっけん|石鹸|soap|せっけんであらいます。|I wash with soap
+タオル||towel|タオルをください。|A towel please
+シャワー||shower|シャワーをあびます。|I take a shower
+シャンプー||shampoo|シャンプーをかいます。|I buy shampoo
+#Taking notes
+ノート||notebook|ノートにかきます。|I write in a notebook
+ペン||pen|あおいペン。|blue pen
+ボールペン||ballpoint pen|ボールペンをかります。|I borrow a ballpoint
+けしゴム|消しゴム|eraser|けしゴムをかしてください。|Please lend me an eraser
+かみ|紙|paper|かみにかきます。|I write on paper
+#A study desk
+じしょ|辞書|dictionary|じしょでしらべます。|I look it up in a dictionary
+きょうかしょ|教科書|textbook|きょうかしょをひらきます。|I open my textbook
+ざっし|雑誌|magazine|ざっしをかいます。|I buy a magazine
+しんぶん|新聞|newspaper|あさのしんぶん。|morning paper
+まんが|漫画|comic|まんがをよみます。|I read manga
+#Learning to read
+じ|字|character|じをかきます。|I write characters
+かんじ|漢字|kanji|かんじをおぼえます。|I memorise kanji
+ひらがな|平仮名|hiragana|ひらがなでかきます。|I write in hiragana
+カタカナ|片仮名|katakana|カタカナのなまえ。|a name in katakana
+ぶん|文|sentence|みじかいぶん。|a short sentence
+#In class
+きょうしつ|教室|classroom|きょうしつにはいります。|I enter the classroom
+じゅぎょう|授業|class|じゅぎょうがはじまります。|Class starts
+しゅくだい|宿題|homework|しゅくだいをします。|I do homework
+しけん|試験|exam|あしたはしけんです。|The exam is tomorrow
+れんしゅう|練習|practice|かいわのれんしゅう。|conversation practice
+#Study skills
+べんきょう|勉強|study|にほんごのべんきょう。|Japanese study
+しつもん|質問|question|しつもんがあります。|I have a question
+こたえ|答え|answer|こたえをかきます。|I write the answer
+もんだい|問題|problem|むずかしいもんだい。|a difficult problem
+れい|例|example|れいをみてください。|Look at the example
+#Campus tour
+だいがく|大学|university|だいがくにいきます。|I go to university
+こうこう|高校|high school|こうこうのともだち。|a high school friend
+ちゅうがっこう|中学校|middle school|ちゅうがっこうのせんせい。|middle school teacher
+しょうがっこう|小学校|elementary school|しょうがっこうのまえ。|in front of the primary school
+たいいくかん|体育館|gymnasium|たいいくかんであそびます。|We play in the gym
+#At the office
+じむしょ|事務所|office|じむしょにもどります。|I return to the office
+かいぎしつ|会議室|meeting room|かいぎしつはにかいです。|The meeting room is upstairs on floor two
+うけつけ|受付|reception|うけつけでききます。|I ask at reception
+しりょう|資料|documents|しりょうをよみます。|I read the documents
+コピー||photocopy|コピーをします。|I make a copy
+#Digital life
+パソコン||computer|パソコンをつかいます。|I use a computer
+スマホ||smartphone|スマホでみます。|I watch on my phone
+けいたいでんわ|携帯電話|mobile phone|けいたいでんわのばんごう。|mobile number
+カメラ||camera|カメラでとります。|I take it with a camera
+インターネット||internet|インターネットでしらべます。|I look it up online
+#Sending a letter
+てがみ|手紙|letter|てがみをかきます。|I write a letter
+はがき|葉書|postcard|はがきをおくります。|I send a postcard
+きって|切手|postage stamp|きってをはります。|I put on a stamp
+ふうとう|封筒|envelope|しろいふうとう。|white envelope
+じゅうしょ|住所|address|じゅうしょをかきます。|I write the address
+#Contact details
+ばんごう|番号|number|へやのばんごう。|room number
+でんわばんごう|電話番号|phone number|でんわばんごうをおしえてください。|Please tell me your phone number
+メモ||note|メモをとります。|I take notes
+ニュース||news|ニュースをみます。|I watch the news
+しゃしん|写真|photo|しゃしんをとります。|I take a photo
+#Things to wear
+ふく|服|clothes|あたらしいふく。|new clothes
+ようふく|洋服|Western clothes|ようふくをかいます。|I buy Western clothes
+シャツ||shirt|しろいシャツ。|white shirt
+コート||coat|コートをきます。|I put on a coat
+セーター||sweater|あたたかいセーター。|warm sweater
+#Getting dressed
+ズボン||trousers|ズボンをはきます。|I put on trousers
+スカート||skirt|ながいスカート。|long skirt
+ワンピース||dress|あおいワンピース。|blue dress
+スーツ||suit|スーツをきます。|I wear a suit
+きもの|着物|kimono|きもののいろ。|kimono colour
+#Going outside
+くつ|靴|shoes|くつをぬぎます。|I take off my shoes
+くつした|靴下|socks|くつしたをはきます。|I put on socks
+ぼうし|帽子|hat|ぼうしをかぶります。|I put on a hat
+めがね|眼鏡|glasses|めがねをかけます。|I put on glasses
+かさ|傘|umbrella|かさをもちます。|I carry an umbrella
+#Personal items
+ハンカチ||handkerchief|ハンカチをかします。|I lend a handkerchief
+ネクタイ||tie|あかいネクタイ。|red tie
+ベルト||belt|ベルトをしめます。|I fasten my belt
+ポケット||pocket|ポケットのなか。|inside a pocket
+ボタン||button|ボタンをおします。|I press the button
+#Choosing colours
+いろ|色|colour|すきないろ。|favourite colour
+きいろ|黄色|yellow|きいろのかさ。|yellow umbrella
+ちゃいろ|茶色|brown|ちゃいろのくつ。|brown shoes
+ピンク||pink|ピンクのはな。|pink flowers
+むらさき|紫|purple|むらさきのふく。|purple clothes
+#Paying for things
+ねだん|値段|price|ねだんをききます。|I ask the price
+おつり|お釣り|change|おつりです。|Here’s your change
+レシート||receipt|レシートをください。|Receipt please
+カード||card|カードではらいます。|I pay by card
+げんきん|現金|cash|げんきんではらいます。|I pay in cash
+#Numbers and quantities
+じかん|時間|time|じかんがあります。|I have time
+ひゃく|百|one hundred|ひゃくえん。|one hundred yen
+せん|千|one thousand|せんえん。|one thousand yen
+いちまん|一万|ten thousand|いちまんえん。|ten thousand yen
+はんぶん|半分|half|はんぶんください。|Half please
+#Counting objects
+ひとつ|一つ|one|ひとつください。|One please
+ふたつ|二つ|two|りんごをふたつ。|two apples
+みっつ|三つ|three|みかんをみっつ。|three mandarins
+よっつ|四つ|four|パンをよっつ。|four rolls
+いつつ|五つ|five|いつつあります。|There are five
+#Counting more objects
+むっつ|六つ|six|むっつください。|Six please
+ななつ|七つ|seven|ななつあります。|There are seven
+やっつ|八つ|eight|やっつかいます。|I’ll buy eight
+ここのつ|九つ|nine|ここのつあります。|There are nine
+とお|十|ten|とおください。|Ten please
+#Counting people
+ひとり|一人|one person|ひとりできました。|I came alone
+ふたり|二人|two people|ふたりでいきます。|We’ll go as a pair
+さんにん|三人|three people|さんにんいます。|There are three people
+よにん|四人|four people|よにんです。|There are four of us
+なんにん|何人|how many people|なんにんですか？|How many people?
+#Asking about time
+いま|今|now|いまなんじですか？|What time is it now?
+なんじ|何時|what time|なんじにいきますか？|What time will you go?
+ごぜん|午前|a.m.|ごぜんくじ。|nine in the morning
+ごご|午後|p.m.|ごごさんじ。|three in the afternoon
+はん|半|half past|ろくじはん。|half past six
+#Telling time
+いちじ|一時|one o’clock|いちじにあいます。|We meet at one
+よじ|四時|four o’clock|よじにかえります。|I return at four
+しちじ|七時|seven o’clock|しちじにおきます。|I wake up at seven
+くじ|九時|nine o’clock|くじから。|from nine
+じゅうにじ|十二時|twelve o’clock|じゅうにじまで。|until twelve
+#Minutes
+いっぷん|一分|one minute|あといっぷん。|one more minute
+さんぷん|三分|three minutes|さんぷんまちます。|I wait three minutes
+ごふん|五分|five minutes|ごふんあるきます。|I walk five minutes
+じゅっぷん|十分|ten minutes|じゅっぷんかかります。|It takes ten minutes
+なんぷん|何分|how many minutes|なんぷんですか？|How many minutes?
+#Parts of a day
+けさ|今朝|this morning|けさのニュース。|this morning’s news
+ひる|昼|noon|ひるにあいます。|We meet at noon
+ゆうがた|夕方|early evening|ゆうがたにかえります。|I return in the early evening
+ばん|晩|evening|ばんにねます。|I sleep at night
+こんばん|今晩|tonight|こんばんひまですか？|Are you free tonight?
+#Daily routines
+まいにち|毎日|every day|まいにちよみます。|I read every day
+まいあさ|毎朝|every morning|まいあさはしります。|I run every morning
+まいばん|毎晩|every night|まいばんききます。|I listen every night
+まいしゅう|毎週|every week|まいしゅうあいます。|We meet every week
+まいつき|毎月|every month|まいつきいきます。|I go every month
+#The calendar
+おととい|一昨日|day before yesterday|おとといきました。|I came the day before yesterday
+あさって|明後日|day after tomorrow|あさっていきます。|I’ll go the day after tomorrow
+せんしゅう|先週|last week|せんしゅうのしけん。|last week’s exam
+せんげつ|先月|last month|せんげつのしゃしん。|last month’s photo
+こんげつ|今月|this month|こんげつのよてい。|this month’s plans
+#Planning ahead
+らいげつ|来月|next month|らいげつあいます。|We meet next month
+きょねん|去年|last year|きょねんのなつ。|last summer
+ことし|今年|this year|ことしのはる。|this spring
+らいねん|来年|next year|らいねんいきます。|I’ll go next year
+まいとし|毎年|every year|まいとしきます。|I come every year
+#First dates
+ついたち|一日|first of the month|ついたちにいきます。|I’ll go on the first
+ふつか|二日|second day|ふつかにあいます。|We meet on the second
+みっか|三日|third day|みっかにきます。|I’ll come on the third
+よっか|四日|fourth day|よっかにかえります。|I’ll return on the fourth
+いつか|五日|fifth day|いつかにでます。|I’ll leave on the fifth
+#Dates six to ten
+むいか|六日|sixth day|むいかにあいます。|We meet on the sixth
+なのか|七日|seventh day|なのかにいきます。|I’ll go on the seventh
+ようか|八日|eighth day|ようかにきます。|I’ll come on the eighth
+ここのか|九日|ninth day|ここのかにかえります。|I’ll return on the ninth
+とおか|十日|tenth day|とおかにでます。|I’ll leave on the tenth
+#Dates to remember
+じゅうよっか|十四日|fourteenth|じゅうよっかです。|It’s the fourteenth
+はつか|二十日|twentieth|はつかです。|It’s the twentieth
+にじゅうよっか|二十四日|twenty-fourth|にじゅうよっかです。|It’s the twenty-fourth
+なんにち|何日|what date|きょうはなんにちですか？|What’s today’s date?
+たんじょうび|誕生日|birthday|たんじょうびはいつですか？|When is your birthday?
+#Months to remember
+いちがつ|一月|January|いちがつのゆき。|January snow
+しがつ|四月|April|しがつのさくら。|April cherry blossoms
+しちがつ|七月|July|しちがつのまつり。|July festival
+くがつ|九月|September|くがつのそら。|September sky
+なんがつ|何月|which month|なんがつですか？|Which month?
+#Seasons
+きせつ|季節|season|はるのきせつ。|spring season
+はる|春|spring|はるのはな。|spring flowers
+なつ|夏|summer|なつやすみ。|summer break
+あき|秋|autumn|あきのそら。|autumn sky
+ふゆ|冬|winter|ふゆのゆき。|winter snow
+#Weather
+てんき|天気|weather|いいてんきです。|Nice weather
+あめ|雨|rain|あめがふります。|It rains
+ゆき|雪|snow|ゆきがふります。|It snows
+かぜ|風|wind|かぜがつよいです。|The wind is strong
+くもり|曇り|cloudy weather|きょうはくもりです。|Today is cloudy
+#The sky
+そら|空|sky|あおいそら。|blue sky
+くも|雲|cloud|しろいくも。|white cloud
+つき|月|moon|つきがきれいです。|The moon is beautiful
+ほし|星|star|ほしがみえます。|I can see stars
+たいよう|太陽|sun|たいようがでます。|The sun comes out
+#Outdoors
+いけ|池|pond|いけのさかな。|fish in the pond
+もり|森|forest|もりのなか。|in the forest
+き|木|tree|たかいき。|tall tree
+くさ|草|grass|みどりのくさ。|green grass
+いし|石|stone|ちいさいいし。|small stone
+#Animals nearby
+うし|牛|cow|うしがいます。|There is a cow
+ぶた|豚|pig|ぶたがいます。|There is a pig
+ねずみ|鼠|mouse|ねずみがいます。|There is a mouse
+ぞう|象|elephant|ぞうはおおきいです。|Elephants are big
+パンダ||panda|パンダがすきです。|I like pandas
+#Meals
+あさごはん|朝ご飯|breakfast|あさごはんをたべます。|I eat breakfast
+ひるごはん|昼ご飯|lunch|ひるごはんのあと。|after lunch
+ばんごはん|晩ご飯|dinner|ばんごはんのまえ。|before dinner
+おべんとう|お弁当|packed lunch|おべんとうをつくります。|I make a packed lunch
+りょうり|料理|cooking|にほんりょうり。|Japanese cuisine
+#Ordering food
+メニュー||menu|メニューをください。|Menu please
+ちゅうもん|注文|order|ちゅうもんをおねがいします。|I’d like to order
+おかいけい|お会計|bill|おかいけいをおねがいします。|The bill please
+おみせ|お店|shop|あのおみせ。|that shop
+おきゃくさん|お客さん|customer|おきゃくさんがきました。|A customer arrived
+#Checking ingredients
+にく|肉|meat|にくはたべません。|I don’t eat meat
+ぎゅうにく|牛肉|beef|ぎゅうにくですか？|Is it beef?
+とりにく|鶏肉|chicken|とりにくがはいっています。|It contains chicken
+ぶたにく|豚肉|pork|ぶたにくははいっていますか？|Does it contain pork?
+だし|出汁|stock|さかなのだし。|fish stock
+#Checking the menu
+おにぎり|お握り|rice ball|おにぎりをふたつ。|two rice balls
+サラダ||salad|サラダをください。|Salad please
+みそしる|味噌汁|miso soup|みそしるのだし。|stock in the miso soup
+カレー||curry|カレーをつくります。|I make curry
+やさいカレー|野菜カレー|vegetable curry|やさいカレーはありますか？|Do you have vegetable curry?
+#More dishes
+うどん||udon noodles|あたたかいうどん。|warm udon
+ラーメン||ramen|ラーメンをたべます。|I eat ramen
+すし|寿司|sushi|すしがすきです。|I like sushi
+てんぷら|天ぷら|tempura|やさいのてんぷら。|vegetable tempura
+パスタ||pasta|パスタをください。|Pasta please
+#On the table
+おさら|お皿|plate|おさらをください。|A plate please
+ちゃわん|茶碗|rice bowl|ちゃわんをあらいます。|I wash a rice bowl
+コップ||glass|みずをコップにいれます。|I pour water into a glass
+スプーン||spoon|スプーンでたべます。|I eat with a spoon
+フォーク||fork|フォークをつかいます。|I use a fork
+#Flavours
+しお|塩|salt|しおをいれます。|I add salt
+さとう|砂糖|sugar|さとうはなしで。|No sugar please
+しょうゆ|醤油|soy sauce|しょうゆをください。|Soy sauce please
+バター||butter|パンにバターをぬります。|I spread butter on bread
+こしょう|胡椒|pepper|こしょうをすこし。|a little pepper
+#Afternoon break
+ぎゅうにゅう|牛乳|milk|ぎゅうにゅうをのみます。|I drink milk
+ヨーグルト||yogurt|あさのヨーグルト。|morning yogurt
+チーズ||cheese|チーズのパン。|cheese bread
+おかし|お菓子|sweets|おかしをかいます。|I buy sweets
+アイス||ice cream|アイスをください。|Ice cream please
+#On a day off
+やすみ|休み|day off|あしたはやすみです。|Tomorrow is a day off
+やくそく|約束|appointment|ともだちとやくそくがあります。|I have plans with a friend
+さんぽ|散歩|walk|さんぽをします。|I go for a walk
+かいもの|買い物|shopping|かいものにいきます。|I go shopping
+そうじ|掃除|cleaning|へやのそうじ。|room cleaning
+#My hobbies
+しゅみ|趣味|hobby|しゅみはなんですか？|What’s your hobby?
+おんがく|音楽|music|おんがくをききます。|I listen to music
+うた|歌|song|うたをうたいます。|I sing a song
+えいが|映画|film|えいがをみます。|I watch a film
+え|絵|picture|えをかきます。|I draw a picture
+#Sports
+スポーツ||sport|スポーツがすきです。|I like sport
+サッカー||football|サッカーをします。|I play football
+テニス||tennis|テニスをします。|I play tennis
+やきゅう|野球|baseball|やきゅうをみます。|I watch baseball
+すいえい|水泳|swimming|すいえいのれんしゅう。|swimming practice
+#An evening out
+えいがかん|映画館|cinema|えいがかんにいきます。|I go to the cinema
+プール||swimming pool|プールでおよぎます。|I swim in the pool
+チケット||ticket|チケットをかいます。|I buy a ticket
+パーティー||party|たんじょうびのパーティー。|birthday party
+まつり|祭り|festival|なつまつり。|summer festival
+#Looking after myself
+からだ|体|body|からだをうごかします。|I move my body
+は|歯|tooth|はをみがきます。|I brush my teeth
+はなみず|鼻水|runny nose|はなみずがでます。|My nose is running
+のど|喉|throat|のどがかわきました。|I’m thirsty
+びょうき|病気|illness|びょうきでやすみます。|I take time off sick
+#Morning actions
+おきる|起きる|wake up|ろくじにおきます。|I get up at six
+あびる|浴びる|take a shower|シャワーをあびました。|I took a shower
+あらう|洗う|wash|てをあらいます。|I wash my hands
+みがく|磨く|brush|はをみがきました。|I brushed my teeth
+きる|着る|put on clothes|シャツをきます。|I put on a shirt
+#Leaving home
+でる|出る|leave|いえをでます。|I leave the house
+はいる|入る|enter|へやにはいります。|I enter the room
+はく|履く|put on shoes|くつをはきます。|I put on shoes
+もつ|持つ|hold|かばんをもちます。|I carry a bag
+わすれる|忘れる|forget|かぎをわすれました。|I forgot the key
+#Commuting
+あるく|歩く|walk|えきまであるきます。|I walk to the station
+はしる|走る|run|こうえんではしります。|I run in the park
+のる|乗る|board|バスにのります。|I board the bus
+おりる|降りる|get off|ここでおります。|I get off here
+つく|着く|arrive|くじにつきます。|I arrive at nine
+#Finding the way
+わたる|渡る|cross|みちをわたります。|I cross the road
+まがる|曲がる|turn|みぎにまがります。|I turn right
+とまる|止まる|stop|バスがとまります。|The bus stops
+かえる|帰る|return home|うちにかえります。|I return home
+くる|来る|come|ともだちがきます。|A friend is coming
+#Meeting friends
+あう|会う|meet|あしたあいます。|We meet tomorrow
+まつ|待つ|wait|ここでまちます。|I’ll wait here
+はなす|話す|speak|にほんごをはなします。|I speak Japanese
+きく|聞く|listen|うたをききます。|I listen to a song
+よぶ|呼ぶ|call|タクシーをよびます。|I call a taxi
+#Studying
+かく|書く|write|なまえをかきます。|I write my name
+ならう|習う|learn|にほんごをならいます。|I learn Japanese
+おしえる|教える|teach|えいごをおしえます。|I teach English
+おぼえる|覚える|memorise|ことばをおぼえます。|I memorise words
+わかる|分かる|understand|いみがわかります。|I understand the meaning
+#Asking for help
+いう|言う|say|ありがとうといいます。|I say thank you
+こたえる|答える|answer|しつもんにこたえます。|I answer a question
+みせる|見せる|show|ちずをみせます。|I show the map
+てつだう|手伝う|help|ははをてつだいます。|I help my mother
+さがす|探す|look for|かぎをさがします。|I look for my keys
+#At a shop
+かう|買う|buy|パンをかいます。|I buy bread
+うる|売る|sell|ほんをうります。|I sell books
+はらう|払う|pay|おかねをはらいます。|I pay money
+えらぶ|選ぶ|choose|いろをえらびます。|I choose a colour
+つかう|使う|use|ペンをつかいます。|I use a pen
+#Sharing things
+あげる||give|あねにはなをあげます。|I give my sister flowers
+もらう||receive|ほんをもらいました。|I received a book
+かす|貸す|lend|ペンをかします。|I lend a pen
+かりる|借りる|borrow|ほんをかります。|I borrow a book
+かえす|返す|give back|あしたかえします。|I’ll give it back tomorrow
+#Around the house
+あける|開ける|open|まどをあけます。|I open a window
+しめる|閉める|close|ドアをしめます。|I close a door
+つける||turn on|でんきをつけます。|I switch on the light
+けす|消す|turn off|でんきをけします。|I switch off the light
+おく|置く|put|ここにおきます。|I put it here
+#Making dinner
+つくる|作る|make|ごはんをつくります。|I make a meal
+いれる|入れる|put in|しおをいれます。|I add salt
+だす|出す|take out|パンをだします。|I take out bread
+きざむ|刻む|chop|ねぎをきざみます。|I chop spring onions
+やく|焼く|grill|やさいをやきます。|I grill vegetables
+#Making plans
+する||do|べんきょうします。|I study
+できる||can do|テニスができます。|I can play tennis
+はじめる|始める|start|しごとをはじめます。|I start work
+おわる|終わる|finish|くじにおわります。|It finishes at nine
+やすむ|休む|rest|すこしやすみます。|I rest a little
+#Free time
+あそぶ|遊ぶ|play|そとであそびます。|We play outside
+およぐ|泳ぐ|swim|うみでおよぎます。|I swim in the sea
+うたう|歌う|sing|うたをうたいます。|I sing a song
+ひく|弾く|play an instrument|ピアノをひきます。|I play the piano
+とる|撮る|take a photo|しゃしんをとります。|I take a photo
+#An ordinary week
+はたらく|働く|work|ぎんこうではたらきます。|I work at a bank
+すむ|住む|live|ここにすんでいます。|I live here
+ねる|寝る|sleep|はやくねます。|I go to bed early
+おくる|送る|send|メールをおくります。|I send an email
+あつまる|集まる|gather|えきにあつまります。|We gather at the station
+#Changes
+なる||become|あたたかくなります。|It gets warmer
+ふる|降る|fall as rain|あめがふります。|It rains
+さく|咲く|bloom|はながさきます。|Flowers bloom
+はじまる|始まる|begin|じゅぎょうがはじまります。|Class begins
+かわる|変わる|change|いろがかわります。|The colour changes
+#Existence and motion
+ある||exist (things)|ほんがあります。|There is a book
+いる||exist (living things)|ねこがいます。|There is a cat
+たつ|立つ|stand|ここにたちます。|I stand here
+すわる|座る|sit|いすにすわります。|I sit on the chair
+うごく|動く|move|くるまがうごきます。|The car moves
+#Size and shape
+ながい|長い|long|ながいみち。|long road
+みじかい|短い|short|みじかいえんぴつ。|short pencil
+ふとい|太い|thick|ふといき。|thick tree
+ほそい|細い|thin|ほそいみち。|narrow path
+まるい|丸い|round|まるいつき。|round moon
+#Comparing things
+やすい|安い|inexpensive|やすいみせ。|inexpensive shop
+ふるい|古い|old|ふるいほん。|old book
+ひくい|低い|low|ひくいやま。|low mountain
+おもい|重い|heavy|おもいかばん。|heavy bag
+かるい|軽い|light|かるいくつ。|light shoes
+#Weather and touch
+あつい|暑い|hot weather|きょうはあついです。|It’s hot today
+さむい|寒い|cold weather|さむいあさ。|cold morning
+あたたかい|暖かい|warm|あたたかいはる。|warm spring
+すずしい|涼しい|cool|すずしいかぜ。|cool breeze
+つめたい|冷たい|cold to touch|つめたいみず。|cold water
+#Taste
+あまい|甘い|sweet|あまいケーキ。|sweet cake
+からい|辛い|spicy|からいカレー。|spicy curry
+すっぱい|酸っぱい|sour|すっぱいレモン。|sour lemon
+にがい|苦い|bitter|にがいコーヒー。|bitter coffee
+まずい||bad tasting|これはまずいです。|This tastes bad
+#Time and distance
+はやい|早い|early|はやいじかん。|an early hour
+おそい|遅い|late|かえりがおそいです。|I get home late
+ちかい|近い|near|えきがちかいです。|The station is near
+とおい|遠い|far|がっこうはとおいです。|School is far away
+いそがしい|忙しい|busy|いそがしいひ。|busy day
+#Opinions
+いい||good|いいてんき。|nice weather
+わるい|悪い|bad|てんきがわるいです。|The weather is bad
+おもしろい|面白い|interesting|おもしろいほん。|interesting book
+つまらない||boring|つまらないえいが。|boring film
+かわいい|可愛い|cute|かわいいねこ。|cute cat
+#Difficulty
+むずかしい|難しい|difficult|むずかしいしけん。|difficult exam
+やさしい|易しい|easy|やさしいもんだい。|easy problem
+つよい|強い|strong|つよいかぜ。|strong wind
+よわい|弱い|weak|よわいひかり。|faint light
+いたい|痛い|painful|あたまがいたいです。|My head hurts
+#Places and light
+ひろい|広い|spacious|ひろいへや。|spacious room
+せまい|狭い|narrow|せまいみち。|narrow road
+あかるい|明るい|bright|あかるいへや。|bright room
+くらい|暗い|dark|くらいみち。|dark road
+きたない|汚い|dirty|くつがきたないです。|My shoes are dirty
+#Amounts
+おおい|多い|many|ひとがおおいです。|There are many people
+すくない|少ない|few|くるまがすくないです。|There are few cars
+たくさん||a lot|たくさんあります。|There are lots
+すこし|少し|a little|すこしください。|A little please
+ぜんぶ|全部|all|ぜんぶたべました。|I ate it all
+#Describing a town
+しずか|静か|quiet|しずかなまち。|quiet town
+にぎやか|賑やか|lively|にぎやかなみせ。|lively shop
+きれい||pretty or clean|きれいなはな。|beautiful flower
+べんり|便利|convenient|べんりなアプリ。|convenient app
+ゆうめい|有名|famous|ゆうめいなやま。|famous mountain
+#Describing people
+げんき|元気|well|げんきですか？|How are you?
+しんせつ|親切|kind|しんせつなひと。|kind person
+じょうず|上手|skilled|うたがじょうずです。|She sings well
+へた|下手|unskilled|えがへたです。|I’m bad at drawing
+ひま|暇|free|ひまなひ。|free day
+#Preferences
+だいすき|大好き|love|ねこがだいすきです。|I love cats
+きらい|嫌い|dislike|あめがきらいです。|I dislike rain
+ほしい|欲しい|wanted|ほんがほしいです。|I want a book
+たいせつ|大切|important|たいせつなともだち。|dear friend
+ひつよう|必要|necessary|きっぷがひつようです。|A ticket is needed
+#Colour adjectives
+あかい|赤い|red|あかいりんご。|red apple
+あおい|青い|blue|あおいそら。|blue sky
+しろい|白い|white|しろいくつ。|white shoes
+くろい|黒い|black|くろいねこ。|black cat
+きいろい|黄色い|yellow|きいろいはな。|yellow flower
+#How often
+いつも||always|いつもあるきます。|I always walk
+よく||often|よくよみます。|I read often
+ときどき|時々|sometimes|ときどきいきます。|I go sometimes
+あまり||not often|あまりみません。|I rarely watch
+ぜんぜん|全然|not at all|ぜんぜんわかりません。|I don’t understand at all
+#Order of events
+まず||first|まずみてください。|Please look first
+つぎ|次|next|つぎのえき。|next station
+それから||after that|それからねます。|After that I go to bed
+さいご|最後|last|さいごのひ。|last day
+あとで|後で|later|あとであいます。|See you later
+#Small differences
+もう||already|もうたべました。|I already ate
+まだ||still|まだあめです。|It’s still raining
+すぐ||right away|すぐいきます。|I’ll go right away
+ゆっくり||slowly|ゆっくりはなしてください。|Please speak slowly
+ちょっと||a little|ちょっとまってください。|Please wait a moment
+#Asking questions
+いつ||when|いつきますか？|When will you come?
+どう||how|どうですか？|How is it?
+どうして||why|どうしてですか？|Why is that?
+いくつ||how many|いくつありますか？|How many are there?
+どのくらい||how long|どのくらいかかりますか？|How long does it take?
+#Joining thoughts
+そして||and then|そしてかえります。|Then I go home
+でも||but|でもたかいです。|But it’s expensive
+だから||so|だからいきません。|So I won’t go
+じゃあ||well then|じゃあまたね。|Well then see you
+また||again|またきます。|I’ll come again
+#Emphasis
+とても||very|とてもおいしいです。|It’s very tasty
+もっと||more|もっとください。|More please
+いちばん|一番|most|いちばんすきです。|I like it best
+だいたい||roughly|だいたいごふん。|about five minutes
+ちょうど||exactly|ちょうどくじ。|exactly nine
+#Replies
+はい||yes|はいそうです。|Yes that’s right
+いいえ||no|いいえちがいます。|No that’s incorrect
+もちろん||of course|もちろんです。|Of course
+たぶん|多分|probably|たぶんきます。|He’ll probably come
+ほんとう|本当|truth|ほんとうですか？|Is that true?
+#Social phrases
+おやすみなさい||good night|おやすみなさいおかあさん。|Good night mum
+さようなら||goodbye|せんせいさようなら。|Goodbye teacher
+どういたしまして||you’re welcome|いえ、どういたしまして。|Oh, you’re welcome
+しつれいします|失礼します|excuse me|ではしつれいします。|Excuse me as I leave
+ごめんなさい||I am sorry|おそくなってごめんなさい。|Sorry I’m late
+#Returning home
+ただいま||I’m home|ただいまおかあさん。|I’m home mum
+おかえりなさい||welcome home|おかえりなさいおとうさん。|Welcome home dad
+いってきます|行ってきます|I’m off|じゃあいってきます。|Well I’m off
+いってらっしゃい||see you later|いってらっしゃい、またあとで。|Have a good day, see you later
+ごちそうさまでした||thank you for the meal|きょうもごちそうさまでした。|Thanks for the meal again today
+#Useful requests
+ください||please give me|みずをください。|Water please
+どうぞ||go ahead|どうぞすわってください。|Please have a seat
+もういちど|もう一度|once more|もういちどいってください。|Please say it again
+いっしょに|一緒に|together|いっしょにいきましょう。|Let’s go together
+おねがい|お願い|favour|おねがいがあります。|I have a favour to ask
+#Counting purchases
+いちまい|一枚|one flat item|きっぷをいちまい。|one ticket
+にまい|二枚|two flat items|かみをにまい。|two sheets of paper
+いっぽん|一本|one long item|ペンをいっぽん。|one pen
+よんほん|四本|four long items|えんぴつをよんほん。|four pencils
+さんぼん|三本|three long items|バナナをさんぼん。|three bananas
+#At the counter
+いっぱい|一杯|one cup|おちゃをいっぱい。|one cup of tea
+にはい|二杯|two cups|コーヒーをにはい。|two cups of coffee
+さんばい|三杯|three cups|みずをさんばい。|three glasses of water
+ひとつずつ|一つずつ|one each|ひとつずつください。|One of each please
+なんこ|何個|how many items|りんごはなんこですか？|How many apples?

@@ -1,0 +1,76 @@
+#Meet a classmate|Introductions
+はじめまして。ゆきです。|Nice to meet you. I’m Yuki.|Introduce yourself as Ren.|はじめまして。レンです。|またあした。|いくらですか。|はじめまして opens a first meeting. またあした means see you tomorrow.
+おくにはどちらですか。|Where are you from?|Say you’re from India.|インドからきました。|インドへいきます。|にほんごです。|から marks origin. へ would tell Yuki where you’re going.
+#Exchange names|Introductions
+おなまえはなんですか。|What’s your name?|Say you’re Mina.|ミナです。|けさです。|にさいです。|Use your name followed by です. にさい refers to age.
+ミナさん、よろしくおねがいします。|Mina, pleased to meet you.|Return the greeting.|こちらこそ、よろしくおねがいします。|おやすみなさい。|いただきます。|こちらこそ returns the sentiment. いただきます is said before eating.
+#A study partner|Introductions
+がくせいですか。|Are you a student?|Say you’re a university student.|はい、だいがくせいです。|いいえ、かいしゃいんです。|はい、せんせいです。|大学生 is a university student. 先生 is a teacher.
+なにをべんきょうしていますか。|What are you studying?|Say Japanese.|にほんごです。|にほんじんです。|にほんです。|語 refers to a language, 人 to a person and 日本 to the country.
+#Ask for a repeat|Introductions
+あした、しちじにきてください。|Please come at seven tomorrow.|Ask to hear that again.|もういちどおねがいします。|もういいです。|もうきました。|もう一度 means once more. もういいです can mean you’ve heard enough.
+しちじです。|Seven o’clock.|Confirm the time.|しちじですね。|いちじですね。|しちにんですね。|しちじ is seven o’clock. にん counts people.
+#Weekend plans|Introductions
+どようびはひまですか。|Are you free on Saturday?|Say Saturday works.|はい、どようびはだいじょうぶです。|どようびはちょっと。|にちようびだけです。|ちょっと trails off as a soft refusal. だけ limits the days.
+いっしょにえいがをみませんか。|Would you like to see a movie together?|Accept the invitation.|いいですね。みましょう。|すみません、いけません。|もうみました。|ましょう accepts and suggests doing the activity together.
+#A table for two|Restaurant
+なんめいさまですか。|How many people are in your party?|Ask for a table for two.|ふたりです。|ふたつです。|ふつかです。|ふたり counts people. ふたつ counts things and ふつか is a date or duration.
+こちらのおせきでいいですか。|Is this seat okay?|Accept politely.|はい、ありがとうございます。|いいえ、けっこうです。|そとがいいです。|はい accepts. いいえ、けっこうです declines the offer.
+#Check the stock|Restaurant
+なにかたべられないものはありますか。|Is there anything you can’t eat?|Explain that you don’t eat meat or fish.|にくもさかなもたべません。|にくもさかなもたべます。|にくだけたべます。|Two も markers with a negative mean neither. だけ would mean only.
+みそしるはどうですか。|How about miso soup?|Check specifically for fish stock.|さかなのだしがはいっていますか。|さかながすきですか。|だしをください。|魚のだし means fish stock. 入っていますか asks whether it is in the dish.
+はい、さかなのだしをつかっています。|Yes, we use fish stock.|Decline the soup and request plain rice.|では、ごはんだけください。|みそしるもください。|さかなをください。|だけ restricts the order to rice. も would add the soup.
+#Order curry|Restaurant
+ごちゅうもんはおきまりですか。|Have you decided on your order?|Order vegetable curry.|やさいカレーをください。|やさいはきらいです。|メニューをください。|Name the dish followed by をください. Asking for a menu delays the order.
+からいのはだいじょうぶですか。|Is spicy food okay?|Ask for a mild version.|あまりからくしないでください。|もっとからくしてください。|からいのがすきです。|あまり with a negative means not very. もっと asks for more.
+#A cold drink|Restaurant
+おのみものはなににしますか。|What would you like to drink?|Choose iced coffee.|アイスコーヒーをおねがいします。|あついおちゃをください。|みずだけください。|アイス indicates a cold drink. お願いします softens an order.
+さとうはいりますか。|Do you need sugar?|Decline sugar.|いいえ、いりません。|はい、ふたつください。|もっとください。|いりません means I don’t need it. はい would accept.
+#Settle the bill|Restaurant
+ごちゅうもんはありますか。|Would you like to order anything?|Ask for the bill.|おかいけいをおねがいします。|おかわりをください。|メニューをおねがいします。|お会計 means the bill. おかわり asks for another serving.
+おしはらいはどうしますか。|How would you like to pay?|Pay in cash.|げんきんでおねがいします。|カードでおねがいします。|ふたりです。|現金 is cash. で marks the payment method.
+#A ticket to Kyoto|Station
+どちらまでですか。|Where are you going?|Say Kyoto.|きょうとまでおねがいします。|きょうとからきました。|きょうとにすんでいます。|まで marks the endpoint. から marks the starting point.
+かたみちですか、おうふくですか。|One way or round trip?|Ask for a return ticket.|おうふくでおねがいします。|かたみちでおねがいします。|きっぷはいりません。|往復 includes the journey back. 片道 is one way.
+#Find a platform|Station
+どこへいきますか。|Where are you headed?|Ask about the train to Tokyo.|とうきょういきはなんばんせんですか。|とうきょうはいくらですか。|とうきょうはあめですか。|行き describes the destination and 何番線 asks for the platform number.
+さんばんせんです。|Platform three.|Confirm platform three.|さんばんせんですね。|さんじですね。|さんにんですね。|番線 identifies a platform. 時 is for time and 人 counts people.
+#Choose a train|Station
+きゅうこうとふつうがあります。|There’s an express and a local.|Ask which is faster.|どちらがはやいですか。|どちらがやすいですか。|どちらがあかいですか。|はやい means fast here. やすい asks about price.
+きゅうこうのほうがはやいです。|The express is faster.|Choose the faster one.|きゅうこうにのります。|ふつうにのります。|あるきます。|のほう identifies the faster choice. Use に with 乗ります.
+#A station exit|Station
+どこであいますか。|Where shall we meet?|Suggest the north exit.|きたぐちであいましょう。|みなみぐちにいます。|ひがしぐちです。|北口 is the north exit. で marks the meeting place.
+なんじがいいですか。|What time works?|Suggest 4:30.|よじはんはどうですか。|よじはどうですか。|ごじはんはどうですか。|よじ means four. 半 adds thirty minutes.
+#Catching a bus|Station
+このバスはえきにいきません。|This bus doesn’t go to the station.|Ask which one does.|どのバスがえきにいきますか。|えきでおります。|えきからきました。|どの plus a noun asks which one. The first bus does not go there.
+つぎのバスです。|The next bus.|Say you’ll wait.|では、つぎのバスをまちます。|これにのります。|もうつきました。|次 means next and 待ちます means wait.
+#Choose a shirt|Shopping
+どんないろがいいですか。|Which colour would you like?|Ask for a white shirt.|しろいシャツをください。|くろいシャツをください。|あおいシャツをください。|白い means white. 黒い is black and 青い is blue.
+サイズはどうですか。|How is the size?|Ask for a bigger one.|もっとおおきいのはありますか。|もっとちいさいのはありますか。|ちょうどいいです。|もっと means more and の stands for the shirt.
+#Buy apples|Shopping
+いらっしゃいませ。|Welcome.|Ask the price of an apple.|りんごはひとついくらですか。|りんごはどこですか。|りんごがすきですか。|いくら asks the price. ひとつ sets the quantity.
+ひとつひゃくえんです。|One costs 100 yen.|Buy three.|みっつください。|さんにんください。|ふたつください。|みっつ counts three objects. さんにん counts people.
+#Try on shoes|Shopping
+こちらがあたらしいくつです。|These are the new shoes.|Ask to try them on.|はいてみてもいいですか。|たべてもいいですか。|みせをでます。|履く is for footwear. てみてもいいですか asks permission to try.
+どうですか。|How are they?|Say they’re a little small.|すこしちいさいです。|とてもおおきいです。|ちょうどいいです。|少し softens the criticism. ちょうどいい means just right.
+#No bag needed|Shopping
+ふくろはいりますか。|Would you like a bag?|Decline the bag.|いいえ、だいじょうぶです。|はい、ください。|ふたつおねがいします。|いいえ makes the refusal clear when paired with 大丈夫です.
+レシートはどうしますか。|What about the receipt?|Request the receipt.|レシートをください。|いりません。|ふくろだけください。|をください asks for the named item. いりません declines it.
+#At the bookshop|Shopping
+なにをおさがしですか。|What are you looking for?|Ask for a Japanese dictionary.|にほんごのじしょをさがしています。|えいごのほんをよみます。|ざっしをください。|辞書 is a dictionary. 探しています describes searching now.
+あのたなにあります。|It’s on that shelf.|Thank the assistant.|ありがとうございます。|いただきます。|おやすみなさい。|ありがとうございます thanks someone politely for help.
+#First day at work|Work
+きょうからですか。|Is today your first day?|Confirm you’re starting today.|はい、きょうからです。|きのうまでです。|いいえ、らいねんです。|から is the starting point. まで is the end.
+こちらがつくえです。|This is your desk.|Thank your colleague.|ありがとうございます。|ごちそうさまでした。|おかえりなさい。|Use a general thank-you for assistance. ごちそうさまでした is for a meal.
+#A meeting change|Work
+かいぎはごごにじからです。|The meeting starts at 2 pm.|Confirm the time.|ごごにじですね。|ごぜんにじですね。|ごごよじですね。|午後 is pm. 午前 is am.
+かいぎしつはにかいです。|The meeting room is on the second floor.|Confirm the location.|にかいのかいぎしつですね。|いっかいですね。|にじかんですね。|二階 is the second floor. 二時間 is a two-hour duration.
+#Ask for help|Work
+どうしましたか。|What’s wrong?|Ask for help with the computer.|パソコンをみていただけますか。|パソコンをかいました。|パソコンがすきです。|見ていただけますか politely asks the colleague to take a look.
+いま、いそがしいです。|I’m busy now.|Say later is fine.|あとでだいじょうぶです。|いまおねがいします。|すぐきてください。|あとで means later. 今 and すぐ would press for immediate help.
+#Make copies|Work
+コピーをおねがいします。|Please make copies.|Ask how many sheets.|なんまいですか。|なんじですか。|なんにんですか。|枚 counts flat items. 何枚 asks for the quantity.
+ごまいです。|Five sheets.|Confirm five.|はい、ごまいですね。|はい、ごにんですね。|はい、ごじですね。|ごまい is five sheets. ごじ is five o’clock.
+#Leaving the office|Work
+もうしごとはおわりましたか。|Have you finished work?|Say you have finished.|はい、おわりました。|まだです。|いまからはじめます。|ました marks completion, while まだ means not yet.
+では、またあした。|See you tomorrow.|Politely leave before colleagues.|おさきにしつれいします。|はじめまして。|いただきます。|お先に失礼します acknowledges leaving ahead of others at work.
