@@ -8,7 +8,7 @@
     "typecheck": "tsc --noEmit",
     "lint": "eslint src tests",
     "test": "vitest run",
-    "build": "npm run typecheck && npm test && vite build",
+    "build": "npm run typecheck && npm test && vite build && node scripts/generate-seo.mjs --prerender",
     "preview": "vite preview",
     "check": "npm run lint && npm run build && node scripts/verify-pwa.mjs",
     "e2e": "playwright test",

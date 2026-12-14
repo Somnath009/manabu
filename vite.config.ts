@@ -51,7 +51,10 @@ export default defineConfig(({ mode }) => ({
             'apple-touch-icon.png',
           ],
           navigateFallback: 'index.html',
-          navigateFallbackDenylist: [/^\/(?:books|pictures|assets)\//],
+          navigateFallbackDenylist: [
+            /^\/(?:books|pictures|assets)\//,
+            /^\/(?:robots\.txt|sitemap\.xml)$/,
+          ],
           cleanupOutdatedCaches: true,
           clientsClaim: true,
           runtimeCaching: [

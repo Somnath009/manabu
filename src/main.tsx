@@ -10,6 +10,7 @@ import {
 } from 'react-router-dom'
 import { useEffect, lazy, Suspense } from 'react'
 import { useApp } from './engine/store'
+import { applySeo } from './engine/seo'
 import { AudioStatus, stop } from './components/Audio'
 import './styles.css'
 import './journey.css'
@@ -39,7 +40,7 @@ function App() {
   }, [pageKey])
   useEffect(() => {
     stop()
-    document.title = 'Manabu · ' + (pathname.split('/')[1] || 'Learn Japanese')
+    applySeo(pathname, search)
   }, [pathname, search])
   return (
     <div
