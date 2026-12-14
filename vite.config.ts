@@ -41,6 +41,8 @@ export default defineConfig(({ mode }) => ({
           ],
         },
         workbox: {
+          // Social crawlers fetch the cover directly. Offline lessons never use it.
+          globIgnores: ['**/manabu-share.jpg'],
           globPatterns: [
             '**/*.{html,js,css,webp,svg,json,mp3,jpg}',
             'apple-touch-icon.png',
