@@ -1,5 +1,7 @@
-import { NavLink, Link } from 'react-router-dom'
+import { useInstall, showInstall } from '../engine/install'
+import { NavLink, Link, useLocation } from 'react-router-dom'
 import {
+  Download,
   Map,
   Grid3x3,
   BookOpen,
@@ -25,6 +27,8 @@ const pages = [
   ['Videos', '/videos', CirclePlay],
 ] as const
 export function Navigation() {
+  const install = useInstall(showInstall)
+  const { pathname } = useLocation()
   const [open, set] = useState(false)
   const trigger = useRef<HTMLButtonElement>(null)
   const drawer = useRef<HTMLElement>(null)
@@ -106,6 +110,12 @@ export function Navigation() {
               <Bookmark />
               Word library
             </Link>
+            {install && pathname !== '/install' && (
+              <Link to="/install">
+                <Download />
+                Install Manabu
+              </Link>
+            )}
             <Link to="/settings">
               <Settings2 />
               App & settings

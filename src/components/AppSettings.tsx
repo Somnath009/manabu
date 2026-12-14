@@ -1,12 +1,14 @@
 import { useEffect, useState } from 'react'
 import { Download, CircleCheck, Smartphone, CloudOff } from 'lucide-react'
 import { books } from '../content/pictures'
-import { useInstall } from '../engine/install'
+import { Link } from 'react-router-dom'
+import { showInstall, useInstall } from '../engine/install'
 import { bookCache, booksSaved, saveBooks } from '../engine/offline'
 
 const paths = Object.values(books).map((b) => b.path)
 export function AppSettings() {
-  const { offer, installed } = useInstall()
+  const { installed } = useInstall()
+  const show = useInstall(showInstall)
   const [ready, setReady] = useState(false)
   const [saved, setSaved] = useState(false)
   const [busy, setBusy] = useState(false)
@@ -37,15 +39,6 @@ export function AppSettings() {
       active = false
     }
   }, [file])
-  async function install() {
-    if (!offer) return
-    useInstall.setState({ offer: undefined })
-    try {
-      await offer.prompt()
-    } catch {
-      notify('Use your browser menu to add Manabu to your home screen.')
-    }
-  }
   async function updateBooks() {
     setBusy(true)
     notify('')
@@ -74,28 +67,23 @@ export function AppSettings() {
       <div className="between">
         <h2>
           <Smartphone />{' '}
-          {installed ? 'Manabu on this device' : 'Take Manabu with you'}
+          {installed
+            ? 'Manabu is installed'
+            : show
+              ? 'Take Manabu with you'
+              : 'Offline access'}
         </h2>
-        {!installed && offer && (
-          <button className="primary" onClick={install}>
-            <Download /> Install Manabu
-          </button>
+        {show && (
+          <Link className="button primary" to="/install">
+            <Download />
+            Install Manabu
+          </Link>
         )}
       </div>
       {file ? (
-        <p>
-          This preview includes the lessons, pictures and books. To install
-          Manabu, open the hosted site on your phone.
-        </p>
+        <p>This preview includes the lessons, pictures and books.</p>
       ) : (
         <>
-          {!installed && !offer && (
-            <p>
-              On iPhone, open Manabu in Safari and tap Share → Add to Home
-              Screen. Turn on Open as Web App and tap Add. On Android, look for
-              Install app in your browser menu.
-            </p>
-          )}
           <div className="offline-row">
             {ready ? <CircleCheck /> : <CloudOff />}
             <div>

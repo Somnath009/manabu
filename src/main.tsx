@@ -20,6 +20,7 @@ import './writing.css'
 import './layout.css'
 import './hiragana.css'
 import Home from './pages/Home'
+const Install = lazy(() => import('./pages/Install'))
 const Workspace = lazy(() => import('./pages/Workspace'))
 const Lesson = lazy(() => import('./pages/Lesson'))
 const Router = location.protocol === 'file:' ? HashRouter : BrowserRouter
@@ -49,6 +50,7 @@ function App() {
       <Suspense fallback={<p className="loading">Loading Manabu…</p>}>
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/install" element={<Install />} />
 
           <Route
             path="/learn/:course/:lesson"

@@ -16,6 +16,9 @@ export default defineConfig(({ mode }) => ({
           id: '/',
           start_url: '/',
           scope: '/',
+          related_applications: [
+            { platform: 'webapp', url: '/manifest.webmanifest', id: '/' },
+          ],
           display: 'standalone',
           lang: 'en',
           description:

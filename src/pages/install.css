@@ -1,0 +1,104 @@
+.app main.content .install-guide {
+  margin: clamp(0px, 4vh, 56px) auto 0;
+  width: min(100%, 530px);
+  padding: clamp(18px, 4vw, 32px);
+  border-radius: 24px;
+  border: 1px solid var(--line);
+  background:
+    linear-gradient(
+      140deg,
+      color-mix(in srgb, var(--tint) 60%, transparent),
+      transparent 42%
+    ),
+    var(--paper);
+  display: grid;
+  gap: 18px;
+  grid-template-columns: minmax(0, 1fr);
+  box-shadow: 0 12px 40px #0000000c;
+}
+.install-brand {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.install-brand img {
+  border-radius: 23%;
+  width: clamp(48px, 14vw, 64px);
+  box-shadow: 0 3px 10px #0002;
+}
+.app .install-guide h1 {
+  font: 600 clamp(23px, 6vw, 32px)/1.1 var(--serif);
+  margin: 4px 0 0;
+}
+.install-brand small {
+  color: var(--green);
+  font-weight: 600;
+}
+.install-guide p {
+  margin: 0;
+  font-size: 15px;
+}
+.install-guide svg {
+  width: 18px;
+  height: 18px;
+  display: inline-block;
+  vertical-align: middle;
+}
+.install-guide details {
+  border-block: 1px solid var(--line);
+}
+.install-guide summary {
+  cursor: pointer;
+  padding: 14px 0;
+  font-weight: 600;
+  color: var(--green);
+}
+.install-guide ol {
+  margin: 0 0 18px;
+  display: grid;
+  gap: 16px;
+  counter-reset: step;
+  padding: 0;
+}
+.install-guide li {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 15px;
+}
+.install-guide li:before {
+  counter-increment: step;
+  content: counter(step);
+  background: var(--tint);
+  color: var(--green);
+  flex: none;
+  width: 28px;
+  line-height: 28px;
+  text-align: center;
+  font-weight: 700;
+  border-radius: 50%;
+}
+.install-guide code {
+  overflow-wrap: anywhere;
+  user-select: all;
+  -webkit-user-select: all;
+  display: block;
+  padding: 12px;
+  background: var(--bg);
+  border-radius: 12px;
+  font-size: 14px;
+}
+.install-guide .open-externally {
+  display: grid;
+  gap: 10px;
+}
+.install-guide .textlink {
+  justify-self: center;
+  min-height: 42px;
+}
+@media (max-width: 600px) {
+  .app main.content .install-guide {
+    margin-top: 0;
+    gap: 14px;
+  }
+}

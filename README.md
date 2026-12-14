@@ -52,7 +52,7 @@ A day in Japan has eight situations per level. Read the dialogue or use Listen f
 ## Install and use offline
 
 1. Deploy the project at the root of an HTTPS site. Use the supplied Vercel config to serve deep links through the app shell. Include the static files at their original URLs.
-2. On iPhone open the site in Safari, choose Share → Add to Home Screen and enable Open as Web App. On supported browsers use Install Manabu in App & settings or the browser’s install menu. The local HTML preview uses file URLs and is separate from the installable production app.
+2. On iPhone open the site in Safari, choose Share → Add to Home Screen and enable Open as Web App. Share https://manabu.somnath.info/install directly. On Android and iOS, the menu and App & settings link to the install guide. Only a user tap in a supported Android browser opens the native prompt. Desktop visitors can use their browser menu. The local HTML preview uses file URLs and is separate from the installable production app.
 3. Launch the installed app online and visit App & settings. Wait for the offline status to confirm the worker is active. Use Save both PDFs offline to cache the two guides on this device. Opening a full PDF can also cache that book. The browser may reclaim cached files if storage runs low.
 4. Before publishing, confirm the final HTTPS URL loads /write and /pictures directly, then verify those routes again in airplane mode. Check the writing pad, navigation and keyboard on target phones in portrait and landscape.
 

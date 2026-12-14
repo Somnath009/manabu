@@ -124,6 +124,7 @@ for (const url of [
   '/talk/6',
   '/exam',
   '/settings',
+  '/install',
   ...manifest.shortcuts.map((s) => s.url),
 ]) {
   assert.deepEqual(await open(url, true), read('index.html'))
