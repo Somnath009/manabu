@@ -103,7 +103,7 @@ it('applies a changed rate on loading, during playback, and on the following rep
   clip.onended?.()
   await vi.advanceTimersByTimeAsync(700)
   pref({ speed: 1 })
-  await vi.advanceTimersByTimeAsync(600)
+  await vi.advanceTimersByTimeAsync(880)
   expect(tracks[1].playbackRate).toBe(1)
   tracks[1].onended?.()
   await vi.advanceTimersByTimeAsync(1300)
@@ -294,4 +294,89 @@ it('prefers Kyoko over legacy character voices on Apple devices', () => {
   expect(
     japaneseVoice([...list, { name: 'Kyoko (Premium)', lang: 'ja-JP' }])?.name,
   ).toBe('Kyoko (Premium)')
+})
+
+import { loadProfile } from '../src/engine/store'
+import { paceWait } from '../src/components/Audio'
+import { strokeProgress } from '../src/components/Studio'
+
+it('keeps the explicit theme and playback choices without storing study activity', () => {
+  let value = 'broken'
+  vi.stubGlobal('localStorage', {
+    getItem: () => value,
+    setItem: (_: string, v: string) => {
+      value = v
+    },
+  })
+  vi.stubGlobal('matchMedia', () => ({ matches: true }))
+  expect(loadProfile().prefs.dark).toBe(true)
+  pref({ dark: false })
+  pref({ speed: 0.5, voice: 'Kyoko', audio: false, romaji: false })
+  expect(JSON.parse(value)).toEqual({ dark: false, speed: 0.5, voice: 'Kyoko' })
+  expect(loadProfile().prefs).toMatchObject({
+    dark: false,
+    speed: 0.5,
+    voice: 'Kyoko',
+    audio: true,
+    romaji: true,
+  })
+  pref({ dark: true })
+  vi.stubGlobal('matchMedia', () => ({ matches: false }))
+  expect(loadProfile().prefs.dark).toBe(true)
+})
+it('remains usable if browser storage is blocked', () => {
+  const blocked = () => {
+    throw Error('unavailable')
+  }
+  vi.stubGlobal('localStorage', { getItem: blocked, setItem: blocked })
+  pref({ dark: true })
+  expect(useApp.getState().p.prefs.dark).toBe(true)
+  expect(loadProfile()).toEqual(fresh())
+})
+it('scales chart pauses and adjusts a gap already in progress', async () => {
+  vi.useFakeTimers()
+  pref({ speed: 0.5 })
+  const next = vi.fn()
+  const done = paceWait(650).then(next)
+  await vi.advanceTimersByTimeAsync(700)
+  expect(next).not.toHaveBeenCalled()
+  pref({ speed: 1.5 })
+  await vi.advanceTimersByTimeAsync(199)
+  expect(next).not.toHaveBeenCalled()
+  await vi.advanceTimersByTimeAsync(1)
+  await done
+  expect(next).toHaveBeenCalledOnce()
+})
+it('animates a stroke in two seconds at half speed, and preserves progress on change', () => {
+  expect(strokeProgress(2000, 0.5)).toBe(1)
+  expect(strokeProgress(1000, 1.5)).toBe(1.5)
+  expect(strokeProgress(500, 0.5) + strokeProgress(500, 1.5)).toBe(1)
+})
+it('reuses the iPhone media element even before speech voices are ready', async () => {
+  const tracks: string[] = []
+  const created = vi.fn()
+  vi.stubGlobal('navigator', { userAgent: 'iPhone' })
+  vi.stubGlobal('window', {
+    speechSynthesis: { cancel: vi.fn(), getVoices: () => [] },
+  })
+  vi.stubGlobal(
+    'Audio',
+    class {
+      constructor() {
+        created()
+      }
+      src = ''
+      onended?: () => void
+      pause() {}
+      play() {
+        tracks.push(this.src)
+        this.onended?.()
+        return Promise.resolve()
+      }
+    },
+  )
+  expect(await pronounce('あ')).toBe(true)
+  expect(await pronounce('い')).toBe(true)
+  expect(created).toHaveBeenCalledOnce()
+  expect(tracks[0]).not.toBe(tracks[1])
 })

@@ -221,7 +221,8 @@ export function Settings() {
         ))}
       </section>
       <p>
-        Preferences apply until you reload this page. Manabu keeps no study
+        Theme, playback speed and voice are saved on this device when storage is
+        available. Other settings reset on reload. Manabu keeps no study
         history.
       </p>
     </>

@@ -35,7 +35,7 @@ it.each([
   ['/videos', 'Video lessons'],
   ['/library', 'あ'],
   ['/pictures?deck=kanji&card=kanji-2-0', 'kanji-2-0.jpg'],
-  ['/settings', 'Preferences apply'],
+  ['/settings', 'Theme, playback speed and voice'],
   ['/about', 'KanjiVG'],
 ])('renders %s', (page, label) => {
   expect(render(page)).toContain(label)

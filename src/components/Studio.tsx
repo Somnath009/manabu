@@ -25,6 +25,9 @@ import { compare, guides, type Point } from '../engine/ink'
 import { type Item } from '../content/course'
 import { useApp } from '../engine/store'
 
+export const strokeProgress = (elapsedMs: number, speed: number) =>
+  (Math.max(0, elapsedMs) * speed) / 1000
+
 type StudioProps = {
   item: Item
   picker?: (shown: boolean) => ReactNode
@@ -72,6 +75,7 @@ function Pad({
   const limit = solo === undefined ? count : solo + 1
   const [playing, setPlaying] = useState(false),
     [time, setTime] = useState(0)
+  const lastSpeed = useRef(speed)
   const shown = mode !== 'Memory' || hint
   const untouched = useRef(true)
   const [attempt, retry] = useState(0)
@@ -98,11 +102,39 @@ function Pad({
     }
   }, [item.front, count, p.prefs.reduced, attempt])
   useEffect(() => {
+    if (lastSpeed.current === speed) return
+    lastSpeed.current = speed
+    // Preview a new rate after a completed demo, never over the learner’s ink.
+    if (
+      !shown ||
+      playing ||
+      time < limit ||
+      !paths.length ||
+      lines.length ||
+      active.current.length ||
+      p.prefs.reduced ||
+      matchMedia('(prefers-reduced-motion: reduce)').matches
+    )
+      return
+    setTime(solo ?? 0)
+    setPlaying(true)
+  }, [
+    speed,
+    shown,
+    playing,
+    time,
+    limit,
+    paths.length,
+    lines.length,
+    solo,
+    p.prefs.reduced,
+  ])
+  useEffect(() => {
     if (!playing || !shown) return
     let last = performance.now(),
       id: number
     const tick = (now: number) => {
-      const delta = (Math.max(0, now - last) * speed) / 1000
+      const delta = strokeProgress(now - last, speed)
       last = now
       setTime((t) => Math.min(limit, t + delta))
       id = requestAnimationFrame(tick)
@@ -148,19 +180,23 @@ function Pad({
     ]
   }
   const reference = useRef<Point[][]>([])
+  const [lengths, setLengths] = useState<number[]>([])
   const [starts, setStarts] = useState<Point[]>([])
   useEffect(() => {
     if (!paths.length) return
+    const measured: number[] = []
     reference.current = Array.from(
       svg.current!.querySelectorAll<SVGPathElement>('.ref'),
       (el) => {
         const length = el.getTotalLength()
+        measured.push(length)
         return Array.from({ length: 60 }, (_, i) => {
           const { x, y } = el.getPointAtLength((length * i) / 59)
           return [x, y] as Point
         })
       },
     )
+    setLengths(measured)
     setStarts(reference.current.map((line) => line[0]))
   }, [paths])
   function check() {
@@ -331,7 +367,14 @@ function Pad({
           </div>
           <div className="pen-card pen-playback">
             <div className="pen-demo">
-              <strong>{shown ? 'Stroke order' : 'Memory mode'}</strong>
+              <strong>
+                {shown ? 'Stroke order' : 'Memory mode'}
+                {shown && paths.length > 0 && (
+                  <small className="stroke-duration">
+                    {(1 / speed).toFixed(2)} s / stroke
+                  </small>
+                )}
+              </strong>
               {demo}
             </div>
             {shown && paths.length > 0 && (
@@ -465,9 +508,10 @@ function Pad({
                   strokeLinecap="round"
                   fill="none"
                   strokeWidth="3.5"
-                  pathLength="1"
-                  strokeDasharray="1"
-                  strokeDashoffset={1 - Math.min(1, Math.max(0, time - i))}
+                  strokeDasharray={lengths[i]}
+                  strokeDashoffset={
+                    (lengths[i] ?? 0) * (1 - Math.min(1, Math.max(0, time - i)))
+                  }
                   opacity={
                     time > i &&
                     time < limit &&

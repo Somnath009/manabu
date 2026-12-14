@@ -3,7 +3,7 @@ import { Volume2, Repeat2, Square, Gauge, ChevronDown } from 'lucide-react'
 import { useState, useEffect, useRef } from 'react'
 import { pref, useApp } from '../engine/store'
 import type { Profile } from '../engine/memory'
-import { clipFor } from '../content/sounds'
+import { clipFor, toHira } from '../content/sounds'
 let onSpeedChange: (() => void) | undefined
 export function speedOf(prefs: Profile['prefs']) {
   return prefs.slow ? 0.72 : (prefs.speed ?? 0.82)
@@ -12,6 +12,7 @@ function applySpeed(a: HTMLAudioElement, speed: number) {
   a.defaultPlaybackRate = speed
   a.playbackRate = speed
   a.preservesPitch = true
+  if ('webkitPreservesPitch' in a) a.webkitPreservesPitch = true
 }
 // Some media engines reset the rate when the source changes. Also handle a
 // preference change while a clip is loading or an utterance is in progress.
@@ -55,10 +56,14 @@ export function japaneseVoice<T extends { lang: string; name?: string }>(
   const local = voices.filter((v) => jp.test(v.lang))
   const female =
     /kyoko|o-?ren|nanami|ayumi|haruka|mizuki|female|女性|さくら|きょうこ/i
+  const premium = /premium|プレミアム/i
   const enhanced = /premium|enhanced|natural|neural|online|高品質|拡張/i
   return (
     local.find((v) => preferred && v.name === preferred) ??
     local.find(google) ??
+    local.find(
+      (v) => female.test(v.name ?? '') && premium.test(v.name ?? ''),
+    ) ??
     local.find(
       (v) => female.test(v.name ?? '') && enhanced.test(v.name ?? ''),
     ) ??
@@ -88,6 +93,47 @@ const wait = (ms: number) =>
     }
     interrupt = finish
   })
+// Track remaining practice time so changing pace also affects an active gap.
+export function paceWait(ms: number, fixedSpeed?: number) {
+  if (fixedSpeed !== undefined) return wait(ms / fixedSpeed)
+  return new Promise<void>((resolve) => {
+    let remaining = ms,
+      last = Date.now(),
+      speed = speedOf(useApp.getState().p.prefs)
+    let timer: ReturnType<typeof setTimeout>
+    function finish() {
+      clearTimeout(timer)
+      if (interrupt === finish) interrupt = undefined
+      if (onSpeedChange === schedule) onSpeedChange = undefined
+      resolve()
+    }
+    function schedule() {
+      clearTimeout(timer)
+      const now = Date.now()
+      remaining -= Math.max(0, now - last) * speed
+      last = now
+      speed = speedOf(useApp.getState().p.prefs)
+      timer = setTimeout(finish, Math.max(0, remaining) / speed)
+    }
+    interrupt = finish
+    onSpeedChange = schedule
+    schedule()
+  })
+}
+function appleMobile() {
+  const nav = globalThis.navigator
+  return (
+    !!nav &&
+    (/iPhone|iPod|iPad/.test(nav.userAgent) ||
+      (nav.platform === 'MacIntel' && nav.maxTouchPoints > 1))
+  )
+}
+let applePlayer: HTMLAudioElement | undefined
+function player() {
+  if (!appleMobile()) return new Audio()
+  // Keep one gesture-activated media element for a whole iOS chart sequence.
+  return (applePlayer ??= new Audio())
+}
 export async function pronounce(
   text: string,
   opts: {
@@ -114,7 +160,15 @@ export async function pronounce(
   }
   const synth = window.speechSynthesis
   let voices = synth?.getVoices?.() ?? []
-  if (synth?.getVoices && !voices.length) {
+  if (
+    synth?.getVoices &&
+    !voices.length &&
+    !(
+      appleMobile() &&
+      clipFor(text) &&
+      (!prefs.voice || prefs.voice === 'recorded')
+    )
+  ) {
     await wait(350)
     if (n !== token) return
     voices = synth.getVoices()
@@ -133,14 +187,29 @@ export async function pronounce(
       (bad.get(url) ?? 0) < Date.now()
     ) {
       played = await new Promise<boolean>((resolve) => {
-        const a = new Audio()
-        const setRate = () => applySpeed(a, rate())
+        const a = player()
+        let settled = false
+        const setRate = () => {
+          if (settled) return
+          try {
+            applySpeed(a, rate())
+          } catch {
+            finish(false)
+          }
+        }
         if (opts.fixedSpeed === undefined) onSpeedChange = setRate
         const timeout = setTimeout(() => finish(false), 3500)
         function finish(ok: boolean) {
+          if (settled) return
+          settled = true
           clearTimeout(timeout)
           a.pause()
-          a.onended = a.onerror = a.onplaying = a.onloadedmetadata = null
+          a.onended =
+            a.onerror =
+            a.onplaying =
+            a.onloadedmetadata =
+            a.oncanplay =
+              null
           if (n === token) {
             interrupt = undefined
             onSpeedChange = undefined
@@ -148,7 +217,7 @@ export async function pronounce(
           resolve(ok)
         }
         interrupt = () => finish(false)
-        a.onloadedmetadata = setRate
+        a.onloadedmetadata = a.oncanplay = setRate
         a.onplaying = () => {
           setRate()
           clearTimeout(timeout)
@@ -158,13 +227,14 @@ export async function pronounce(
         a.onerror = () => finish(false)
         a.src = url
         setRate()
-        a.play()?.catch(() => finish(false))
+        if (!settled) a.play()?.catch(() => finish(false))
       })
       if (n !== token) return
       if (!played) bad.set(url, Date.now() + 30000)
     }
     if (!played) {
       if (n !== token) return
+      if (!voices.length && synth?.getVoices) voices = synth.getVoices()
       const voice = chosen ?? japaneseVoice(voices)
       if (!voice || typeof SpeechSynthesisUtterance === 'undefined') {
         notify(
@@ -180,7 +250,8 @@ export async function pronounce(
               current.onend = current.onerror = null
               synth.cancel()
             }
-            const msg = new SpeechSynthesisUtterance(text)
+            const kana = appleMobile() && clipFor(text)
+            const msg = new SpeechSynthesisUtterance(kana ? toHira(text) : text)
             current = msg
             msg.voice = speaker
             msg.lang = 'ja-JP'
@@ -208,7 +279,7 @@ export async function pronounce(
         return
       }
     }
-    if (opts.repeat && r < 2) await wait(1300)
+    if (opts.repeat && r < 2) await paceWait(1300, opts.fixedSpeed)
   }
   if (n === token) {
     notify('')
@@ -265,7 +336,16 @@ export function VoiceSettings() {
       <p>
         Try the same sentence with different voices. For smoother speech, choose
         a Natural, Enhanced or Premium voice if available.
+        {appleMobile() &&
+          ' On iPhone, compare the recorded kana with Kyoko. Your selection is remembered on this device.'}
       </p>
+      {appleMobile() && defaultVoice && (
+        <div className="row">
+          {['あ', 'し', 'つ', 'きょ'].map((kana) => (
+            <AudioButton key={kana} text={kana} glyph={kana} label="" />
+          ))}
+        </div>
+      )}
       <AudioButton
         text={
           defaultVoice ? 'おはようございます。今日は、いい天気ですね。' : 'あ'

@@ -1067,3 +1067,80 @@ html {
     font-size: 14px;
   }
 }
+
+/* Keep playback controls in a single row above the installed app tabs. */
+@media screen and (max-width: 760px) {
+  .app .chart-room .chart-box .play-strip {
+    width: min(370px, calc(100% - 2 * var(--edge)));
+    bottom: calc(var(--tabs) + var(--safe-bottom) + 9px);
+    display: grid;
+    grid-template-columns: auto 1fr auto auto;
+    gap: clamp(6px, 2vw, 10px);
+    padding: 7px 8px 7px 12px;
+    background: var(--paper);
+    border: 1px solid color-mix(in srgb, var(--green) 28%, var(--line));
+    box-shadow: 0 6px 24px #0003;
+    border-radius: 18px;
+    box-sizing: border-box;
+  }
+  .app .chart-room.cinema .chart-box .play-strip {
+    bottom: calc(var(--safe-bottom) + 8px);
+  }
+  .app .chart-room .chart-box:has(.play-strip) {
+    padding-bottom: 80px;
+  }
+  .app .chart-box .play-strip b {
+    color: var(--green);
+    font-size: 21px;
+    min-width: 1.2em;
+    text-align: center;
+  }
+  .app .chart-box .play-strip small {
+    font-size: 13px;
+  }
+  .app .chart-box .play-strip button.bare,
+  .app .chart-box .play-strip .pace {
+    white-space: nowrap;
+    flex-wrap: nowrap;
+    width: auto;
+    min-width: 0;
+    min-height: 40px;
+    height: 40px;
+    font-size: 14px;
+    padding: 0 10px;
+    gap: 5px;
+    border-radius: 12px;
+  }
+  .app .chart-box .play-strip button.bare svg {
+    width: 14px;
+  }
+  .app .chart-box .play-strip > svg,
+  .app .chart-box .play-strip .pace svg:first-child {
+    display: none;
+  }
+}
+.app .studio .pen-board .pen-caption:has(button) {
+  padding-block: 8px;
+  min-height: 56px;
+  box-sizing: border-box;
+}
+.app .studio .pen-caption button.bare {
+  min-height: 40px;
+  padding-inline: 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  gap: 6px;
+}
+.app .studio .pen-caption button.bare[aria-pressed='true'] {
+  border-color: color-mix(in srgb, var(--green) 40%, var(--line));
+  background: var(--tint);
+  color: var(--green);
+}
+.app .pen-demo .stroke-duration {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}

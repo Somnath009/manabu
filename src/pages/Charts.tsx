@@ -36,6 +36,7 @@ import { findItem } from '../content/course'
 import { dailyDeck, reshuffle, shuffle } from '../engine/deck'
 import {
   SpeedControl,
+  paceWait,
   AudioButton,
   AudioStatus,
   pronounce,
@@ -385,8 +386,7 @@ export default function Charts() {
       if (id !== run.current) return
       highlight(item.front)
       if (!(await pronounce(item.reading)) || id !== run.current) break
-      if (index + 1 < list.length)
-        await new Promise((resolve) => setTimeout(resolve, 650))
+      if (index + 1 < list.length) await paceWait(650)
     }
     if (id === run.current) halt()
   }
@@ -396,7 +396,16 @@ export default function Charts() {
     const tile = root.current?.querySelector('.ringing')
     if (!tile) return
     const bounds = tile.getBoundingClientRect()
-    if (bounds.top < 0 || bounds.bottom > window.innerHeight - 150)
+    const bar = root.current
+      ?.querySelector('.play-strip')
+      ?.getBoundingClientRect()
+    const header = root.current?.classList.contains('cinema')
+      ? 0
+      : (document.querySelector('header')?.getBoundingClientRect().bottom ?? 0)
+    if (
+      bounds.top < header + 8 ||
+      bounds.bottom > (bar?.top ?? window.innerHeight) - 8
+    )
       tile.scrollIntoView({ block: 'center', inline: 'nearest' })
   }, [playing, sequencing])
   const isKanji = script === 2
@@ -753,7 +762,7 @@ export default function Charts() {
               ' Tap a heading to select the whole group.'}
         </small>
         {sequencing && (
-          <div className="play-strip">
+          <div className="play-strip" role="group" aria-label="Chart playback">
             <Volume2 />
             <b lang="ja">{playing}</b>
             <small>
@@ -761,7 +770,7 @@ export default function Charts() {
               {pool.length}
             </small>
             <SpeedControl />
-            <button className="bare" onClick={halt}>
+            <button className="bare" aria-label="Stop playback" onClick={halt}>
               <Square />
               Stop
             </button>
